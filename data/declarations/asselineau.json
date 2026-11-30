@@ -2,6 +2,35 @@
   "candidateId": "asselineau",
   "declarations": [
     {
+      "id": "asselineau-2026-11-vol-election-oligarques",
+      "date": "2026-11-22",
+      "title": "Le vol de l'élection présidentielle 2027 par les oligarques",
+      "sourceType": "communique",
+      "sourceUrl": "https://upr.fr/analyses/le-vol-de-lelection-presidentielle-2027-par-les-oligarques",
+      "publisher": "Union Populaire Républicaine (rubrique Analyses du site officiel)",
+      "summary": "Analyse non signée publiée le 22 novembre 2026 dans la rubrique Analyses du site de l'UPR. Elle commente une tribune collective parue dans Le Monde sur l'influence des grandes fortunes dans la vie démocratique. Elle affirme que François Asselineau est « totalement occulté » par les grands médias en raison de deux engagements centraux de son programme : la sortie de l'UE et de l'euro par l'article 50 du TUE, et le rétablissement du contrôle des mouvements de capitaux.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eur-01",
+          "value": -2,
+          "quote": "François Asselineau est totalement occulté en raison de deux engagements centraux de son programme : la libération de la France de l'Union européenne et de l'euro par l'application de l'article 50 du Traité sur l'Union européenne (TUE)",
+          "note": "Le texte présente la sortie de l'UE par l'article 50 du TUE comme un engagement central de son programme. Sur ce point, il est au moins aussi précis que l'analyse du 13 octobre 2026, car il nomme la procédure de sortie. Même valeur (−2). Il s'agit d'une description publiée par le parti, dont il est le candidat déclaré et dont il ne s'est pas démarqué."
+        },
+        {
+          "questionId": "eur-11",
+          "value": 2,
+          "quote": "François Asselineau est totalement occulté en raison de deux engagements centraux de son programme : la libération de la France de l'Union européenne et de l'euro par l'application de l'article 50 du Traité sur l'Union européenne (TUE)",
+          "note": "Le texte présente la sortie de l'euro comme un engagement central de son programme. Même valeur (+2) que l'analyse du 13 octobre 2026 et le programme de 2022. Il s'agit d'une description publiée par le parti, dont il est le candidat déclaré et dont il ne s'est pas démarqué."
+        }
+      ]
+    },
+    {
       "id": "asselineau-2026-10-croissances-fmi",
       "date": "2026-10-13",
       "title": "Croissances 2026 selon le FMI : double prodige de Macron !",

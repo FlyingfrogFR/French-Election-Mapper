@@ -2,6 +2,30 @@
   "candidateId": "arthaud",
   "declarations": [
     {
+      "id": "arthaud-2026-11-breve-apprentissage",
+      "date": "2026-11-30",
+      "title": "Brève « Apprentissage : la poule aux œufs d’or »",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.lutte-ouvriere.org/portail/breves/apprentissage-poule-ufs-dor-210292.html",
+      "publisher": "Lutte ouvrière",
+      "summary": "Brève non signée publiée le 30/11/2026 sur le portail de Lutte ouvrière. Elle part d'une estimation de la Cour des comptes selon laquelle fraudes et abus pourraient atteindre chaque année jusqu'à trois milliards d'euros des aides publiques à l'apprentissage. Elle estime que l'État a fait de la formation des apprentis « un nouveau business pour les patrons » financé par l'argent public.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "edu-07",
+          "value": -1,
+          "quote": "L’État a fait de la formation des apprentis un nouveau business pour les patrons, financé à coups de milliards d’euros d’argent public.",
+          "inferred": true,
+          "note": "Texte de parti non signé (Nathalie Arthaud est la candidate désignée de LO). Il présente les aides publiques à l'apprentissage comme un « business pour les patrons » financé par l'argent public, ce qui marque une orientation opposée à leur maintien ou à leur hausse. Il ne demande pas explicitement leur réduction ni leur suppression, d'où −1 déduit."
+        }
+      ]
+    },
+    {
       "id": "arthaud-2026-11-breve-senat-permis-tuer",
       "date": "2026-11-21",
       "title": "Brève « Sénat : permis de tuer »",

@@ -2,6 +2,37 @@
   "candidateId": "labib",
   "declarations": [
     {
+      "id": "labib-2026-11-breve-espagne",
+      "date": "2026-11-29",
+      "title": "Brève du NPA-Révolutionnaires du 29 novembre 2026 — « Espagne : huit migrants retrouvés morts au large des Canaries »",
+      "sourceType": "autre",
+      "sourceUrl": "https://npa-revolutionnaires.org/articles/espagne-huit-migrants-retrouves-morts-au-large-des-canaries",
+      "publisher": "NPA-Révolutionnaires",
+      "summary": "Brève non signée publiée le 29 novembre 2026 dans la rubrique « Brèves » du site du NPA-Révolutionnaires. Elle rapporte la découverte de huit migrants morts dans une embarcation au large d'El Hierro (Canaries) et la hausse des arrivées sur l'archipel en 2026. Elle cite aussi les demandes de la droite et de l'extrême droite espagnoles (intervention de Frontex, durcissement de la politique migratoire, renvoi des migrants vers leur pays d'origine). Selon elle, une telle politique accroîtrait les risques de la traversée sans arrêter les flux, et il faut « se battre pour l'ouverture des frontières » et pour le droit de libre installation et de circulation de toutes les personnes migrantes.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-06",
+          "value": 2,
+          "quote": "À l’opposé, il faut se battre pour l’ouverture des frontières et le droit de libre installation et de circulation pour toutes les personnes migrantes.",
+          "inferred": true,
+          "note": "Brève non signée du parti dont elle est la candidate désignée. Elle appelle à se battre pour l'ouverture des frontières et le droit de libre installation et de circulation « pour toutes les personnes migrantes », ce qui va au-delà de voies d'accès légales et sûres. L'asile n'est pas traité en tant que tel, d'où « déduite ». Même valeur que la brève du 12 novembre 2026, dont la formulation est presque identique."
+        },
+        {
+          "questionId": "imm-01",
+          "value": -2,
+          "quote": "À l’opposé, il faut se battre pour l’ouverture des frontières et le droit de libre installation et de circulation pour toutes les personnes migrantes.",
+          "inferred": true,
+          "note": "Brève non signée du parti dont elle est la candidate désignée. Réclamer l'ouverture des frontières et la libre installation de toutes les personnes migrantes est incompatible avec une forte réduction de l'immigration légale. Les quotas ne sont pas abordés, d'où « déduite ». Même valeur que la brève du 12 novembre 2026."
+        }
+      ]
+    },
+    {
       "id": "labib-2026-11-breve-ukraine",
       "date": "2026-11-18",
       "title": "Brève du NPA-Révolutionnaires du 18 novembre 2026 — « Guerre en Ukraine : un contingent de soldats français opère sur place »",
