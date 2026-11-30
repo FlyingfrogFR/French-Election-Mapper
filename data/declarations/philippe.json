@@ -2,6 +2,60 @@
   "candidateId": "philippe",
   "declarations": [
     {
+      "id": "philippe-2026-11-programme-sante",
+      "date": "2026-11-30",
+      "title": "Programme – Santé",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.edouardphilippe.fr/programme/sante",
+      "publisher": "Avec Édouard 2027 (site officiel de campagne d'Édouard Philippe)",
+      "summary": "Page Santé du programme, datée sur la page du 30 novembre 2026 (« Dernière mise à jour ») ; selon l'actualité « Parlons santé » du même site, les mesures ont été présentées le 26 novembre 2026. Elle propose notamment une obligation de solidarité d'au moins une semaine par an pour chaque médecin dans les zones qui manquent de soignants, une régulation de l'installation en cas d'échec de la concertation, 14 000 médecins formés par an, de nouvelles vaccinations obligatoires (grippe pour les soignants et les résidents d'Ehpad, papillomavirus pour les filles et les garçons), un bilan de santé mentale à l'école, l'équilibre de l'Assurance maladie sans nouvel impôt et des hôpitaux plus libres dans leurs recrutements et leur fonctionnement.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "san-01",
+          "value": 1,
+          "quote": "Construire avec les médecins le nouveau modèle de leur répartition sur le territoire et ainsi diminuer les délais de RDV. Régulation de l’installation des médecins si la concertation échoue.",
+          "note": "Mesure conditionnelle : un an de négociation avec les médecins, puis, en cas d'échec, installation conditionnée au départ d'un confrère dans les zones bien dotées ; d'ici là, obligation de solidarité d'une semaine par an dans les zones sous-dotées."
+        },
+        {
+          "questionId": "san-04",
+          "value": -1,
+          "quote": "Les Français seront-ils moins bien remboursés avec Édouard Philippe ? Non. Édouard Philippe ne propose ni déremboursement général, ni hausse du reste à charge.",
+          "inferred": true,
+          "note": "Déduite : la page écarte toute hausse du reste à charge des patients, dont les franchises et participations forfaitaires font partie ; ces dernières ne sont pas nommées."
+        },
+        {
+          "questionId": "san-06",
+          "value": -2,
+          "quote": "Édouard Philippe veut-il dépénaliser le cannabis ? Non, ni dépénalisation ni légalisation.",
+          "note": "Légalisation du cannabis explicitement rejetée, comme la dépénalisation ; il propose une politique de prévention inspirée du modèle islandais."
+        },
+        {
+          "questionId": "san-07",
+          "value": 1,
+          "quote": "Édouard Philippe veut former 14 000 médecins par an pendant le quinquennat, notamment plus de généralistes, de psychiatres et de pédiatres.",
+          "note": "Mesure partielle : la page prévoit davantage de médecins formés (elle évoque des « étudiants supplémentaires ») et le recrutement de 10 000 infirmiers en pratique avancée, sans rien dire d'une baisse de sélectivité."
+        },
+        {
+          "questionId": "san-10",
+          "value": 2,
+          "quote": "Édouard Philippe veut rendre obligatoire la vaccination contre la grippe pour les soignants et les résidents d’Ehpad, et la vaccination contre les papillomavirus pour les filles comme pour les garçons, afin d’éradiquer le cancer du col de l’utérus.",
+          "note": "Nouvelles obligations vaccinales pour les soignants (grippe) et pour les enfants (papillomavirus, vaccination faite entre 11 et 14 ans selon la même page)."
+        },
+        {
+          "questionId": "sec-13",
+          "value": 2,
+          "quote": "Il sera très ferme avec les consommateurs, parce que chaque achat finance le narcotrafic : il propose une amende proportionnelle à leurs revenus.",
+          "note": "Même valeur que la page Sécurité : sanction des consommateurs de cannabis par une amende proportionnelle à leurs revenus ; l'inscription au casier n'est pas mentionnée."
+        }
+      ]
+    },
+    {
       "id": "philippe-2026-11-programme-logement",
       "date": "2026-11-20",
       "title": "Programme – Logement",

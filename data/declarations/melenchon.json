@@ -2,6 +2,213 @@
   "candidateId": "melenchon",
   "declarations": [
     {
+      "id": "melenchon-2026-11-droit-alimentation",
+      "date": "2026-11-30",
+      "title": "Réponse de la France insoumise au manifeste pour garantir le droit à l’alimentation",
+      "sourceType": "communique",
+      "sourceUrl": "https://melenchon2027.fr/actualites/communique/reponse-de-la-france-insoumise-au-manifeste-pour-garantir-le-droit-a-lalimentation/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Communiqué publié le 30 novembre 2026 sur le site de campagne. La France insoumise et Jean-Luc Mélenchon y appuient les mesures d'un manifeste associatif pour le droit à l'alimentation et détaillent leurs propositions : blocage des prix, prix planchers agricoles, aides au bio, sortie de l'élevage intensif et interdiction de pesticides.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-07",
+          "value": 2,
+          "quote": "Dès son arrivée au pouvoir, le gouvernement insoumis prendra un décret bloquant les prix de produits alimentaires de première nécessité afin de garantir l'accès à cinq fruits et légumes de saison",
+          "note": "Un décret bloquerait les prix des produits alimentaires de première nécessité dès l'arrivée au pouvoir. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "tra-04",
+          "value": 2,
+          "quote": "nous augmenterons les minimas sociaux et le SMIC à 1700 euros nets",
+          "note": "SMIC porté à 1 700 euros net. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "tra-09",
+          "value": 2,
+          "quote": "les salaires seront indexés sur le coût de la vie",
+          "note": "Indexation des salaires sur le coût de la vie. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "agr-03",
+          "value": 2,
+          "quote": "De façon générale, nous augmenterons fortement les aides à l’agriculture biologique, qui ont été drastiquement diminuées ces dernières années.",
+          "note": "Forte hausse des aides à l'agriculture biologique. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "agr-05",
+          "value": 2,
+          "quote": "en finir avec la maltraitance animale nous prévoyons d’interdire et fermer au plus vite les fermes-usines ; d’organiser la sortie de l’élevage en cages à horizon 2030",
+          "note": "Fermes-usines interdites, élevage en cage abandonné d'ici 2030 et sortie de l'élevage intensif « le plus rapidement possible », au nom de la fin de la maltraitance animale. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "agr-01",
+          "value": 2,
+          "quote": "La France insoumise mettra en place les prix planchers pour les agriculteurs, afin de garantir des prix rémunérateurs aux producteurs.",
+          "note": "Les prix planchers seraient fixés chaque année, par bassin de production, après une conférence sur les prix. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "env-07",
+          "value": -2,
+          "quote": "Pour ce faire, nous entamerons la réduction progressive des doses d’engrais et de pesticides, en interdisant immédiatement les plus dangereux (glyphosate, néonicotinoïdes) afin d’atteindre le 100% biologique le plus rapidement possible.",
+          "note": "Sens inverse de l'affirmation : les néonicotinoïdes seraient interdits immédiatement, et le texte maintient aussi l'interdiction française de l'acétamipride. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "agr-02",
+          "value": -2,
+          "quote": "Nous imposerons alors le respect de nos normes sanitaires et écologiques pour la commercialisation des produits importés en France. Ceci vaudra également pour une substance qui est autorisée dans l’Union européenne mais interdite en France, comme c’est le cas de l’acétamipride.",
+          "inferred": true,
+          "note": "Déduite : le texte maintient l'interdiction française de l'acétamipride, pourtant autorisé dans l'UE, et l'applique aux produits importés, ce qui s'oppose à un alignement sur le minimum européen. Même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-11-pjl-logement",
+      "date": "2026-11-26",
+      "title": "« PJL Logement : Main dans la main, RN, LR et macronistes détricotent le droit à un logement digne face à la seule opposition de LFI et des groupes écolos et GDR » – communiqué du groupe LFI",
+      "sourceType": "communique",
+      "sourceUrl": "https://lafranceinsoumise.fr/2026/11/26/pjl-logement-main-dans-la-main-rn-lr-et-macronistes-detricotent-le-droit-a-un-logement-digne-face-a-la-seule-opposition-de-lfi-et-des-groupes-ecolos-et-gdr/",
+      "publisher": "Groupe LFI à l’Assemblée nationale (site officiel de LFI)",
+      "summary": "Communiqué du groupe LFI à l'Assemblée nationale publié après l'adoption, le 24 novembre 2026, du projet de loi « relance et décentralisation du logement ». Il critique notamment l'amendement qui supprime le calendrier d'interdiction de location des passoires thermiques et annonce vouloir le faire retirer en commission mixte paritaire.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-12",
+          "value": 2,
+          "quote": "Nous continuerons à nous battre pour supprimer en commission mixte paritaire l’amendement RN sur les passoires thermiques, le droit de veto des maires et les hausses de loyers HLM.",
+          "note": "Communiqué du groupe parlementaire : c'est une position du parti, dont le candidat ne s'est pas démarqué. Le texte s'oppose à l'amendement qui « supprime le calendrier d'interdiction progressive de location des passoires thermiques » et veut le faire retirer. Même valeur que la source actuelle ; cette fois, le calendrier est cité."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-11-reponse-terra-nova",
+      "date": "2026-11-26",
+      "title": "« Réponse aux mensonges de Terra Nova sur notre programme énergie » – texte publié sur le site de campagne Mélenchon 2027",
+      "sourceType": "communique",
+      "sourceUrl": "https://melenchon2027.fr/actualites/reponse-aux-mensonges-de-terra-nova-sur-notre-programme-energie/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Texte publié le 26 novembre 2026 dans les actualités du site de campagne, en réponse à une note de Terra Nova sur le volet énergie du programme. Il réaffirme la sortie des énergies fossiles en 2050 et du nucléaire en 2060 ainsi que le déploiement des renouvelables. Il conteste l'idée qu'il faudrait accroître le coût des énergies fossiles pour accélérer la décarbonation.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-02",
+          "value": 2,
+          "quote": "Nous annonçons une sortie des énergies fossiles en 2050 et de l’énergie nucléaire en 2060",
+          "note": "Sortie du nucléaire annoncée pour 2060 ; le texte assume de ne pas prolonger les installations au-delà de 60 ans. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "env-08",
+          "value": -1,
+          "quote": "A cet égard, nous contestons également la croyance selon laquelle il faudrait accroître le coût des énergies fossiles pour accélérer la décarbonation.",
+          "inferred": true,
+          "note": "Déduite : le texte conteste l'idée d'augmenter le coût des énergies fossiles pour décarboner, mais ne parle ni de la taxe carbone ni de la redistribution de ses recettes, d'où −1. Même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-11-plan-feminisme",
+      "date": "2026-11-25",
+      "title": "Comment nous allons construire une société féministe et émancipatrice (plan thématique)",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Plan thématique publié sur le site de campagne en complément de L'Avenir en commun : budget d'au moins 3 milliards d'euros contre les violences sexistes et sexuelles, pôles judiciaires spécialisés, égalité salariale, droit à l'IVG, santé des femmes et politique familiale. La page n'affiche pas de date. Le communiqué du site annonce sa présentation le 25 novembre 2026, et le PDF a été mis en ligne ce jour-là. Les métadonnées de la page indiquent une création le 24 novembre.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "lib-09",
+          "value": 2,
+          "quote": "Dès la première année de mandat, dans le cadre du budget rectificatif, nous allouerons a minima les 3 milliards d’euros de budget demandés par les associations.",
+          "note": "Budget d'au moins 3 milliards d'euros dès la première année ; le plan prévoit aussi un pôle judiciaire spécialisé dans les violences intrafamiliales par cour d'appel. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "edu-09",
+          "value": 2,
+          "quote": "Garantir le respect de la loi de 2001 et les trois séances annuelles d’EVARS afin de détecter les violences et favoriser l’apprentissage du consentement dès le plus jeune âge",
+          "note": "Les trois séances annuelles d'EVARS prévues par la loi doivent être garanties. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "tra-01",
+          "value": 2,
+          "quote": "Abroger les lois anti-sociales ayant en particulier pénalisé et précarisé les femmes : loi travail dite « El Khomri » de 2016, réformes successives de l’assurance chômage, réforme des retraites de 2023 jusqu’à restaurer le droit à la retraite à 60 ans",
+          "note": "Abrogation de la réforme des retraites de 2023. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "tra-02",
+          "value": 2,
+          "quote": "Abroger les lois anti-sociales ayant en particulier pénalisé et précarisé les femmes : loi travail dite « El Khomri » de 2016, réformes successives de l’assurance chômage, réforme des retraites de 2023 jusqu’à restaurer le droit à la retraite à 60 ans",
+          "note": "Abrogation de la réforme de 2023 « jusqu'à restaurer le droit à la retraite à 60 ans ». Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "tra-04",
+          "value": 2,
+          "quote": "Porter immédiatement le SMIC mensuel à 1 700 euros net, revaloriser la rémunération de tous·tes les fonctionnaires et dégeler le point d’indice",
+          "note": "SMIC porté immédiatement à 1 700 euros net par mois. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "soc-03",
+          "value": -2,
+          "quote": "Garantir l’accès effectif aux soins pour toutes les femmes migrantes : intégrer l’aide médicale d’État au régime général de Sécurité sociale, abroger les restrictions d’accès instaurées en 2026 et renforcer sa couverture",
+          "note": "Sens inverse de l'affirmation : l'AME serait intégrée au régime général, les restrictions de 2026 abrogées et la couverture renforcée. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "eur-10",
+          "value": 2,
+          "quote": "Augmenter les financements internationaux pour les droits des femmes en rétablissant l’augmentation de l’aide publique au développement pour atteindre 0,7 % du revenu national brut (RNB)",
+          "note": "Objectif d'aide publique au développement de 0,7 % du RNB. Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "san-03",
+          "value": 2,
+          "quote": "Elle s’illustre par des mesures comme la gratuité des soins prescrits via le « 100 % Sécu »",
+          "note": "Gratuité des soins prescrits avec le « 100 % Sécu ». Même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-11-plan-mer",
+      "date": "2026-11-25",
+      "title": "Comment nous allons redonner à la mer le goût du futur (plan thématique)",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Plan thématique sur la politique maritime publié sur le site de campagne en complément de L'Avenir en commun : protection des espaces marins et littoraux, éolien en mer, pêche durable, construction navale et marine marchande. La page n'affiche pas de date ; selon le communiqué du site, le plan a été présenté le 25 novembre 2026, alors que les métadonnées de la page et du PDF indiquent une mise en ligne le 23 novembre.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-03",
+          "value": -2,
+          "quote": "confirmerons sans délai les nouveaux projets d’éolien en mer et accélérerons le calendrier de leur réalisation sous l’égide de l’état d’urgence écologique",
+          "note": "C'est l'inverse d'un moratoire : les nouveaux projets d'éolien en mer seraient confirmés et accélérés (au moins 45 GW en 2050) ; le plan ne traite que de l'éolien en mer. Même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
       "id": "melenchon-2026-11-plan-enfance",
       "date": "2026-11-19",
       "title": "Comment nous allons garantir les droits des enfants (plan thématique)",

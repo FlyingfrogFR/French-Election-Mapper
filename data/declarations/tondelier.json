@@ -2,6 +2,62 @@
   "candidateId": "tondelier",
   "declarations": [
     {
+      "id": "tondelier-2026-11-livret-etat-providence",
+      "date": "2026-11-24",
+      "title": "Livret thématique « Pour un État-providence climatique »",
+      "sourceType": "programme",
+      "sourceUrl": "https://marinetondelier.fr/s/livret-etatprovidence.pdf",
+      "publisher": "Marine Tondelier / Les Écologistes (campagne de Marine Tondelier)",
+      "summary": "Livret thématique de la campagne de Marine Tondelier daté de novembre 2026, présenté le mardi 24 novembre 2026 au Salon des maires. Il contient douze propositions pour adapter la protection sociale aux risques climatiques, dont une caisse nationale de sécurité climatique, une assurance chômage climatique, un congé climatique, une assurance récolte universelle, un fonds de soutien aux expérimentations locales de sécurité sociale alimentaire, l'effectivité du droit à l'eau potable et un parc social d'un million de voitures électriques.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-02",
+          "value": 2,
+          "quote": "une politique publique juste ne doit jamais demander les mêmes efforts à des gens qui n’ont ni les mêmes moyens, ni les mêmes responsabilités, ni les mêmes alternatives, d’où par exemple notre souhait de restaurer un ISF avec une composante climatique.",
+          "page": "15",
+          "note": "Même valeur que le billet de blog du 5 novembre 2026 : le livret réaffirme le rétablissement de l'ISF avec une composante climatique. Son encadré « L'ISF climatique » (p. 23) décrit une assiette comprenant les placements financiers."
+        }
+      ]
+    },
+    {
+      "id": "tondelier-2026-11-carnet-etat-de-droit",
+      "date": "2026-11-23",
+      "title": "Carnet de doctrine « Défendre et étendre l'État de droit »",
+      "sourceType": "programme",
+      "sourceUrl": "https://marinetondelier.fr/s/Carnet-de-doctrine-Etat-de-droit.pdf",
+      "publisher": "Les Écologistes / Marine Tondelier (marinetondelier.fr, rubrique « Carnets de doctrine »)",
+      "summary": "Carnet de doctrine des Écologistes daté de novembre 2026, publié dans la rubrique « Carnets de doctrine » de marinetondelier.fr et présenté par Marine Tondelier et la députée Léa Balage El Mariky lors d'une conférence de presse le lundi 23 novembre 2026. Il traite de l'État de droit, de l'indépendance de la justice et des contre-pouvoirs, de l'usage de la force publique, des libertés publiques et du droit international.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-10",
+          "value": -2,
+          "quote": "Cela suppose également de combattre les contrôles discriminatoires, de garantir l’identification des agents et la traçabilité des interventions, de refuser toute présomption de légitime usage des armes",
+          "page": "23",
+          "note": "Remplace la position déduite du programme de juillet 2026 (abrogation des dispositions de la loi Cazeneuve) : le carnet refuse explicitement « toute présomption de légitime usage des armes », qu'il désigne aussi p. 11 comme « la proposition visant à instaurer une présomption de légitime usage des armes à feu au bénéfice des forces de l'ordre ». Document du parti présenté par la candidate."
+        },
+        {
+          "questionId": "lib-10",
+          "value": -2,
+          "quote": "C’est aussi pourquoi la neutralité, qui s’impose à l’État, ne saurait être étendue aux citoyens eux-mêmes, qu’il s’agisse des usagers, des parents accompagnateurs ou des élus : une telle laïcité ne serait plus la laïcité, mais son contraire.",
+          "page": "17",
+          "inferred": true,
+          "note": "Position déduite : le carnet refuse d'étendre l'obligation de neutralité aux « citoyens eux-mêmes », dont les usagers et les parents accompagnateurs, ce qui exclut une interdiction du voile pour les accompagnatrices de sorties scolaires comme pour les sportives. Même valeur que la position déduite du programme, avec ici une mention explicite des accompagnateurs."
+        }
+      ]
+    },
+    {
       "id": "tondelier-2026-11-blog-drogues",
       "date": "2026-11-18",
       "title": "Billet « Drogues, tabac : et si on faisait enfin de la santé publique une priorité ? »",

@@ -2,6 +2,54 @@
   "candidateId": "le-pen",
   "declarations": [
     {
+      "id": "le-pen-2026-11-lettre-maires",
+      "date": "2026-11-26",
+      "title": "Lettre de Marine Le Pen aux maires de France",
+      "sourceType": "tribune",
+      "sourceUrl": "https://marinelepen.com/materiel-de-campagne/01a21885-662a-79be-ade6-1a02188a90c7/telecharger",
+      "publisher": "Site de campagne de Marine Le Pen (marinelepen.com)",
+      "summary": "Lettre signée de Marine Le Pen aux maires de France, publiée dans le matériel de campagne. Le site la date de « novembre 2026 » et le fichier PDF a été créé le 26 novembre 2026. Elle annonce la liberté d'adhésion aux intercommunalités, la garantie des dotations, la fusion du conseil départemental et du conseil régional sur le modèle du conseiller territorial, et une politique de « démétropolisation ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "ins-10",
+          "value": 1,
+          "quote": "Nous engagerons la simplification du mille-feuille territorial en réinstaurant la fusion du conseil départemental et régional à partir de la réforme Sarkozy du conseiller territorial.",
+          "page": "1",
+          "inferred": true,
+          "note": "+1 : la lettre propose de fusionner le conseil départemental et le conseil régional sur le modèle du conseiller territorial de 2010, qui unit les assemblées élues sans supprimer explicitement un échelon de collectivité. Même valeur que le contre-budget 2027, mais la position est désormais explicite et non plus déduite."
+        }
+      ]
+    },
+    {
+      "id": "le-pen-2026-11-retraites",
+      "date": "2026-11-24",
+      "title": "Marine Le Pen présente sa réforme pour « réparer » le système de retraites",
+      "sourceType": "autre",
+      "sourceUrl": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+      "publisher": "Site de campagne de Marine Le Pen (marinelepen.com)",
+      "summary": "Article du site de campagne publié le 24 novembre 2026. Il rend compte de la présentation, le 17 novembre, du projet de réforme des retraites de Marine Le Pen : abrogation de la réforme de 2023 au 1er janvier 2028, prise en compte de l'âge du premier emploi stable, et pilier de capitalisation obligatoire financé par des cotisations patronales réorientées et par le Fonds de réserve pour les retraites.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-12",
+          "value": 1,
+          "quote": "Marine Le Pen annonce un pilier de capitalisation obligatoire, conçu avec l’UDR d’Éric Ciotti.",
+          "note": "Remplace −1 (déduit) du livret « La France entreprend » de 2024, où la réforme reposait sur la seule répartition : selon ce compte rendu publié sur son site de campagne, la candidate annonce désormais un pilier de capitalisation obligatoire, financé par des cotisations patronales existantes réorientées. Le texte rapporte à la troisième personne une conférence de presse du 17 novembre : position rapportée, d'où +1 (règle 3 de la charte)."
+        }
+      ]
+    },
+    {
       "id": "le-pen-2026-11-x-referendum-immigration",
       "date": "2026-11-22",
       "title": "Message publié sur X le 22 novembre 2026 : référendum pour modifier la Constitution sur l'immigration",

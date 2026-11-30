@@ -2,6 +2,36 @@
   "candidateId": "becht",
   "declarations": [
     {
+      "id": "becht-2026-11-cop31",
+      "date": "2026-11-24",
+      "title": "COP31 : Antalya a échoué. La France, elle, peut agir.",
+      "sourceType": "communique",
+      "sourceUrl": "https://becht2027.fr/actualites/cop31-antalya-a-echoue-la-france-elle-peut-agir/",
+      "publisher": "Olivier Becht – Le Projet France (becht2027.fr)",
+      "summary": "Article publié sur le site de campagne après l'échec de la COP31. Il présente l'électrification, la production de carburants de synthèse (150 milliards d'euros sur vingt ans) et un objectif de neutralité carbone en 2045. Il indique aussi que, face à la hausse des prix à la pompe, Olivier Becht rejette le blocage des prix et la baisse de la TVA, et qu'il préfère à cette dernière une éventuelle baisse de la TICPE.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-05",
+          "value": -1,
+          "quote": "Olivier Becht rejette le blocage des prix, qu’il juge risqué pour l’approvisionnement, ainsi que la baisse de la TVA, qui coûterait plus de 17 milliards d’euros aux finances publiques selon lui. Il lui préfère une éventuelle baisse de la TICPE",
+          "note": "Rejet explicite d'une baisse de la TVA sur les carburants, à laquelle est préférée une éventuelle baisse de la TICPE ; l'électricité, le gaz et le taux de 5,5 % ne sont pas mentionnés, d'où −1."
+        },
+        {
+          "questionId": "env-14",
+          "value": 1,
+          "quote": "Le Projet France se fixe ainsi un objectif : atteindre la neutralité carbone dès 2045, avec cinq ans d’avance sur l’échéance de 2050.",
+          "inferred": true,
+          "note": "Déduit : la neutralité carbone est visée en 2045, ce qui est plus précis que la source actuelle (« en avance de phase ») ; le texte n'aborde pas l'arbitrage avec la croissance de court terme, d'où +1 déduit, valeur inchangée."
+        }
+      ]
+    },
+    {
       "id": "becht-2026-11-livre-partie-10",
       "date": "2026-11-05",
       "title": "Le Projet France, partie 10 : « Un nouveau modèle pour redresser nos comptes publics »",
