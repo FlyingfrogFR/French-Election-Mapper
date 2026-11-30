@@ -2,6 +2,29 @@
   "candidateId": "roussel",
   "declarations": [
     {
+      "id": "roussel-2026-11-communique-legitime-defense",
+      "date": "2026-11-21",
+      "title": "« Présomption de légitime défense : une dangereuse régression pour l’État de droit » (communiqué du PCF)",
+      "sourceType": "communique",
+      "sourceUrl": "https://www.pcf74.fr/2026/11/presomption-de-legitime-defense-une-dangereuse-regression-pour-l-etat-de-droit.html",
+      "publisher": "Parti communiste français (communiqué national daté « Paris, le 21 novembre 2026 »), republié par la fédération de Haute-Savoie (pcf74.fr)",
+      "summary": "Communiqué national du PCF publié après l'adoption définitive, le 20 novembre 2026, de la loi qui instaure une présomption d'usage légal des armes pour les forces de l'ordre. Le PCF condamne ce texte et appelle à saisir le Conseil constitutionnel. Il défend une politique de sécurité fondée sur la prévention, la proximité, la justice et le respect des droits. L'original publié sur pcf.fr le 21 novembre 2026 (selon le flux RSS du site) est inaccessible : la source retenue est la republication de la fédération de Haute-Savoie, datée du 23 novembre 2026.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-10",
+          "value": -2,
+          "quote": "Le Parti Communiste Français condamne fermement l'adoption définitive, ce vendredi 20 novembre, de la loi instaurant une présomption d'usage légal des armes pour les forces de l'ordre.",
+          "note": "Communiqué national du PCF, dont Fabien Roussel est le candidat désigné ; le texte ne le nomme pas et il ne s'en est pas démarqué. Il condamne la loi qui instaure une présomption d'usage légal des armes pour les forces de l'ordre, intitulée « présomption de légitime défense » dans le titre du communiqué. Il la rejette comme le tract du 4 octobre 2026 : la valeur (−2) ne change pas."
+        }
+      ]
+    },
+    {
       "id": "roussel-2026-11-nos-propositions",
       "date": "2026-11-30",
       "title": "« Nos propositions » : les 20 mesures du site de campagne",

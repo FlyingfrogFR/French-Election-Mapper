@@ -2,6 +2,52 @@
   "candidateId": "villepin",
   "declarations": [
     {
+      "id": "villepin-2026-11-institutions",
+      "date": "2026-11-23",
+      "title": "Projet institutions : 20 propositions pour remettre la Ve République à l’endroit",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.lafrancehumaniste.fr/programme/institutions.html",
+      "publisher": "La France Humaniste",
+      "summary": "Page du Projet France 2027 qui présente 20 propositions de Dominique de Villepin sur les institutions, en quatre axes : le Président comme clé de voûte, les territoires, la souveraineté, la liberté et la sécurité par l'État de droit. La page n'est pas datée : la date retenue est celle de sa première consultation attestée (23 novembre 2026) ; relue le 30 novembre 2026.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "ins-02",
+          "value": 2,
+          "quote": "Organisation d’un processus référendaire contraignant si 5 millions de signatures sont réunies.",
+          "note": "Même valeur (+2) que la proposition 74 de « Réussir à nouveau ». La proposition 4 précise un référendum contraignant déclenché par 5 millions de signatures et précédé d'un débat national d'un an."
+        }
+      ]
+    },
+    {
+      "id": "villepin-2026-11-justice-sociale",
+      "date": "2026-11-23",
+      "title": "Tenir la promesse de la justice sociale : 20 propositions de Dominique de Villepin",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.lafrancehumaniste.fr/programme/justice-sociale.html",
+      "publisher": "La France Humaniste",
+      "summary": "Page du Projet France 2027 qui présente 20 propositions de Dominique de Villepin pour la justice sociale, en quatre axes : renforcer la démocratie sociale, rendre sa valeur au travail, placer les vulnérabilités au cœur des solidarités, offrir une santé préventive et personnalisée. La page n'est pas datée : la date retenue est celle de sa première consultation attestée (23 novembre 2026) ; relue le 30 novembre 2026.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "san-03",
+          "value": 1,
+          "quote": "Plafonner le reste à charge annuel selon le revenu. Clarifier les rôles de l’assurance maladie et des complémentaires.",
+          "note": "Mesure partielle (proposition 20) : le reste à charge annuel est plafonné selon le revenu, sans remboursement intégral de tous les soins. Même mesure et même valeur (+1) que le texte du 4 décembre 2025 et la proposition 126 de « Réussir à nouveau »."
+        }
+      ]
+    },
+    {
       "id": "villepin-2026-11-faq",
       "date": "2026-11-23",
       "title": "Questions fréquentes sur Dominique de Villepin (mise à jour du 23 novembre 2026)",

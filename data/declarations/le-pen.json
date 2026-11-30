@@ -2,6 +2,35 @@
   "candidateId": "le-pen",
   "declarations": [
     {
+      "id": "le-pen-2026-11-construction",
+      "date": "2026-11-19",
+      "title": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement",
+      "sourceType": "autre",
+      "sourceUrl": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+      "publisher": "Site de campagne de Marine Le Pen (marinelepen.com)",
+      "summary": "Le site de campagne publie un compte rendu de l'intervention de Marine Le Pen au Grand Oral de la Construction de la Fédération française du bâtiment, le 19 novembre 2026. Elle y présente l'abrogation des lois SRU et ZAN, la fin des interdictions de location liées au DPE, la suppression des normes plus strictes que le minimum européen, l'ouverture du foncier de l'État aux constructeurs et la transformation des bureaux vides en logements.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "log-02",
+          "value": -2,
+          "quote": "On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE",
+          "note": "Même valeur que la lettre aux professionnels de l'immobilier du 21 septembre 2026. Ce sont les propos de la candidate, cités entre guillemets sur son site de campagne, qui précise par ailleurs qu'« elle prévoit d'abroger les lois SRU et ZAN »."
+        },
+        {
+          "questionId": "log-04",
+          "value": -2,
+          "quote": "On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE",
+          "note": "Même valeur que la lettre aux professionnels de l'immobilier du 21 septembre 2026. La candidate annonce elle-même, entre guillemets sur son site de campagne, la suppression de la loi ZAN."
+        }
+      ]
+    },
+    {
       "id": "le-pen-2026-11-lettre-maires",
       "date": "2026-11-26",
       "title": "Lettre de Marine Le Pen aux maires de France",

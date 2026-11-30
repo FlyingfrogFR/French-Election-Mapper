@@ -2,6 +2,35 @@
   "candidateId": "ruffin",
   "declarations": [
     {
+      "id": "ruffin-2026-11-cahier-numerique",
+      "date": "2026-11-17",
+      "title": "Cahier de campagne n°10 : « De la colonie numérique aux souverainetés numériques »",
+      "sourceType": "programme",
+      "sourceUrl": "https://nouspresident.fr/de-la-colonie-numerique-aux-souverainetes-numeriques/",
+      "publisher": "Nous Président ! (campagne de François Ruffin, Debout!)",
+      "summary": "Le dixième cahier de campagne s'ouvre sur un édito de François Ruffin et a été réalisé sous la direction de Sophie Taillé-Polian. Il propose de confier les choix technologiques structurants à des assemblées citoyennes tirées au sort, de donner aux représentants du personnel un pouvoir de codécision sur les nouveaux outils, de mettre fin au statut de projet d'intérêt national majeur pour les data centers et de créer une « Forge des communs numériques ». Il prévoit aussi un couloir énergétique réservé au numérique, la suppression du tarif réduit de taxe sur l'électricité pour les data centers non souverains, un laboratoire public de recherche en IA doté d'un milliard d'euros par an et une contribution sur l'utilisation des algorithmes si l'IA remplace massivement le travail humain. La page a été publiée le 17 novembre 2026 (date article:published_time), avant le retrait de la candidature le 21 novembre, et existe aussi en PDF (Debout-Livret-Campagne-10-IA-Vdef.pdf).",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "num-04",
+          "value": -2,
+          "quote": "Nous Président, nous mettrons fin à ce statut d'exception pour les data centers. Les maires et les conseils municipaux retrouveront l'intégralité de leur pouvoir d'urbanisme pour les projets qui engagent les ressources de leur territoire.",
+          "note": "Même valeur (−2) que le plan « Data centers » du 8 octobre 2026. « Ce statut d'exception » désigne le statut de projet d'intérêt national majeur, que le cahier décrit comme permettant « procédures accélérées, consultations publiques allégées, dérogations aux règles d'urbanisme et aux normes environnementales ». Le cahier écrit aussi « Nous développerons des data centers car nous avons besoin de cette puissance de calcul : mais ils seront souverains et respecteront des conditions écologiques strictes ». Il ne reprend pas le moratoire de cinq ans du plan."
+        },
+        {
+          "questionId": "eco-08",
+          "value": 2,
+          "quote": "Nous supprimerons la niche fiscale sur l'électricité. Alors qu'une PME paie aux alentours de 26 euros de taxe par mégawattheure, les exploitants de grands data centers bénéficient, comme tous les gros consommateurs, d'un tarif réduit de 10 euros par mégawattheure",
+          "note": "Même valeur (+2) que les cahiers précédents : le cahier propose explicitement de supprimer une niche fiscale nommée. Il en limite la portée aux data centers (« Nous y mettrons fin pour les projets de data centers non souverains. »)."
+        }
+      ]
+    },
+    {
       "id": "ruffin-2026-11-cahier-jeunesses",
       "date": "2026-11-17",
       "title": "Cahier de campagne n°11 : « Redonner aux jeunes les clefs de leur avenir »",

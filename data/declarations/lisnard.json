@@ -2,6 +2,65 @@
   "candidateId": "lisnard",
   "declarations": [
     {
+      "id": "lisnard-2026-11-faq-agriculteurs",
+      "date": "2026-11-27",
+      "title": "FAQ Nouvelle Énergie : quel candidat défend les agriculteurs ? (mise à jour du 27 novembre 2026)",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+      "publisher": "Nouvelle Énergie",
+      "summary": "Page de questions-réponses du site de Nouvelle Énergie, mise à jour le 27 novembre 2026. Elle reprend les propositions agricoles du programme (fin des surtranspositions, clauses miroirs obligatoires, simplification, transfert de charges, PAC recentrée sur la souveraineté alimentaire), les propos de David Lisnard à Benfeld (25 septembre 2026) sur la clause miroir et sa position du 26 octobre 2026 sur l'accord avec le Mercosur.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eur-07",
+          "value": 0,
+          "quote": "il fallait garder l’essentiel de l’accord du Mercosur, qu’il décrit comme un bon accord pour les semenciers, et discuter avec les partenaires sud-américains pour sortir l’élevage de l’accord général, car on ne peut pas sacrifier des éleveurs déjà en grande difficulté.",
+          "note": "Remplace +1 de lisnard-2026-10-faq-agriculteurs, qui citait l'accord jugé « pas signable » en l'état (janvier 2026). La version mise à jour de la même page ne reprend plus ce propos et rapporte sa position du 26 octobre 2026 : garder l'essentiel de l'accord, jugé bon pour les semenciers, mais en sortir l'élevage. Position mitigée, d'où 0."
+        },
+        {
+          "questionId": "agr-04",
+          "value": 2,
+          "quote": "À Benfeld, David Lisnard défend « une exigence absolue de clause miroir » : on interdit des pratiques chez nous, ce qui flingue des filières industrielles et agricoles, et on importe des produits qui, eux, ne respectent pas ces pratiques.",
+          "note": "Même valeur que lisnard-ne-agriculture : il présente la clause miroir sur les produits importés comme une « exigence absolue » (meeting de Benfeld, 25 septembre 2026)."
+        },
+        {
+          "questionId": "agr-02",
+          "value": 2,
+          "quote": "Le programme de Nouvelle Énergie, que porte David Lisnard, propose d’en finir avec les surtranspositions françaises, d’aligner la réglementation sur le marché commun et de rendre obligatoires des clauses miroirs pour les produits importés",
+          "note": "Même valeur que lisnard-ne-livret-agri : fin des surtranspositions et alignement sur le marché commun. Il s'agit du programme du parti dont il est le candidat, qu'il porte."
+        }
+      ]
+    },
+    {
+      "id": "lisnard-2026-11-faq-armee",
+      "date": "2026-11-27",
+      "title": "FAQ Nouvelle Énergie : quel candidat veut renforcer l'armée ? (mise à jour du 27 novembre 2026)",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-renforcer-l-armee/",
+      "publisher": "Nouvelle Énergie",
+      "summary": "Page de questions-réponses du site de Nouvelle Énergie, mise à jour le 27 novembre 2026, sur la défense selon David Lisnard : rééquilibrage du budget vers le régalien, capacité à soutenir un conflit long, crédits d'achat d'armes manquants, programme spatial et système de combat aérien souverain. Elle reproduit ses propos des Grandes Gueules (RMC, 21 avril 2026) sur la hausse du budget de la défense.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "def-01",
+          "value": 1,
+          "quote": "David Lisnard déclare que le système d’État-providence « est fini » et ajoute : « il faut augmenter le budget de la défense en tout cas. Oui c’est incontournable ».",
+          "inferred": true,
+          "note": "Même valeur que lisnard-ne-prog-1, où la position était déduite : il juge « incontournable » d'augmenter le budget de la défense (RMC, 21 avril 2026), sans fixer d'objectif en part du PIB. Il s'agit d'une orientation, d'où +1."
+        }
+      ]
+    },
+    {
       "id": "lisnard-2026-11-faq-succession",
       "date": "2026-11-27",
       "title": "FAQ Nouvelle Énergie sur les droits de succession selon David Lisnard (mise à jour du 27 novembre 2026)",
