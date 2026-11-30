@@ -560,10 +560,25 @@
       "partyShort": "DVG",
       "status": "potential",
       "declaredOn": null,
-      "statusNote": "Ancien président de la République ; décision annoncée pour décembre 2026 selon la presse.",
+      "statusNote": "Ancien président de la République, il n'a pas déclaré de candidature ; le 28 novembre 2026, à Verdun, il a indiqué qu'une « prise de décision » interviendrait « au mois de janvier ou février ».",
       "primary": null,
       "website": null,
       "sources": [
+        {
+          "title": "franceinfo — Direct présidentielle du 28 novembre 2026 (« Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\" ») : François Hollande, en visite à Verdun, « Au mois de janvier ou février, (...) il y aura une prise de décision, une prise de responsabilité »",
+          "url": "https://www.francetvinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "L'Indépendant — Présidentielle 2027 : François Hollande candidat des socialistes ? \"Au mois de janvier ou février, il y aura une prise de décision\", Raphaël Glucksmann prêt à soutenir l'ancien président",
+          "url": "https://www.lindependant.fr/2026/11/28/presidentielle-2027-francois-hollande-candidat-des-socialistes-au-mois-de-janvier-ou-fevrier-il-y-aura-une-prise-de-decision-raphael-glucksmann-pret-a-13675911.php",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels (mise à jour le 23 novembre 2026 ; François Hollande « prévoit désormais d'attendre janvier, car le paysage \"n'est pas encore dégagé\" »)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+          "date": "2026-11-23"
+        },
         {
           "title": "Wikipédia — Élection présidentielle française de 2027 (liste des candidats)",
           "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",

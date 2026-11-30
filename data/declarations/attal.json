@@ -2,6 +2,29 @@
   "candidateId": "attal",
   "declarations": [
     {
+      "id": "attal-2026-11-ffb-logement",
+      "date": "2026-11-23",
+      "title": "Gabriel Attal devant la Fédération française du bâtiment : « Refaire de la France une nation de propriétaires »",
+      "sourceType": "communique",
+      "sourceUrl": "https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires",
+      "publisher": "attalpresident.fr (site officiel de campagne)",
+      "summary": "Le site de campagne a publié le 23 novembre 2026 un compte rendu de l'audition de Gabriel Attal par la Fédération française du bâtiment, le 19 novembre. Il y présente une loi de programmation fiscale et normative, un statut fiscal du bailleur privé, la simplification des normes et des procédures, des mesures d'accès à la propriété et le soutien à l'apprentissage.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "edu-07",
+          "value": 1,
+          "quote": "il a dénoncé les réductions d'aides décidées après son départ de Matignon, auxquelles les députés de son groupe se sont opposés. Il s'est engagé à rétablir le soutien à l'apprentissage, tout en luttant contre certains abus, notamment dans une partie de l'enseignement supérieur privé.",
+          "note": "Il s'engage à rétablir le soutien à l'apprentissage après des réductions d'aides qu'il dénonce, mais en luttant contre certains abus, notamment dans une partie de l'enseignement supérieur privé. Position partielle, donc +1."
+        }
+      ]
+    },
+    {
       "id": "attal-2026-11-lci-restos-du-coeur",
       "date": "2026-11-16",
       "title": "Gabriel Attal sur LCI : réinventer le modèle social pour mieux rémunérer le travail",

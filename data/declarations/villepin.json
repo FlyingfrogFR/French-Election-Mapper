@@ -2,6 +2,35 @@
   "candidateId": "villepin",
   "declarations": [
     {
+      "id": "villepin-2026-11-faq",
+      "date": "2026-11-23",
+      "title": "Questions fréquentes sur Dominique de Villepin (mise à jour du 23 novembre 2026)",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.lafrancehumaniste.fr/questions-frequentes.html",
+      "publisher": "La France Humaniste",
+      "summary": "Sur le site de La France Humaniste, le mouvement que Dominique de Villepin a fondé et dont il est le candidat, une page de questions-réponses écrite à la troisième personne présente son parcours, sa candidature et son projet : pouvoir d'achat, retraites, fiscalité, énergie, Gaza, immigration, sécurité, institutions. La page n'a pas d'autre date que la mention « Mise à jour : 23 novembre 2026 » en bas de page, retenue ici.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-01",
+          "value": 1,
+          "quote": "Sur le fond, il propose d’abroger l’âge légal de départ à 64 ans pour instaurer une retraite par points qui laisse à chacun le choix de son âge de départ, dans le respect de l’équilibre financier.",
+          "note": "Remplace le +1 déduit de la chronique du 2 décembre 2025, qui n'employait pas le mot « abrogation ». La page propose cette fois explicitement d'abroger l'âge légal de 64 ans, mais pour passer à une retraite par points sans âge légal, et non pour revenir aux règles d'avant 2023. D'où +1 (mesure partielle) plutôt que +2. Position de parti : la personne en est le candidat et ne s'en est pas démarquée."
+        },
+        {
+          "questionId": "eco-04",
+          "value": 0,
+          "quote": "Les classes moyennes seraient protégées : aucun droit sur les transmissions inférieures à 1 million d’euros, tandis que les plus grandes successions seraient davantage imposées.",
+          "note": "Remplace le −1 de la chronique « Big Bang » d'août 2026, qui renforçait l'imposition des successions en échange d'une défiscalisation des donations, sans seuil. La page supprime désormais tout droit sous 1 million d'euros et alourdit l'imposition des plus grandes successions : baisse pour la plupart des transmissions, hausse pour les plus grandes, ce qui donne une position mitigée assumée (0). Position de parti : la personne en est le candidat et ne s'en est pas démarquée."
+        }
+      ]
+    },
+    {
       "id": "villepin-2026-11-reussir-a-nouveau",
       "date": "2026-11-23",
       "title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (258 propositions)",

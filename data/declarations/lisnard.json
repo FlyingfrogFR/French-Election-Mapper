@@ -2,6 +2,66 @@
   "candidateId": "lisnard",
   "declarations": [
     {
+      "id": "lisnard-2026-11-faq-succession",
+      "date": "2026-11-27",
+      "title": "FAQ Nouvelle Énergie sur les droits de succession selon David Lisnard (mise à jour du 27 novembre 2026)",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-supprimer-les-droits-de-succession/",
+      "publisher": "Nouvelle Énergie",
+      "summary": "Page de questions-réponses du site de Nouvelle Énergie, mise à jour le 27 novembre 2026. Elle reprend la transmission des entreprises « totalement libérée des droits de succession » et la formule « totalement libérer l'héritage ». Elle ajoute le texte d'une réponse publiée par David Lisnard sur X le 10 novembre 2026, où il écrit proposer de supprimer les droits de mutation, l'IFI et les droits de succession en ligne directe.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-04",
+          "value": 2,
+          "quote": "je propose au contraire de supprimer les droits de mutation, l’IFI et les droits de succession en ligne directe.",
+          "note": "Remplace +1 (lisnard-2026-10-faq-succession, qui reprenait la proposition de son livre : barème allégé, taux marginal ramené à 20 %). La page mise à jour reproduit une proposition explicite à la première personne, tirée de sa publication du 10 novembre 2026 : supprimer les droits de succession en ligne directe. La mesure va au-delà d'une simple baisse."
+        },
+        {
+          "questionId": "eco-02",
+          "value": -2,
+          "quote": "je propose au contraire de supprimer les droits de mutation, l’IFI et les droits de succession en ligne directe.",
+          "inferred": true,
+          "note": "Même valeur que lisnard-ne-livre-noir (déduite) : il propose de supprimer l'IFI, le seul impôt sur la fortune qui subsiste. Rétablir un ISF sur l'ensemble du patrimoine en est l'exact contraire."
+        }
+      ]
+    },
+    {
+      "id": "lisnard-2026-11-figaro-magazine",
+      "date": "2026-11-27",
+      "title": "Entretien de David Lisnard au Figaro Magazine sur la sécurité et l'immigration (reproduit par Nouvelle Énergie)",
+      "sourceType": "interview",
+      "sourceUrl": "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/",
+      "publisher": "Nouvelle Énergie",
+      "summary": "Entretien de David Lisnard avec Carl Meeus paru dans le Figaro Magazine (en ligne le 26 novembre 2026) et reproduit le 27 novembre 2026 sur le site de Nouvelle Énergie. Sujets : justice des mineurs, délit de pillage, détention de délinquants dans des pays partenaires, doctrine de maintien de l'ordre, suppression de la carte scolaire au moins en milieu urbain, objectif de moins de 100 000 titres de séjour par an, « green card à la française », référendum par l'article 11, traitement de l'asile à l'étranger, visas et relations avec l'Algérie.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-02",
+          "value": 2,
+          "quote": "C’est pourquoi il y a nécessité de référendum pour sortir de l’étau des jurisprudences abusives, interprétatives, maximalistes, des hautes cours françaises et européennes. Cela passe par l’élargissement du champ de l’article 11 de la Constitution.",
+          "note": "Même valeur que lisnard-2026-10-jdnews. Dans sa réponse sur l'immigration, qui commence par « Il faut que la souveraineté populaire maîtrise les conditions du peuplement », il juge un référendum nécessaire et le lie à l'élargissement du champ de l'article 11 de la Constitution."
+        },
+        {
+          "questionId": "imm-08",
+          "value": 1,
+          "quote": "En revanche, je pense que Marine Le Pen fait une erreur en renonçant à revoir la perte de nationalité sur des binationaux délinquants.",
+          "inferred": true,
+          "note": "Position déduite : il juge que Marine Le Pen « fait une erreur » en renonçant à revoir la perte de nationalité des binationaux délinquants, ce qui le place en faveur de la déchéance pour des binationaux condamnés. La formulation est indirecte et sans mesure détaillée, d'où +1."
+        }
+      ]
+    },
+    {
       "id": "lisnard-2026-11-tribune-retraites",
       "date": "2026-11-17",
       "title": "Tribune « Pour une réforme des retraites qui réconcilie les générations »",
