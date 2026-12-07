@@ -2,6 +2,53 @@
   "candidateId": "villepin",
   "declarations": [
     {
+      "id": "villepin-2026-12-methode",
+      "date": "2026-12-07",
+      "title": "Un projet, une méthode : 20 propositions pour reprendre le contrôle du temps",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.lafrancehumaniste.fr/programme/mesures.html",
+      "publisher": "La France Humaniste",
+      "summary": "Page du Projet France 2027 « que porte Dominique de Villepin », sur le site de La France Humaniste, qui présente 20 propositions de calendrier en quatre temps (passation de pouvoirs, cent premiers jours, première année, quinquennat) : gouvernement de 12 ministères, négociation puis référendum sur les retraites, conférence sociale permanente, réforme constitutionnelle pour « conforter la Ve République », initiative diplomatique sur le Moyen-Orient, Fonds France, journée annuelle de référendums, vote de confiance systématique. La page n'est pas datée : la date retenue est celle de la consultation (7 décembre 2026) ; web.archive.org en conserve une première capture du 20 novembre 2026, dont le contenu n'a pas pu être relu.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "ins-01",
+          "value": -2,
+          "quote": "Proposition d’une réforme constitutionnelle pour conforter la V e République : charte sociale, charte environnementale, droits des femmes, réforme du CESE et du Plan.",
+          "inferred": true,
+          "note": "Même valeur (−2, déduite) que la chronique du 24 mai 2026, sur un texte plus précis : la proposition 3 prévoit une réforme constitutionnelle pour « conforter » la Ve République, ce qui exclut son remplacement par une VIe République issue d'une assemblée constituante."
+        }
+      ]
+    },
+    {
+      "id": "villepin-2026-11-lettre-candidature",
+      "date": "2026-11-20",
+      "title": "« Croire en la France », lettre aux Françaises et aux Français (Paris, 20 novembre 2026)",
+      "sourceType": "tribune",
+      "sourceUrl": "https://villepin.fr/",
+      "publisher": "Dominique de Villepin (site de campagne villepin.fr)",
+      "summary": "Lettre signée « Dominique de Villepin » et datée du 20 novembre 2026, par laquelle il annonce sa candidature à l'élection présidentielle de 2027. Il y décrit un « pourrissement » politique, économique et social, critique le macronisme, le Rassemblement national et La France insoumise, et présente un projet de renouveau démocratique et républicain.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-10",
+          "value": -1,
+          "quote": "Ce sont les lois immigration votées avec l’extrême droite ou les lois sécurité ou de présomption d’usage légitime de la force des forces de l’ordre, qui, maniées par un gouvernement douteux, deviendraient des armes de mise au pas redoutables.",
+          "note": "La phrase précédente présente ces lois comme « une part de l’héritage autoritaire » qui dévitalise « un peu plus notre démocratie ». Il range donc les lois de présomption d'usage légitime de la force des forces de l'ordre parmi les dérives autoritaires et en souligne le danger, sans proposer explicitement leur abrogation. Orientation défavorable, d'où −1."
+        }
+      ]
+    },
+    {
       "id": "villepin-2026-11-institutions",
       "date": "2026-11-23",
       "title": "Projet institutions : 20 propositions pour remettre la Ve République à l’endroit",

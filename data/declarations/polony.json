@@ -2,6 +2,36 @@
   "candidateId": "polony",
   "declarations": [
     {
+      "id": "polony-2026-11-train",
+      "date": "2026-11-17",
+      "title": "Le train doit de nouveau relier nos territoires",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.npolony.fr/projet/train",
+      "publisher": "Natacha Polony 2027 (npolony.fr)",
+      "summary": "Proposition « Train » publiée dans la rubrique « Le projet » du site de campagne, d'après sa vidéo du 17 novembre 2026 (selon la page, les phrases entre guillemets sont les siennes). Elle propose de régénérer le réseau, de faire passer la part du rail dans le transport de marchandises de 9 à 25 % en investissant au moins 2 milliards d'euros supplémentaires, et de garantir un niveau minimal de transport collectif dans chaque bassin de vie.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-11",
+          "value": 1,
+          "quote": "investir au moins 2 milliards d’euros supplémentaires dans les infrastructures et les terminaux",
+          "note": "Elle propose au moins 2 milliards d'euros d'investissement supplémentaire dans les infrastructures ferroviaires et les terminaux, au sein d'« un grand plan d'infrastructure ». L'effet sur la dette publique n'est pas évoqué."
+        },
+        {
+          "questionId": "log-07",
+          "value": 1,
+          "quote": "« Je veux également garantir » Dans chaque bassin de vie, un niveau minimal de transport collectif « avec des lignes et des gares pensées à partir des besoins des habitants »",
+          "inferred": true,
+          "note": "Position déduite et partielle : elle veut garantir un niveau minimal de transport collectif, lignes et gares comprises, dans chaque bassin de vie. La page déplore aussi les trains qui traversent un village sans s'y arrêter. Les écoles, les bureaux de poste et le cas des services déficitaires ne sont pas évoqués."
+        }
+      ]
+    },
+    {
       "id": "polony-2026-11-outre-mer",
       "date": "2026-11-29",
       "title": "« Outre-mer, aux avant-postes de la France » : programme Outre-mer (livre 01 du projet « Nous sommes la France »)",

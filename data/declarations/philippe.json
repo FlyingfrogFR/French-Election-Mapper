@@ -2,6 +2,30 @@
   "candidateId": "philippe",
   "declarations": [
     {
+      "id": "philippe-2026-12-audiovisuel-public-x",
+      "date": "2026-12-07",
+      "title": "Message sur le service public de l'audiovisuel (compte X officiel)",
+      "sourceType": "autre",
+      "sourceUrl": "https://x.com/EPhilippe_LH/status/2129981617951379787",
+      "publisher": "Édouard Philippe (compte X officiel @EPhilippe_LH)",
+      "summary": "Message publié le 7 décembre 2026 sur le compte X officiel d'Édouard Philippe (@EPhilippe_LH), accompagné d'une vidéo de son intervention devant l'Association de la presse présidentielle. Il y juge légitime l'existence d'un service public de l'audiovisuel, appelle à être exigeant avec lui et estime que la démocratie a intérêt à ce que ce service public demeure.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "num-02",
+          "value": -1,
+          "quote": "Il est légitime, dans un pays comme la France, qu’il y ait un service public de l’audiovisuel et il faut être exigeant avec lui. On a le droit de le critiquer. Mais notre démocratie a intérêt à avoir un service public qui demeure, exigeant avec lui-même.",
+          "inferred": true,
+          "note": "Position déduite : il défend le maintien d'un service public de l'audiovisuel (« qui demeure »), ce qui s'oppose à sa privatisation, mais il ne mentionne pas la privatisation elle-même, d'où −1 et non −2."
+        }
+      ]
+    },
+    {
       "id": "philippe-2026-11-programme-sante",
       "date": "2026-11-30",
       "title": "Programme – Santé",

@@ -2,6 +2,29 @@
   "candidateId": "attal",
   "declarations": [
     {
+      "id": "attal-2026-11-unicancer",
+      "date": "2026-11-24",
+      "title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu'il soigne",
+      "sourceType": "communique",
+      "sourceUrl": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+      "publisher": "attalpresident.fr (site officiel de campagne)",
+      "summary": "Compte rendu publié le 24 novembre 2026 sur le site de campagne de l'intervention de Gabriel Attal devant les équipes des centres de lutte contre le cancer réunies par Unicancer. Il y propose la vaccination obligatoire contre les papillomavirus entre 11 et 14 ans et un fonds de prévention alimenté par 10 % des recettes des taxes sur le tabac et l'alcool. Il propose aussi que les équipes de soins de proximité contactent directement les personnes qui n'ont pas réalisé leur dépistage, et que le délai d'inclusion d'un premier patient dans un essai clinique soit ramené à 90 jours.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "san-10",
+          "value": 1,
+          "quote": "Gabriel Attal propose de rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans, pour les filles comme pour les garçons.",
+          "note": "Même valeur et même mesure que dans le programme du 2 décembre 2026, qui reste la source la plus récente : l’obligation vaccinale est étendue à une nouvelle maladie (papillomavirus) pour les 11-14 ans, sans rien sur les soignants, d’où +1 pour une mesure partielle."
+        }
+      ]
+    },
+    {
       "id": "attal-2026-12-temps-davance",
       "date": "2026-12-02",
       "title": "« Prenons un temps d’avance. Ma vision pour la France » : les 74 engagements",
