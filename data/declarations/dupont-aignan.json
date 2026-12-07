@@ -2,6 +2,76 @@
   "candidateId": "dupont-aignan",
   "declarations": [
     {
+      "id": "dupont-aignan-2026-12-projet-culture",
+      "date": "2026-12-04",
+      "title": "Culture et patrimoine : Sauver notre patrimoine en péril !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Culture et patrimoine du projet de Debout la France, publiée le 2022-09-15 et mise à jour le 2026-12-04 (dateModified 2026-12-04T11:12:02Z). Elle présente 18 mesures, dont le doublement des crédits d'entretien du patrimoine, la restructuration de l'audiovisuel public autour de 2 chaînes de télévision et 2 de radio avec un budget divisé par deux, et le remplacement du pass Culture par un « ticket découverte culturelle ». Par rapport à la copie archivée du 2026-11-27, les changements sont des corrections de typographie et de rédaction. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "num-02",
+          "value": -1,
+          "quote": "Sauver l’audiovisuel public : Recentrer sur ses missions originelles d’intérêt général : impartialité, culture, langue française, mise en valeur de notre diversité régionale en métropole comme outre-mer, rayonnement de la France à l’étranger.",
+          "inferred": true,
+          "note": "Position déduite : la page veut « sauver » l'audiovisuel public, recentré sur ses missions et restructuré autour de 2 chaînes de télévision et 2 de radio, avec un budget divisé par deux. Aucune privatisation n'est prévue, mais le sort des autres chaînes n'est pas précisé. Même valeur que la version du 13/11/2026 (« mis en valeur » corrigé en « mise en valeur »)."
+        }
+      ]
+    },
+    {
+      "id": "dupont-aignan-2026-12-projet-immigration",
+      "date": "2026-12-04",
+      "title": "Immigration et assimilation : Maîtriser l'immigration et garantir la sécurité !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Immigration et assimilation du projet de Debout la France, publiée le 2022-09-15 et mise à jour le 2026-12-04 (dateModified 2026-12-04T11:28:34Z). Elle présente 27 mesures, dont le rétablissement du contrôle aux frontières par la sortie de Schengen, la suppression des aides sociales non contributives pour les étrangers et des quotas d'étudiants étrangers par filière et par pays avec obligation de retour. Par rapport à la copie archivée du 2026-11-30, les changements sont des corrections de typographie et de rédaction. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-09",
+          "value": -2,
+          "quote": "pour stopper le pillage des « cerveaux » des pays en développement et s’assurer que les filières choisies soient utiles aux pays d’origine, en exigeant que les étudiants retournent dans leur pays à la fin de leurs études, sauf exception justifiée par la France.",
+          "note": "Mesure « Créer des quotas d’étudiants étrangers par filière et par pays » : les étudiants doivent rentrer dans leur pays à la fin de leurs études, sauf exception justifiée par la France. Même valeur que la version du 03/03/2026, dont le texte portait « exception justifiée » sans « sauf »."
+        }
+      ]
+    },
+    {
+      "id": "dupont-aignan-2026-12-projet-justice",
+      "date": "2026-12-04",
+      "title": "Justice : Rendre la justice au nom du peuple français !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/justice/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Justice du projet de Debout la France, publiée le 2022-09-15 et mise à jour le 2026-12-04 (dateModified 2026-12-04T11:17:10Z). Elle présente 18 mesures, dont le rétablissement et l'élargissement des peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants et soignants, l'extension de la récidive à toute nouvelle infraction, l'expulsion des délinquants étrangers en fin de peine et un plan d'urgence portant le budget de la justice de 10,1 à 15 milliards d'euros. Par rapport à la copie archivée du 2026-11-27, les changements sont des corrections de typographie et de rédaction. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-08",
+          "value": 1,
+          "quote": "Pour atteindre le même niveau, la France devra faire passer le budget de la justice de 10,1 milliards à 15 milliards.",
+          "note": "Hausse d'environ 50 % du budget de la justice, sans échéance précise : ce n'est pas un doublement en cinq ans. Même valeur que la version du 10/06/2026, citation mise à jour (virgules ajoutées au texte)."
+        }
+      ]
+    },
+    {
       "id": "dupont-aignan-2026-11-salon-des-maires",
       "date": "2026-11-27",
       "title": "Au Salon des Maires, j’ai présenté mes 25 mesures pour redonner vie à nos communes",

@@ -1280,10 +1280,40 @@
       "partyShort": "ÉCO",
       "status": "designated",
       "declaredOn": "2025-12-08",
-      "statusNote": "Désignée le 8 décembre 2025 (86 %) candidate des Écologistes pour la primaire de la gauche unitaire. Cette primaire ayant été abandonnée, une motion du conseil fédéral adoptée à 69,44 % (résultat annoncé le 21 septembre 2026) maintient sa candidature jusqu'à un référendum interne des adhérents (10-13 décembre 2026), qui choisiront entre cette candidature et le soutien à un candidat d'une autre formation de gauche. Le 18 novembre 2026, sur France 2, elle s'est dite prête « à travailler à une coalition autour de la candidature de Jean-Luc Mélenchon », en demandant une semaine de discussions avec La France insoumise sur un accord de gouvernement, un accord pour les élections législatives, un accord programmatique et un dispositif de campagne commun ; elle a précisé être « toujours candidate à la présidentielle ».",
+      "statusNote": "Désignée le 8 décembre 2025 (86 %) candidate des Écologistes pour la primaire de la gauche unitaire. Cette primaire ayant été abandonnée, une motion du conseil fédéral adoptée à 69,44 % (résultat annoncé le 21 septembre 2026) maintient sa candidature jusqu'à un vote des adhérents prévu du 10 au 13 décembre 2026. Le 30 novembre 2026, elle a annoncé un projet d'accord de coalition entre Les Écologistes et La France insoumise, qui prévoit « le soutien commun à la candidature de Jean-Luc Mélenchon » et sur lequel les adhérents des Écologistes se prononceront lors de ce vote ; le 1er décembre, le journal de campagne de son site indique : « C'est l'option que je soutiendrai lors du vote des militant·es de notre mouvement en décembre. »",
       "primary": null,
       "website": "https://marinetondelier.fr/",
       "sources": [
+        {
+          "title": "Les Écologistes — communiqué « Projet de protocole d'accord entre La France Insoumise et Les Écologistes » (publié le 30 nov. 2026)",
+          "url": "https://lesecologistes.fr/posts/3TMq2Hqg0yfzLLevIi8LIJ/projet-de-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "La France insoumise — Communiqué « Un projet d'accord historique entre la France insoumise et les Écologistes » (« Les adhérents des Écologistes se prononceront sur cet accord entre le 10 et le 13 décembre prochain. »)",
+          "url": "https://lafranceinsoumise.fr/2026/11/30/communique-un-projet-daccord-historique-entre-la-france-insoumise-et-les-ecologistes/",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Projet de protocole d'accord entre La France Insoumise et Les Écologistes, PDF publié sur marinetondelier.fr (« Cet accord prévoit le soutien commun à la candidature de Jean-Luc Mélenchon »)",
+          "url": "https://marinetondelier.fr/s/Projet-de-protocole-daccord-entre-La-France-Insoumise-et-Les-Ecologistes.pdf",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "marinetondelier.fr — Journal de campagne, épisode 57 « En route vers la coalition ! » (1er déc. ; « C'est l'option que je soutiendrai lors du vote des militant·es de notre mouvement en décembre. »)",
+          "url": "https://marinetondelier.fr/journal-de-campagne/coalition",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "LCP — Présidentielle, législatives, Ukraine, 6e République : ce que contient l'accord entre les insoumis et les écologistes (« Marine Tondelier l'a annoncé ce lundi soir » ; accord « qui doit encore être validé par les adhérents écologistes à la mi-décembre »)",
+          "url": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels (mise à jour le 3 décembre 2026 : Marine Tondelier « temporise jusqu'à un vote des militants de son parti prévu le 13 décembre »)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+          "date": "2026-12-03"
+        },
         {
           "title": "LCP — Présidentielle 2027: Marine Tondelier \"prête\" à une \"coalition\" autour de Jean-Luc Mélenchon (« Toujours candidate à l'élection présidentielle de 2027 » ; vote des adhérents « Du 10 au 13 décembre »)",
           "url": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-prete-a-une-coalition-autour-de-jean-luc-melenchon",
@@ -1632,7 +1662,7 @@
       "declaredOn": "2026-08-23",
       "statusNote": "Vidéaste, il a annoncé sa candidature à l'élection présidentielle de 2027 dans une vidéo publiée sur Instagram le 23 août 2026 ; il avait déjà annoncé une candidature en 2017, sans figurer parmi les candidat·es retenu·es. Il doit encore réunir les 500 parrainages d'élus.",
       "primary": null,
-      "website": null,
+      "website": "https://elvita2027.com/",
       "sources": [
         {
           "title": "La Dépêche — Présidentielle 2027 : le vidéaste Sylvain Durif, connu comme le « Grand monarque » ou encore le « Christ Cosmique », annonce se présenter aux prochaines élections, il avait déjà été candidat en 2017",

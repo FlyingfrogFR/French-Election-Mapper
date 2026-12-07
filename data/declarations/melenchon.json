@@ -2,6 +2,184 @@
   "candidateId": "melenchon",
   "declarations": [
     {
+      "id": "melenchon-2026-12-accords-coalition",
+      "date": "2026-12-01",
+      "title": "Les accords de coalition (La France insoumise – Les Écologistes ; La France insoumise – Génération·s)",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "La page « Les accords de coalition » de la rubrique Programme du site de campagne reproduit deux ensembles de textes. Le premier est le projet de protocole d'accord et l'accord de coalition entre La France insoumise et Les Écologistes, soumis au vote des adhérents écologistes du 10 au 13 décembre. Il présente des « priorités communes » défendues « en complément » des programmes respectifs, ainsi que le soutien à la candidature de Jean-Luc Mélenchon, « porteur du programme l'Avenir en commun ». Le second est le projet de protocole et la déclaration conjointe LFI–Génération·s, qui prévoient le soutien à la candidature de Jean-Luc Mélenchon et des priorités programmatiques communes. La page n'affiche pas de date : le 1er décembre 2026 est la date de publication donnée par les métadonnées du site, au lendemain du communiqué LFI du 30 novembre annonçant le projet d'accord.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-01",
+          "value": -2,
+          "quote": "Nous planifierons la sortie du nucléaire, avec l'arrêt progressif du parc constitué de centrales vieillissantes, et la fin des nouveaux programmes EPR-2 et des petits réacteurs modulaires (SMR).",
+          "note": "Fin des nouveaux programmes EPR-2 et des petits réacteurs modulaires, donc aucun réacteur supplémentaire ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "env-02",
+          "value": 2,
+          "quote": "Nous planifierons la sortie du nucléaire, avec l'arrêt progressif du parc constitué de centrales vieillissantes, et la fin des nouveaux programmes EPR-2 et des petits réacteurs modulaires (SMR).",
+          "note": "Sortie planifiée du nucléaire par l'arrêt progressif du parc ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "env-07",
+          "value": -2,
+          "quote": "la fin des pesticides les plus dangereux, à commencer par l'acétamipride et le flupyradifurone",
+          "note": "Sens inverse de l'affirmation : le texte prévoit la fin de l'acétamipride, un néonicotinoïde, et du flupyradifurone, et non leur réautorisation ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "agr-06",
+          "value": 2,
+          "quote": "Nous interdirons par ailleurs les fermes usines et les pratiques de chasse les plus cruelles (chasse à courre, chasse à la glu, déterrage des blaireaux, etc.)",
+          "note": "Encadrement par l'interdiction de certaines pratiques de chasse (pas de « jours sans chasse ») ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "imm-04",
+          "value": 2,
+          "quote": "Nous garantirons le droit d'asile, rétablirons le droit du sol et nous régulariserons les travailleur·ses, les étudiant·es et les parents d'enfants scolarisés sans-papiers.",
+          "note": "Régularisation des travailleurs sans papiers, sans restriction aux métiers en tension ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "imm-05",
+          "value": -2,
+          "quote": "Nous garantirons le droit d'asile, rétablirons le droit du sol et nous régulariserons les travailleur·ses, les étudiant·es et les parents d'enfants scolarisés sans-papiers.",
+          "note": "Sens inverse de l'affirmation : le droit du sol serait rétabli ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "san-06",
+          "value": 2,
+          "quote": "Nous légaliserons et encadrerons la consommation, la production et la vente de cannabis dans des conditions permettant de lutter contre l'addiction.",
+          "note": "Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "san-01",
+          "value": 2,
+          "quote": "Une panoplie de mesures sera prise pour faire disparaître les déserts médicaux comme un maillage de centres de santé publics en exercice salarié et de maisons de santé pluriprofessionnelles, la régulation de l'installation des médecins",
+          "note": "Régulation de l'installation des médecins contre les déserts médicaux ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "tra-01",
+          "value": 2,
+          "quote": "Nous avons l'ambition de revenir à la retraite à 60 ans avec 40 annuités, en commençant par l'abrogation de la réforme Borne.",
+          "note": "Abrogation de la « réforme Borne », c'est-à-dire la réforme des retraites de 2023 ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "tra-02",
+          "value": 2,
+          "quote": "reprenant la marche de la réduction du temps de travail dans la semaine et au moment du départ à la retraite, que nous rétablirons à 60 ans",
+          "note": "Déclaration conjointe LFI–Génération·s : la retraite serait rétablie à 60 ans ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "tra-04",
+          "value": 2,
+          "quote": "Nous augmenterons le SMIC à 1700 euros net en accompagnant particulièrement les TPE/PME.",
+          "note": "SMIC porté à 1 700 euros net ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "eco-07",
+          "value": 2,
+          "quote": "Nous bloquerons les prix de l'énergie, du carburant et d'un panier de produits de première nécessité.",
+          "note": "Blocage des prix d'un panier de produits de première nécessité, de l'énergie et du carburant ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "log-08",
+          "value": 2,
+          "quote": "Nous gèlerons les loyers, dans le temps nécessaire au déploiement de l'encadrement des loyers, faciliterons la réquisition des logements vides, mettrons en place une garantie universelle des loyers",
+          "note": "Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "eco-02",
+          "value": 2,
+          "quote": "Cela passera aussi par le retour et le renforcement de l'ISF transformé en ISF climatique",
+          "note": "Retour et renforcement de l'ISF, transformé en ISF climatique ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "eco-08",
+          "value": 2,
+          "quote": "nous supprimerons les niches fiscales injustes, inefficaces ou écologiquement nuisibles",
+          "note": "Même valeur que la source actuelle."
+        },
+        {
+          "questionId": "ins-01",
+          "value": 2,
+          "quote": "Pour rompre avec la monarchie présidentielle, il faudra passer à la 6 e République par la convocation d'une Assemblée constituante.",
+          "note": "Déclaration conjointe LFI–Génération·s ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "ins-02",
+          "value": 2,
+          "quote": "Nous commencerons par l'instauration du référendum d'initiative citoyenne, y compris révocatoire, la proportionnelle aux élections législatives, la fin des votes bloqués du Parlement",
+          "note": "RIC, y compris révocatoire ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "ins-03",
+          "value": 2,
+          "quote": "Nous commencerons par l'instauration du référendum d'initiative citoyenne, y compris révocatoire, la proportionnelle aux élections législatives, la fin des votes bloqués du Parlement",
+          "note": "Proportionnelle aux élections législatives, au-delà d'une simple « part » ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "num-05",
+          "value": 2,
+          "quote": "La protection de la démocratie doit aussi passer par le vote d'une loi de déconcentration de la propriété des médias et des industries culturelles pour empêcher la monopolisation des moyens d'informations dans les mains de quelques milliardaires.",
+          "note": "Loi de déconcentration de la propriété des médias ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "num-04",
+          "value": -1,
+          "quote": "Nous engagerons un moratoire sur les centres de données non-souverains.",
+          "note": "Opposition partielle : le moratoire ne vise que les centres de données non souverains ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "eur-06",
+          "value": 2,
+          "quote": "Nous agirons dans ce sens en prononçant un embargo strict sur les livraisons d'armes et des biens à double usage au gouvernement israélien et la suspension de l'accord de coopération entre l'Union européenne et Israël.",
+          "note": "Embargo sur les armes et suspension de l'accord entre l'UE et Israël (appelé ici « accord de coopération ») ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "eur-09",
+          "value": 2,
+          "quote": "nous refuserons, pour l'application de notre accord de coalition, le pacte budgétaire, le droit de la concurrence lorsqu'il remet en cause les services publics et nous rejetterons les traités de libre-échange.",
+          "note": "Refus du pacte budgétaire pour appliquer l'accord, avec des dérogations temporaires aux règles européennes « dans le respect de l'État de droit » ; même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-12-plan-eau",
+      "date": "2026-12-01",
+      "title": "Comment nous allons faire de l'eau un bien commun (plan thématique Eau)",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/plans-thematiques/eau/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Ce plan thématique, publié sur le site de campagne en complément de L'Avenir en commun, porte sur l'eau : gestion 100 % publique, « règle bleue », moratoire sur les mégabassines, sortie planifiée des pesticides et agences écorégionales du cycle de l'eau. La page n'affiche pas de date : le 1er décembre 2026 est la date de mise en ligne donnée par les métadonnées du site, jour du dépôt du PDF (wp-content/uploads/2026/12/plan_EAU_web.pdf).",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-13",
+          "value": -2,
+          "quote": "Décréterons un moratoire immédiat sur les mégabassines car elles pompent les nappes dont dépendent les zones humides",
+          "note": "Sens inverse de l'affirmation : moratoire immédiat sur les mégabassines ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "agr-08",
+          "value": 2,
+          "quote": "Limitant les prélèvements agro-industriels en étiage",
+          "note": "Limitation des prélèvements agro-industriels en période d'étiage (basses eaux), dans la partie « S'adapter face aux sécheresses » ; le plan prévoit aussi de réduire d'abord les prélèvements des plus gros consommateurs, agriculture comprise ; même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
       "id": "melenchon-2026-11-droit-alimentation",
       "date": "2026-11-30",
       "title": "Réponse de la France insoumise au manifeste pour garantir le droit à l’alimentation",

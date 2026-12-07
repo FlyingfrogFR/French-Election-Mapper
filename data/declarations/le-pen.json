@@ -2,6 +2,30 @@
   "candidateId": "le-pen",
   "declarations": [
     {
+      "id": "le-pen-2026-12-x-pluralisme",
+      "date": "2026-12-07",
+      "title": "Message sur X : règles sur le pluralisme et repreneurs de l'audiovisuel public",
+      "sourceType": "autre",
+      "sourceUrl": "https://x.com/MLP_officiel/status/2129906286728790357",
+      "publisher": "Marine Le Pen (compte X officiel @MLP_officiel)",
+      "summary": "Message publié le 7 décembre 2026 sur le compte X officiel de Marine Le Pen, avec un extrait vidéo : elle estime que les règles sur le pluralisme existent déjà et qu'il n'y a pas de raison de les modifier, et souhaite que les repreneurs du service public de l'audiovisuel soient des groupes français atteignant une taille critique face à la concurrence étrangère.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "num-05",
+          "value": -1,
+          "quote": "Les règles sur le pluralisme existent déjà, tout le monde y est soumis : il n'y a pas de raison de les modifier. Idéalement, je souhaite que les repreneurs du service public de l'audiovisuel soient des groupes français, pour atteindre une taille critique face à la concurrence étrangère",
+          "inferred": true,
+          "note": "Position déduite, limitée à −1 : le message ne nomme pas la concentration des médias, mais refuse de modifier les règles existantes sur le pluralisme et souhaite que les repreneurs de l'audiovisuel public soient des groupes français atteignant une « taille critique »."
+        }
+      ]
+    },
+    {
       "id": "le-pen-2026-11-construction",
       "date": "2026-11-19",
       "title": "« Libérer la construction » : au Grand Oral de la Construction, Marine Le Pen présente son plan pour le logement",

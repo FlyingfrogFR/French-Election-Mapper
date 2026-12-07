@@ -2,6 +2,43 @@
   "candidateId": "platret",
   "declarations": [
     {
+      "id": "platret-2026-12-voile-partout",
+      "date": "2026-12-06",
+      "title": "Message publié sur X le 6 décembre 2026 sur une avocate venue voilée prêter serment à Lyon",
+      "sourceType": "autre",
+      "sourceUrl": "https://x.com/gillesplatret/status/2129535299214561543",
+      "publisher": "Gilles Platret (compte X officiel @gillesplatret)",
+      "summary": "Message publié sur son compte X après qu'une avocate s'est présentée voilée pour prêter serment devant la cour d'appel de Lyon, démarche qu'il qualifie de « manœuvre d'entrisme ». Il écrit que « la priorité, c'est d'interdire le voile partout, y compris dans l'espace public » et qu'il s'agira de « démanteler tous les établissements scolaires qui fomentent l'éclatement de l'unité nationale ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "lib-01",
+          "value": 2,
+          "quote": "La priorité, c'est d'interdire le voile partout, y compris dans l'espace public",
+          "note": "Confirme le +2 du communiqué du 9 octobre : il propose d'interdire le voile « partout », y compris dans l'espace public ; l'interdiction vise le voile, et non l'ensemble des signes religieux ostensibles."
+        },
+        {
+          "questionId": "lib-10",
+          "value": 2,
+          "quote": "La priorité, c'est d'interdire le voile partout, y compris dans l'espace public",
+          "inferred": true,
+          "note": "Déduite : l'interdiction du voile « partout » couvre les accompagnatrices de sorties scolaires et les compétitions sportives, que le message ne cite pas ; confirme le +2 déduit du communiqué du 9 octobre."
+        },
+        {
+          "questionId": "lib-02",
+          "value": 1,
+          "quote": "La priorité, c'est d'interdire le voile partout, y compris dans l'espace public",
+          "inferred": true,
+          "note": "Déduite : l'interdiction du voile « partout » inclut l'université, que le message ne cite pas ; +1 car seule l'interdiction du voile est proposée, et non celle de l'ensemble des signes religieux ostensibles."
+        }
+      ]
+    },
+    {
       "id": "platret-2026-10-message-17-octobre",
       "date": "2026-10-19",
       "title": "Message publié sur X le 19 octobre 2026 après les violences du 17 octobre",
