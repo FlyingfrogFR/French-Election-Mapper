@@ -2,6 +2,139 @@
   "candidateId": "labib",
   "declarations": [
     {
+      "id": "labib-2026-12-breve-vote-16-ans",
+      "date": "2026-12-05",
+      "title": "Brève du NPA-Révolutionnaires du 5 décembre 2026 — « Droite de vote à 16 ans : chiche ? »",
+      "sourceType": "autre",
+      "sourceUrl": "https://npa-revolutionnaires.org/articles/droite-de-vote-a-16-ans-chiche",
+      "publisher": "NPA-Révolutionnaires",
+      "summary": "Brève non signée publiée le 5 décembre 2026 dans la rubrique « Brèves » du site du NPA-Révolutionnaires. Elle se prononce pour le droit de vote à 16 ans, présenté comme « une question d'équité et de bons sens », tout en estimant que le bulletin de vote « ne changera pas le sort des jeunes », qui devront continuer à se battre.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "ins-09",
+          "value": 2,
+          "quote": "Si à 16 ans on a le droit de travailler, de payer des impôts, de vivre dans un logement insalubre, d’étudier dans un lycée déglingué ou de se faire matraquer par la police, on doit aussi avoir le droit d’exprimer son opinion dans un vote.",
+          "note": "Brève non signée du parti dont elle est la candidate désignée : soutien explicite au droit de vote à 16 ans (« une question d'équité et de bons sens »), avec la réserve que le bulletin de vote « ne changera pas le sort des jeunes »."
+        }
+      ]
+    },
+    {
+      "id": "labib-2026-12-breve-ame",
+      "date": "2026-12-04",
+      "title": "Brève du NPA-Révolutionnaires du 4 décembre 2026 — « Amputation de l’AME : un vote raciste et visant les plus précaires »",
+      "sourceType": "autre",
+      "sourceUrl": "https://npa-revolutionnaires.org/articles/amputation-de-lame-un-vote-raciste-et-visant-les-plus-precaires",
+      "publisher": "NPA-Révolutionnaires",
+      "summary": "Brève non signée publiée le 4 décembre 2026 dans la rubrique « Brèves » du site du NPA-Révolutionnaires, sur le vote du Sénat du 3 décembre 2026 qui réduit d'un tiers le budget de l'aide médicale de l'État (de 1,2 milliard à 800 millions d'euros) et soumet les soins « non urgents » des bénéficiaires à un accord préalable de l'assurance maladie. Son titre qualifie ce vote de « raciste ». Elle réclame la régularisation de tous les sans-papiers et le droit à l'assurance maladie « pour tous et toutes sans discrimination ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "soc-03",
+          "value": -2,
+          "quote": "Régularisation de tous les sans-papiers et droit à l’assurance maladie pour tous et toutes sans discrimination !",
+          "inferred": true,
+          "note": "Brève non signée du parti dont elle est la candidate désignée : elle qualifie de « vote raciste » la réduction d'un tiers du budget de l'AME et l'accord préalable pour les soins « non urgents », et réclame l'assurance maladie pour tous sans discrimination, d'où un rejet déduit a fortiori de la suppression de l'AME ou de sa réduction à l'urgence."
+        }
+      ]
+    },
+    {
+      "id": "labib-2026-11-meeting-lancement",
+      "date": "2026-11-30",
+      "title": "Intervention de Selma Labib, conductrice de bus et candidate du NPA-R, au meeting du 28 novembre 2026 à Paris",
+      "sourceType": "discours",
+      "sourceUrl": "https://npa-revolutionnaires.org/articles/meeting-de-lancement-de-campagne-de-selma-labib-conductrice-de-bus-et-candidate-du-npa-r",
+      "publisher": "NPA-Révolutionnaires",
+      "summary": "Texte de l'intervention prononcée par Selma Labib le 28 novembre 2026 à Paris, au meeting de lancement de sa campagne, publié le 30 novembre sur le site du NPA-R. Elle y défend l'engagement politique des travailleurs, la liberté de circulation et d'installation, l'interdiction de tous les licenciements, l'expropriation des grands groupes et une ligne internationaliste opposée au militarisme.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-01",
+          "value": -2,
+          "quote": "L’unité de notre classe, c’est la liberté de circulation et d’installation.",
+          "inferred": true,
+          "note": "Déduite : revendiquer la liberté de circulation et d'installation est incompatible avec une forte réduction de l'immigration légale par quotas, qui ne sont pas discutés ; même valeur que la brève du 29 novembre 2026."
+        },
+        {
+          "questionId": "imm-06",
+          "value": 2,
+          "quote": "L’unité de notre classe, c’est la liberté de circulation et d’installation.",
+          "inferred": true,
+          "note": "Déduite : liberté de circulation et d'installation pour tous ; l'asile n'est pas traité en tant que tel. Même valeur que la brève du 29 novembre 2026."
+        },
+        {
+          "questionId": "eur-12",
+          "value": -2,
+          "quote": "L’unité de notre classe, c’est « de l’air, ouvrons les frontières ». Patrons et gouvernements nous divisent pour nous attaquer tous.",
+          "note": "Elle reprend le mot d'ordre « ouvrons les frontières », à l'opposé du rétablissement de contrôles permanents aux frontières ; même valeur que l'intervention du 7 septembre 2026."
+        },
+        {
+          "questionId": "tra-11",
+          "value": 2,
+          "quote": "Et après tout ça, c’est à nous qu’on rit au nez quand on assume de défendre, dans la campagne présidentielle comme dans les luttes, l’interdiction de tous les licenciements et le partage du temps de travail sans perte de salaire ?",
+          "inferred": true,
+          "note": "Déduite : elle défend dans la campagne présidentielle « l'interdiction de tous les licenciements », ce qui inclut ceux des entreprises qui versent des dividendes ; même valeur que les déclarations précédentes."
+        },
+        {
+          "questionId": "tra-10",
+          "value": 2,
+          "quote": "Et après tout ça, c’est à nous qu’on rit au nez quand on assume de défendre, dans la campagne présidentielle comme dans les luttes, l’interdiction de tous les licenciements et le partage du temps de travail sans perte de salaire ?",
+          "inferred": true,
+          "note": "Déduite : elle défend « le partage du temps de travail sans perte de salaire » dans la campagne comme dans les luttes ; ni les 32 heures, ni la semaine de quatre jours, ni la voie législative ne sont nommées. Même valeur que le tract de campagne du 28 septembre 2026."
+        },
+        {
+          "questionId": "soc-06",
+          "value": -2,
+          "quote": "Et pour faire passer cette politique en faveur des propriétaires les plus riches, ils ont ajouté une mesure raciste : un amendement qui introduit une carence d’un an pour les APL des étrangers hors Union européenne.",
+          "inferred": true,
+          "note": "Remplace −1 déduit de la brève non signée du 2 octobre 2026 : la candidate elle-même qualifie ici de « mesure raciste » une simple carence d'un an pour les APL des étrangers hors UE, ce qui exclut a fortiori une condition de cinq ans de résidence ; elle ajoute que « l'unité de notre classe c'est l'égalité des droits entre Français et étrangers »."
+        },
+        {
+          "questionId": "env-12",
+          "value": 1,
+          "quote": "Cette semaine, les meilleurs défenseurs des 4 % des propriétaires qui possèdent la moitié des logements locatifs en France, à savoir le gouvernement, et ses alliés de LR et du RN ont voté ensemble un amendement pour supprimer toute interdiction de location pour cause de DPE trop dégradé.",
+          "inferred": true,
+          "note": "Déduite : elle reproche au gouvernement, à LR et au RN d'avoir voté la suppression de « toute interdiction de location » pour DPE dégradé, qu'elle présente comme une politique « en faveur des propriétaires les plus riches » ; le calendrier n'est pas discuté, d'où +1."
+        },
+        {
+          "questionId": "lib-09",
+          "value": 1,
+          "quote": "C’est bien joli de mettre l’IVG dans la Constitution ou de voter une prétendue « loi intégrale », mais l’égalité réelle, elle se défend concrètement, elle nécessite des euros et des heures de travail dans des conditions dignes, et ça, ça passe par nos luttes !",
+          "inferred": true,
+          "note": "Déduite : juste après avoir salué les grévistes du 3919, numéro d'urgence pour les femmes victimes de violences, elle juge qu'une « loi intégrale » ne suffit pas et que l'égalité réelle « nécessite des euros et des heures de travail » ; ni budget dédié ni juridictions spécialisées ne sont nommés, d'où +1."
+        },
+        {
+          "questionId": "def-01",
+          "value": -2,
+          "quote": "Ceux qui nous attaquent au quotidien ne nous défendront jamais et les budgets militaires ne serviront jamais à nous défendre.",
+          "inferred": true,
+          "note": "Déduite : elle affirme que les budgets militaires « ne serviront jamais à nous défendre » et dénonce les 10 milliards d'euros du porte-avions ; le seuil de 3 % du PIB n'est pas discuté. Même valeur que le tract de campagne du 28 septembre 2026."
+        },
+        {
+          "questionId": "log-07",
+          "value": 1,
+          "quote": "Et pourtant, on trie les patients à l’hôpital, on ferme les gares des plus petits coins reculés, on fait rouler des bus dans lesquels il fait plus de 45 degrés, on ferme les écoles quand on ne sait pas les rafraichir…",
+          "inferred": true,
+          "note": "Déduite : elle dénonce la fermeture des « gares des plus petits coins reculés » parmi les atteintes aux services « essentiels » ; le critère du déficit n'est pas discuté, d'où +1, même valeur que la lettre aux maires du 23 septembre 2026."
+        }
+      ]
+    },
+    {
       "id": "labib-2026-11-breve-espagne",
       "date": "2026-11-29",
       "title": "Brève du NPA-Révolutionnaires du 29 novembre 2026 — « Espagne : huit migrants retrouvés morts au large des Canaries »",

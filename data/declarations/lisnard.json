@@ -2,6 +2,30 @@
   "candidateId": "lisnard",
   "declarations": [
     {
+      "id": "lisnard-2026-12-grand-oral-tourisme",
+      "date": "2026-12-04",
+      "title": "Compte rendu du Grand Oral du tourisme de David Lisnard (1er décembre 2026)",
+      "sourceType": "communique",
+      "sourceUrl": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+      "publisher": "Nouvelle Énergie",
+      "summary": "Compte rendu publié le 4 décembre 2026 par Nouvelle Énergie de l'intervention de David Lisnard au Grand Oral du tourisme le 1er décembre : objectif de 100 milliards d'euros de recettes touristiques, baisse de l'impôt sur les sociétés, suppression de la C3S, stabilité fiscale, baisse des cotisations, rescrit préfectoral, réforme de l'indemnisation du chômage et maintien de l'affectation de la taxe de séjour.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-05",
+          "value": 1,
+          "quote": "David Lisnard a également plaidé pour une réforme des conditions et des durées d’indemnisation du chômage, afin de renforcer les incitations au travail.",
+          "inferred": true,
+          "note": "Même valeur que lisnard-ne-questions, sur une formulation plus précise : la réforme « des durées d'indemnisation du chômage » vise à « renforcer les incitations au travail », ce qui implique une réduction de la durée sans que celle-ci soit écrite, d'où +1 déduit."
+        }
+      ]
+    },
+    {
       "id": "lisnard-2026-11-faq-agriculteurs",
       "date": "2026-11-27",
       "title": "FAQ Nouvelle Énergie : quel candidat défend les agriculteurs ? (mise à jour du 27 novembre 2026)",

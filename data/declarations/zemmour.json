@@ -2,6 +2,93 @@
   "candidateId": "zemmour",
   "declarations": [
     {
+      "id": "zemmour-2026-12-telegram-droits-succession",
+      "date": "2026-12-02",
+      "title": "Message du 2 décembre 2026 : suppression totale des droits de succession en ligne directe",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8182?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 2 décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec des photos ; seul le texte est encodé. Il annonce la suppression totale des droits de succession en ligne directe, des parents aux enfants. Il prend l'exemple des domaines viticoles, des tonnelleries et des pépinières bâtis sur plusieurs générations, et qualifie ces droits d'« impôt le plus injuste qui soit ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-04",
+          "value": 2,
+          "quote": "Je supprimerai totalement les droits de succession en ligne directe, des parents aux enfants.",
+          "note": "Même valeur que le message du 26 novembre 2026 : la suppression totale des droits de succession en ligne directe va au-delà de la réduction énoncée."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-12-telegram-narcotrafic",
+      "date": "2026-12-02",
+      "title": "Message du 2 décembre 2026 : cinq mesures contre le narcotrafic et l'insécurité",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8175?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 2 décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, accompagné de visuels ; seul le texte est encodé. En réponse à une question posée la veille à Bordeaux, où il donnait la parole au public, il présente cinq mesures contre le narcotrafic et l'insécurité : peines planchers dès la première condamnation pour violence, effraction ou trafic de stupéfiants ; suppression du juge d'application des peines ; 100 000 places de prison en 24 mois ; amende de 5 000 euros pour usage de drogue et dépistages multipliés ; amende d'au moins 100 000 euros pour toute participation au trafic.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-01",
+          "value": 2,
+          "quote": "Je rétablirai les peines planchers dès la première condamnation pour violence, effraction ou trafic de stupéfiants.",
+          "note": "Même valeur que le message du 24 novembre 2026 : les peines planchers sont prévues dès la première condamnation pour violence, effraction ou trafic de stupéfiants, donc a fortiori pour les récidivistes de ces infractions, ce qui va au-delà de l'énoncé."
+        },
+        {
+          "questionId": "sec-02",
+          "value": 2,
+          "quote": "Je construirai 100 000 places de prison en 24 mois.",
+          "note": "Même valeur et même mesure que la page « Nos priorités » (100 000 places en 24 mois), au-delà des 20 000 places de l'énoncé."
+        },
+        {
+          "questionId": "sec-13",
+          "value": 2,
+          "quote": "Je porterai l’amende pour usage de drogue à 5 000 euros et je multiplierai les dépistages.",
+          "note": "Aucune position n'était enregistrée selon data:brief (le message du 1er décembre 2026 propose la même amende) : l'amende pour usage de drogue est portée à 5 000 euros, avec davantage de dépistages ; le message ne dit rien du casier judiciaire."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-12-telegram-amende-consommateurs",
+      "date": "2026-12-01",
+      "title": "Message du 1er décembre 2026 : amende de 5 000 euros pour les consommateurs de drogue et 100 000 places de prison",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8166?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 1er décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec une vidéo ; seul le texte du message est encodé. Évoquant une jeune femme tuée à Marseille en 2020 dans une guerre entre trafiquants de drogue, il annonce une amende de 5 000 euros pour chaque consommateur pris en flagrant délit, l'arrestation de tous les trafiquants « jusqu'aux petits guetteurs » et la construction de 100 000 places de prison.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-13",
+          "value": 2,
+          "quote": "J’infligerai 5 000 euros d’amende à chaque consommateur pris en flagrant délit.",
+          "note": "Aucune position n'était enregistrée : le message propose une amende de 5 000 euros pour chaque consommateur pris en flagrant délit, soit une amende systématique ; il ne dit rien du casier judiciaire."
+        },
+        {
+          "questionId": "sec-02",
+          "value": 2,
+          "quote": "J’arrêterai tous les trafiquants, jusqu’aux petits guetteurs, et je construirai 100 000 places de prison pour les y mettre.",
+          "note": "Même valeur que la page « Nos priorités » (100 000 places en 24 mois) ; le message ne précise pas de délai ; 100 000 places, c'est au-delà des 20 000 de l'énoncé."
+        }
+      ]
+    },
+    {
       "id": "zemmour-2026-11-telegram-deficit-public",
       "date": "2026-11-29",
       "title": "Message du 29 novembre 2026 : un programme de baisse des dépenses pour combler le déficit public",

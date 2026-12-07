@@ -2,6 +2,30 @@
   "candidateId": "le-maire",
   "declarations": [
     {
+      "id": "le-maire-2026-12-occident",
+      "date": "2026-12-01",
+      "title": "La fin de l’Occident est une chance pour l’Europe",
+      "sourceType": "tribune",
+      "sourceUrl": "https://legrandcontinent.eu/fr/2026/12/01/la-fin-de-loccident-est-une-chance-pour-leurope/",
+      "publisher": "Le Grand Continent (texte signé Bruno Le Maire)",
+      "summary": "Texte signé par Bruno Le Maire et publié le 1er décembre 2026 dans Le Grand Continent. Il analyse la rencontre de Shenzhen entre Xi Jinping, Donald Trump et Vladimir Poutine. Il appelle les Européens à écrire leur propre récit autour de quatre axes : la prospérité, la sécurité, le rattrapage technologique et une stratégie géopolitique, portés par une fédération d’États-nations à six.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "def-02",
+          "value": 1,
+          "quote": "La première est la sécurité. Elle suppose d’investir dans notre défense, de nous doter des armes nécessaires pour faire face aux menaces hybrides, de réfléchir aux modalités d’une dissuasion nucléaire pour l’Europe.",
+          "inferred": true,
+          "note": "Le texte appelle à « réfléchir aux modalités d’une dissuasion nucléaire pour l’Europe », sans engagement précis sur l’extension de la dissuasion française aux partenaires européens. D’où une position déduite à +1, la même valeur que dans le manifeste d’août 2026, qui confiait au prochain président la discussion sur la « dissuasion nucléaire élargie »."
+        }
+      ]
+    },
+    {
       "id": "le-maire-2026-11-projet",
       "date": "2026-11-12",
       "title": "Le projet pour une autre France — 50 propositions",

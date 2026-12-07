@@ -233,12 +233,27 @@
       "displayName": "Karim Bouamrane",
       "party": "Parti socialiste (dissident)",
       "partyShort": "PS",
-      "status": "declared",
+      "status": "withdrawn",
       "declaredOn": "2026-06-09",
-      "statusNote": "Maire de Saint-Ouen ; candidature hors primaire socialiste.",
+      "statusNote": "Maire de Saint-Ouen, candidat depuis juin 2026 hors primaire socialiste, il a annoncé le 3 décembre 2026 sur BFMTV/RMC retirer sa candidature à l'élection présidentielle et soutenir Raphaël Glucksmann, candidat du Parti socialiste et de Place publique.",
       "primary": null,
       "website": "https://www.karimbouamrane2027.org/",
       "sources": [
+        {
+          "title": "LCP — Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Le Monde — Présidentielle 2027 : le ralliement de Karim Bouamrane à Raphaël Glucksmann, une portée plus symbolique qu'électorale",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/03/presidentielle-2027-le-ralliement-de-bouamrane-a-glucksmann-une-portee-plus-symbolique-qu-electorale_6817942_823448.html",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "franceinfo — PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ? (liste « 37 candidats au 03/12/2026 », fiche « Karim Bouamrane » classée « Retiré »)",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "date": "2026-12-03"
+        },
         {
           "title": "Wikipédia — Élection présidentielle française de 2027 (liste des candidats)",
           "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
