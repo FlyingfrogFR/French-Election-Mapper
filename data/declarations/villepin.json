@@ -2,6 +2,128 @@
   "candidateId": "villepin",
   "declarations": [
     {
+      "id": "villepin-2026-12-methode",
+      "date": "2026-12-07",
+      "title": "Un projet, une méthode : 20 propositions pour reprendre le contrôle du temps",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.lafrancehumaniste.fr/programme/mesures.html",
+      "publisher": "La France Humaniste",
+      "summary": "Page du Projet France 2027 « que porte Dominique de Villepin », sur le site de La France Humaniste, qui présente 20 propositions de calendrier en quatre temps (passation de pouvoirs, cent premiers jours, première année, quinquennat) : gouvernement de 12 ministères, négociation puis référendum sur les retraites, conférence sociale permanente, réforme constitutionnelle pour « conforter la Ve République », initiative diplomatique sur le Moyen-Orient, Fonds France, journée annuelle de référendums, vote de confiance systématique. La page n'est pas datée : la date retenue est celle de la consultation (7 décembre 2026) ; web.archive.org en conserve une première capture du 20 novembre 2026, dont le contenu n'a pas pu être relu.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "ins-01",
+          "value": -2,
+          "quote": "Proposition d’une réforme constitutionnelle pour conforter la V e République : charte sociale, charte environnementale, droits des femmes, réforme du CESE et du Plan.",
+          "inferred": true,
+          "note": "Même valeur (−2, déduite) que la chronique du 24 mai 2026, sur un texte plus précis : la proposition 3 prévoit une réforme constitutionnelle pour « conforter » la Ve République, ce qui exclut son remplacement par une VIe République issue d'une assemblée constituante."
+        }
+      ]
+    },
+    {
+      "id": "villepin-2026-11-lettre-candidature",
+      "date": "2026-11-20",
+      "title": "« Croire en la France », lettre aux Françaises et aux Français (Paris, 20 novembre 2026)",
+      "sourceType": "tribune",
+      "sourceUrl": "https://villepin.fr/",
+      "publisher": "Dominique de Villepin (site de campagne villepin.fr)",
+      "summary": "Lettre signée « Dominique de Villepin » et datée du 20 novembre 2026, par laquelle il annonce sa candidature à l'élection présidentielle de 2027. Il y décrit un « pourrissement » politique, économique et social, critique le macronisme, le Rassemblement national et La France insoumise, et présente un projet de renouveau démocratique et républicain.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-10",
+          "value": -1,
+          "quote": "Ce sont les lois immigration votées avec l’extrême droite ou les lois sécurité ou de présomption d’usage légitime de la force des forces de l’ordre, qui, maniées par un gouvernement douteux, deviendraient des armes de mise au pas redoutables.",
+          "note": "La phrase précédente présente ces lois comme « une part de l’héritage autoritaire » qui dévitalise « un peu plus notre démocratie ». Il range donc les lois de présomption d'usage légitime de la force des forces de l'ordre parmi les dérives autoritaires et en souligne le danger, sans proposer explicitement leur abrogation. Orientation défavorable, d'où −1."
+        }
+      ]
+    },
+    {
+      "id": "villepin-2026-11-institutions",
+      "date": "2026-11-23",
+      "title": "Projet institutions : 20 propositions pour remettre la Ve République à l’endroit",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.lafrancehumaniste.fr/programme/institutions.html",
+      "publisher": "La France Humaniste",
+      "summary": "Page du Projet France 2027 qui présente 20 propositions de Dominique de Villepin sur les institutions, en quatre axes : le Président comme clé de voûte, les territoires, la souveraineté, la liberté et la sécurité par l'État de droit. La page n'est pas datée : la date retenue est celle de sa première consultation attestée (23 novembre 2026) ; relue le 30 novembre 2026.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "ins-02",
+          "value": 2,
+          "quote": "Organisation d’un processus référendaire contraignant si 5 millions de signatures sont réunies.",
+          "note": "Même valeur (+2) que la proposition 74 de « Réussir à nouveau ». La proposition 4 précise un référendum contraignant déclenché par 5 millions de signatures et précédé d'un débat national d'un an."
+        }
+      ]
+    },
+    {
+      "id": "villepin-2026-11-justice-sociale",
+      "date": "2026-11-23",
+      "title": "Tenir la promesse de la justice sociale : 20 propositions de Dominique de Villepin",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.lafrancehumaniste.fr/programme/justice-sociale.html",
+      "publisher": "La France Humaniste",
+      "summary": "Page du Projet France 2027 qui présente 20 propositions de Dominique de Villepin pour la justice sociale, en quatre axes : renforcer la démocratie sociale, rendre sa valeur au travail, placer les vulnérabilités au cœur des solidarités, offrir une santé préventive et personnalisée. La page n'est pas datée : la date retenue est celle de sa première consultation attestée (23 novembre 2026) ; relue le 30 novembre 2026.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "san-03",
+          "value": 1,
+          "quote": "Plafonner le reste à charge annuel selon le revenu. Clarifier les rôles de l’assurance maladie et des complémentaires.",
+          "note": "Mesure partielle (proposition 20) : le reste à charge annuel est plafonné selon le revenu, sans remboursement intégral de tous les soins. Même mesure et même valeur (+1) que le texte du 4 décembre 2025 et la proposition 126 de « Réussir à nouveau »."
+        }
+      ]
+    },
+    {
+      "id": "villepin-2026-11-faq",
+      "date": "2026-11-23",
+      "title": "Questions fréquentes sur Dominique de Villepin (mise à jour du 23 novembre 2026)",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.lafrancehumaniste.fr/questions-frequentes.html",
+      "publisher": "La France Humaniste",
+      "summary": "Sur le site de La France Humaniste, le mouvement que Dominique de Villepin a fondé et dont il est le candidat, une page de questions-réponses écrite à la troisième personne présente son parcours, sa candidature et son projet : pouvoir d'achat, retraites, fiscalité, énergie, Gaza, immigration, sécurité, institutions. La page n'a pas d'autre date que la mention « Mise à jour : 23 novembre 2026 » en bas de page, retenue ici.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-01",
+          "value": 1,
+          "quote": "Sur le fond, il propose d’abroger l’âge légal de départ à 64 ans pour instaurer une retraite par points qui laisse à chacun le choix de son âge de départ, dans le respect de l’équilibre financier.",
+          "note": "Remplace le +1 déduit de la chronique du 2 décembre 2025, qui n'employait pas le mot « abrogation ». La page propose cette fois explicitement d'abroger l'âge légal de 64 ans, mais pour passer à une retraite par points sans âge légal, et non pour revenir aux règles d'avant 2023. D'où +1 (mesure partielle) plutôt que +2. Position de parti : la personne en est le candidat et ne s'en est pas démarquée."
+        },
+        {
+          "questionId": "eco-04",
+          "value": 0,
+          "quote": "Les classes moyennes seraient protégées : aucun droit sur les transmissions inférieures à 1 million d’euros, tandis que les plus grandes successions seraient davantage imposées.",
+          "note": "Remplace le −1 de la chronique « Big Bang » d'août 2026, qui renforçait l'imposition des successions en échange d'une défiscalisation des donations, sans seuil. La page supprime désormais tout droit sous 1 million d'euros et alourdit l'imposition des plus grandes successions : baisse pour la plupart des transmissions, hausse pour les plus grandes, ce qui donne une position mitigée assumée (0). Position de parti : la personne en est le candidat et ne s'en est pas démarquée."
+        }
+      ]
+    },
+    {
       "id": "villepin-2026-11-reussir-a-nouveau",
       "date": "2026-11-23",
       "title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (258 propositions)",

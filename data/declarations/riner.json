@@ -1,4 +1,55 @@
 {
   "candidateId": "riner",
-  "declarations": []
+  "declarations": [
+    {
+      "id": "riner-2026-11-engagements-prioritaires",
+      "date": "2026-11-30",
+      "title": "Page d'accueil du site de campagne riner2027.fr : « Nos engagements prioritaires » et lettre ouverte de Teddy Riner",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.riner2027.fr/",
+      "publisher": "Association de financement électoral de Teddy Riner (site de campagne « La France qu'on veut », riner2027.fr)",
+      "summary": "Page non datée, consultée le 30 novembre 2026. La page d'accueil du site de campagne énumère dix « engagements prioritaires » (handicap, santé, travail, éducation, sécurité et justice, dette, transition écologique, Europe, souveraineté, sport et culture) et reproduit la lettre ouverte dans laquelle Teddy Riner annonce sa candidature.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-01",
+          "value": 1,
+          "quote": "Stabiliser puis réduire la dette en dépensant moins et en investissant mieux, simplifier et rendre efficace l’action administrative.",
+          "note": "Orientation : il veut réduire la dette en dépensant moins. La page parle de dette et non de déficit, ne fait pas de la baisse des dépenses la priorité et ne fixe pas d'objectif de 3 % du PIB, d'où +1."
+        },
+        {
+          "questionId": "san-02",
+          "value": 1,
+          "quote": "En finir avec les déserts médicaux, simplifier l’accès aux soins, réinvestir dans les hôpitaux et donner aux soignants les moyens suffisants.",
+          "note": "Orientation : il veut réinvestir dans les hôpitaux et donner aux soignants « les moyens suffisants ». La page ne chiffre ni embauches, ni revalorisations, ni financement, et prévoit par ailleurs de « dépenser moins », d'où +1."
+        },
+        {
+          "questionId": "sec-08",
+          "value": 1,
+          "quote": "Garantir la sécurité de tous, protéger contre toutes les formes de violence, affirmer l’autorité et donner à la justice les moyens de son efficacité.",
+          "inferred": true,
+          "note": "Déduit : il veut donner à la justice « les moyens de son efficacité » (la lettre ouverte de la même page parle d'« une justice qui a les moyens d'agir »). Il ne chiffre aucune hausse et ne parle pas de doublement du budget, d'où +1."
+        },
+        {
+          "questionId": "eur-01",
+          "value": 2,
+          "quote": "Une Europe puissante et unie Renforcer la voix de la France dans les institutions européennes, réduire les normes qui entravent l’État et la compétitivité des entreprises.",
+          "inferred": true,
+          "note": "Déduit : l'engagement « Une Europe puissante et unie » vise à renforcer la voix de la France dans les institutions européennes, ce qui suppose que la France reste dans l'Union. La page n'évoque aucune sortie."
+        },
+        {
+          "questionId": "def-05",
+          "value": 1,
+          "quote": "Bâtir une France souveraine, qui s’endette principalement auprès des Français, pour investir dans sa défense, son industrie, sa cybersécurité et son agriculture, et qui garde sa liberté de choix face aux grandes puissances.",
+          "inferred": true,
+          "note": "Déduit : il veut que l'État « s'endette principalement auprès des Français » pour investir, entre autres, dans la défense, donc mobiliser leur épargne à cette fin. La défense n'est pas le seul objet et aucun livret ni fonds dédié n'est précisé, d'où +1."
+        }
+      ]
+    }
+  ]
 }

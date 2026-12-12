@@ -2,6 +2,252 @@
   "candidateId": "attal",
   "declarations": [
     {
+      "id": "attal-2026-11-unicancer",
+      "date": "2026-11-24",
+      "title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu'il soigne",
+      "sourceType": "communique",
+      "sourceUrl": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+      "publisher": "attalpresident.fr (site officiel de campagne)",
+      "summary": "Compte rendu publié le 24 novembre 2026 sur le site de campagne de l'intervention de Gabriel Attal devant les équipes des centres de lutte contre le cancer réunies par Unicancer. Il y propose la vaccination obligatoire contre les papillomavirus entre 11 et 14 ans et un fonds de prévention alimenté par 10 % des recettes des taxes sur le tabac et l'alcool. Il propose aussi que les équipes de soins de proximité contactent directement les personnes qui n'ont pas réalisé leur dépistage, et que le délai d'inclusion d'un premier patient dans un essai clinique soit ramené à 90 jours.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "san-10",
+          "value": 1,
+          "quote": "Gabriel Attal propose de rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans, pour les filles comme pour les garçons.",
+          "note": "Même valeur et même mesure que dans le programme du 2 décembre 2026, qui reste la source la plus récente : l’obligation vaccinale est étendue à une nouvelle maladie (papillomavirus) pour les 11-14 ans, sans rien sur les soignants, d’où +1 pour une mesure partielle."
+        }
+      ]
+    },
+    {
+      "id": "attal-2026-12-temps-davance",
+      "date": "2026-12-02",
+      "title": "« Prenons un temps d’avance. Ma vision pour la France » : les 74 engagements",
+      "sourceType": "programme",
+      "sourceUrl": "https://doc.parti.re/2026/Un%20temps%20d'avance.pdf",
+      "publisher": "attalpresident.fr (programme en PDF publié sur doc.parti.re, lié depuis l’article du site de campagne du 2 décembre 2026)",
+      "summary": "Document de 37 pages, présenté le 2 décembre 2026 et lié depuis le site de campagne, qui détaille les 74 engagements du projet présidentiel de Gabriel Attal en quatre parties : les urgences (école, salaires, dettes publique et climatique), une France forte et indépendante, des vies meilleures, une autre présidence.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-01",
+          "value": 2,
+          "quote": "Un plan de 150 Mds€ d’économies sur le quinquennat, avec un frein d’urgence de 20 Mds€ dès l'été 2027 pour éviter la crise financière.",
+          "page": "11",
+          "note": "Même valeur que la lettre du 15 octobre 2026 : plan de 150 Mds€ d’économies, détaillé sur la même page en mesures de dépense, pour passer sous les 3 % de déficit avant 2032."
+        },
+        {
+          "questionId": "eco-04",
+          "value": 1,
+          "quote": "Aligner la fiscalité des transmissions aux petits-enfants sur celle des enfants, et aucune hausse d’impôt sur l’héritage.",
+          "page": "27",
+          "note": "Remplace 0 (AFER, 29 septembre 2026), où il refusait toute hausse sans proposer de baisse : le programme propose désormais un allègement ciblé, l’alignement de la fiscalité des transmissions aux petits-enfants sur celle des enfants (une donation de 100 000 € d’un grand-parent devenant exonérée), d’où +1 pour une baisse partielle ; citation « fuzzy » à cause de la coupure de ligne « petits-/enfants » du PDF."
+        },
+        {
+          "questionId": "tra-05",
+          "value": 2,
+          "quote": "Réformer l’assurance chômage, en passant la durée d’indemnisation maximum à 15 mois et la durée de cotisation minimale ouvrant des droits à 8 mois.",
+          "page": "17",
+          "note": "Remplace +1 déduit (page programme Travail & salaires, où la réduction de la durée n’était pas détaillée) : le programme fixe explicitement la durée maximale d’indemnisation à 15 mois, en dessous du maximum actuel de 18 mois pour les moins de 55 ans, dans une partie intitulée « Pour innover, il faut travailler tous »."
+        },
+        {
+          "questionId": "tra-12",
+          "value": 2,
+          "quote": "Un pilier de capitalisation : un compte ouvert à chaque naissance, abondé de 1 000 € par l’État, que la famille peut compléter sans impôt",
+          "page": "26",
+          "note": "Même valeur que les déclarations précédentes : un pilier de capitalisation avec un compte abondé de 1 000 € par l’État à chaque naissance."
+        },
+        {
+          "questionId": "soc-04",
+          "value": -2,
+          "quote": "gel des dépenses de l’État (15 Mds€), fin du mille-feuille administratif (7 à 10 Mds€), réforme de l’assurance chômage (5 Mds€) et un an de gel des prestations sociales (5 à 10 Mds€).",
+          "page": "9",
+          "note": "Même valeur que l’entretien au Parisien : un an de gel des prestations sociales, repris page 11 sous la forme d’une « année blanche sur les prestations sociales » dans le budget 2028."
+        },
+        {
+          "questionId": "san-09",
+          "value": 1,
+          "quote": "Un accès aux soins de santé mentale pour tous : un bilan auprès d’un professionnel au moins deux fois avant 18 ans, et le remboursement des psychologues.",
+          "page": "25",
+          "note": "Même valeur, désormais explicite et non plus déduite : le programme propose « le remboursement des psychologues » sans préciser l’étendue de la prise en charge ni qui la finance, d’où +1."
+        },
+        {
+          "questionId": "san-10",
+          "value": 1,
+          "quote": "La vaccination contre les papillomavirus rendue obligatoire de 11 à 14 ans : pour une génération sans cancer du col de l'utérus.",
+          "page": "25",
+          "note": "Le programme étend l’obligation vaccinale à une nouvelle maladie (papillomavirus) pour les 11-14 ans, sans rien dire des soignants, d’où +1 pour une mesure partielle."
+        },
+        {
+          "questionId": "edu-02",
+          "value": 2,
+          "quote": "La plus forte revalorisation jamais réalisée : 200 € nets de plus par mois pour tous les professeurs et jusqu’à 500 € en milieu de carrière.",
+          "page": "7",
+          "note": "Même mesure que les déclarations précédentes : +200 € nets pour tous les professeurs, jusqu’à +500 € en milieu de carrière."
+        },
+        {
+          "questionId": "edu-03",
+          "value": 2,
+          "quote": "S’adapter vraiment à chaque élève. Des groupes de niveau de la 6e à la 3e en français et en mathématiques",
+          "page": "7",
+          "note": "Même valeur que l’entretien au Monde du 25 août 2026 : groupes de niveau de la 6e à la 3e en français et en mathématiques."
+        },
+        {
+          "questionId": "edu-06",
+          "value": 1,
+          "quote": "DONNER 1 MOIS DE SON TEMPS AU SERVICE DES AUTRES, PAR UN SERVICE CIVIQUE OBLIGATOIRE",
+          "page": "5",
+          "note": "Même valeur que les mesures pour la jeunesse du 11 octobre 2026 : un mois de service civique obligatoire « avant 25 ans » (âge indiqué sur la même infographie) ; la mesure est civile, courte et n’est pas présentée comme un service national universel, d’où +1."
+        },
+        {
+          "questionId": "env-01",
+          "value": 2,
+          "quote": "Le nucléaire : confirmer la commande des 14 EPR 2 et accélérer leur production.",
+          "page": "20",
+          "note": "Même valeur que les déclarations précédentes : 14 EPR 2, soit au-delà des six déjà décidés."
+        },
+        {
+          "questionId": "imm-01",
+          "value": 2,
+          "quote": "Instaurer des quotas migratoires définis avec les entreprises et les partenaires sociaux et votés par le Parlement, et un système à points, comme au Canada.",
+          "page": "16",
+          "note": "Même valeur que l’entretien LCI : quotas votés par le Parlement, dans une partie intitulée « Une immigration choisie : accueillir moins pour accueillir mieux » ; la périodicité du vote n’est pas précisée."
+        },
+        {
+          "questionId": "imm-03",
+          "value": 2,
+          "quote": "Un regroupement familial durci : 24 mois de présence au lieu de 18, la maîtrise du français, des conditions de logement et de ressources renforcées.",
+          "page": "16",
+          "note": "Même valeur que les déclarations précédentes : délai de présence porté de 18 à 24 mois, conditions de langue, de logement et de ressources renforcées."
+        },
+        {
+          "questionId": "sec-06",
+          "value": 1,
+          "quote": "L’excuse de minorité ne sera plus automatique et la comparution immédiate sera possible.",
+          "page": "14",
+          "note": "Même valeur que l’entretien RTL du 19 octobre 2026 : l’excuse de minorité cesserait d’être automatique, sans être supprimée pour les 16-18 ans, d’où +1."
+        },
+        {
+          "questionId": "ins-05",
+          "value": 2,
+          "quote": "Couper le robinet des normes : 227 députés et 148 sénateurs en moins, un printemps de la simplification chaque année au Parlement.",
+          "page": "36",
+          "note": "Le programme propose 227 députés et 148 sénateurs en moins."
+        },
+        {
+          "questionId": "ins-10",
+          "value": 2,
+          "quote": "Un principe : « qui décide paie » pour en finir avec le mille-feuille administratif. Supprimer une strate de collectivité.",
+          "page": "35",
+          "note": "Même valeur que l’entretien à Politico : suppression d’une strate de collectivité, dans le cadre d’un « fédéralisme à la française »."
+        },
+        {
+          "questionId": "def-01",
+          "value": 2,
+          "quote": "Poursuivre le réarmement de la France. Porter le budget de la défense à 3 % du PIB d’ici 2032, puis à 3,5 % en 2035.",
+          "page": "15",
+          "note": "Le programme fixe un budget de la défense de 3 % du PIB d’ici 2032, puis 3,5 % en 2035."
+        },
+        {
+          "questionId": "def-02",
+          "value": 2,
+          "quote": "Étendre le parapluie nucléaire français à nos alliés européens, avec une décision finale qui restera entre les mains du président de la République française.",
+          "page": "15",
+          "note": "Même valeur que le discours de Reims du 17 septembre 2026 : extension du parapluie nucléaire aux alliés européens, la décision finale restant au président français."
+        },
+        {
+          "questionId": "log-03",
+          "value": 2,
+          "quote": "Construire plus de logements, en réformant le statut du bailleur privé pour orienter l’épargne vers le logement et en simplifiant les normes de construction.",
+          "page": "29",
+          "note": "Même valeur que la déclaration de la REF : simplification des normes de construction pour construire plus de logements."
+        },
+        {
+          "questionId": "log-08",
+          "value": 2,
+          "quote": "La garantie pour tous : l’État se porte caution pour tous les locataires, en étendant la garantie Visale",
+          "page": "29",
+          "note": "Même valeur que la déclaration de Blois et Bourges : l’État se porterait caution pour tous les locataires (extension de Visale), et la même page garantit aux propriétaires le recouvrement des impayés par l’État."
+        },
+        {
+          "questionId": "agr-01",
+          "value": 2,
+          "quote": "Des prix plancher indexés sur les coûts de production pour le lait, la viande et les céréales.",
+          "page": "21",
+          "note": "Remplace +1 déduit (Blois et Bourges, 5 octobre 2026), où le mécanisme n’était pas nommé : le programme propose explicitement des prix plancher indexés sur les coûts de production pour le lait, la viande et les céréales."
+        },
+        {
+          "questionId": "agr-02",
+          "value": 2,
+          "quote": "Pas d'interdiction sans solution. Fini la surtransposition et les normes qui dictent la taille des haies.",
+          "page": "21",
+          "note": "Remplace +1 (Reims, puis Blois et Bourges), où la fin de la surtransposition passait par une harmonisation européenne des normes : le programme annonce ici « Fini la surtransposition » dans son pacte pour la souveraineté agricole, sans la subordonner à cette harmonisation."
+        },
+        {
+          "questionId": "agr-04",
+          "value": 2,
+          "quote": "Une Europe qui protège ceux qui produisent. Des clauses miroirs dans tous les accords commerciaux.",
+          "page": "21",
+          "note": "Le programme propose des clauses miroirs dans tous les accords commerciaux."
+        },
+        {
+          "questionId": "num-01",
+          "value": 2,
+          "quote": "Interdire les réseaux sociaux aux moins de 15 ans, par référendum, et instaurer un couvre-feu numérique pour les 15-18 ans.",
+          "page": "24",
+          "note": "Même valeur que les déclarations précédentes : interdiction par référendum, complétée d’un couvre-feu numérique pour les 15-18 ans."
+        },
+        {
+          "questionId": "num-02",
+          "value": -1,
+          "quote": "Pour la création : défendre l’exception culturelle française et assumer un audiovisuel public fort.",
+          "page": "22",
+          "inferred": true,
+          "note": "Déduit : vouloir « assumer un audiovisuel public fort » exclut sa privatisation, mais celle-ci n’est pas rejetée explicitement, d’où −1."
+        },
+        {
+          "questionId": "num-06",
+          "value": 2,
+          "quote": "Pour les jeunes : conforter le pass Culture, pour que chacun accède aux livres, aux spectacles et au patrimoine.",
+          "page": "22",
+          "note": "Le programme propose de « conforter le pass Culture »."
+        }
+      ]
+    },
+    {
+      "id": "attal-2026-11-ffb-logement",
+      "date": "2026-11-23",
+      "title": "Gabriel Attal devant la Fédération française du bâtiment : « Refaire de la France une nation de propriétaires »",
+      "sourceType": "communique",
+      "sourceUrl": "https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires",
+      "publisher": "attalpresident.fr (site officiel de campagne)",
+      "summary": "Le site de campagne a publié le 23 novembre 2026 un compte rendu de l'audition de Gabriel Attal par la Fédération française du bâtiment, le 19 novembre. Il y présente une loi de programmation fiscale et normative, un statut fiscal du bailleur privé, la simplification des normes et des procédures, des mesures d'accès à la propriété et le soutien à l'apprentissage.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "edu-07",
+          "value": 1,
+          "quote": "il a dénoncé les réductions d'aides décidées après son départ de Matignon, auxquelles les députés de son groupe se sont opposés. Il s'est engagé à rétablir le soutien à l'apprentissage, tout en luttant contre certains abus, notamment dans une partie de l'enseignement supérieur privé.",
+          "note": "Il s'engage à rétablir le soutien à l'apprentissage après des réductions d'aides qu'il dénonce, mais en luttant contre certains abus, notamment dans une partie de l'enseignement supérieur privé. Position partielle, donc +1."
+        }
+      ]
+    },
+    {
       "id": "attal-2026-11-lci-restos-du-coeur",
       "date": "2026-11-16",
       "title": "Gabriel Attal sur LCI : réinventer le modèle social pour mieux rémunérer le travail",

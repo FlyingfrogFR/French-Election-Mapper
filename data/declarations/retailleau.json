@@ -2,6 +2,44 @@
   "candidateId": "retailleau",
   "declarations": [
     {
+      "id": "retailleau-2026-12-livret-enseignement-superieur",
+      "date": "2026-12-02",
+      "title": "Livret « Rendre à l'université sa grandeur » (thème n° 19 « L'enseignement supérieur » du projet de Bruno Retailleau)",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.avecretailleau.fr/api/media/file/LR_Rendre%20%C3%A0%20luniversit%C3%A9%20sa%20grandeur.pdf",
+      "publisher": "Les Républicains / campagne de Bruno Retailleau (livret du thème « L'enseignement supérieur » sur avecretailleau.fr)",
+      "summary": "Livret de 44 pages en douze propositions sur l'enseignement supérieur : orientation à l'entrée de chaque cycle, Universités des métiers, suppression des INSPE, droits d'inscription d'environ 1 000 € en licence et 2 500 € en master, retour à 200 000 étudiants étrangers, interdiction des signes religieux ostensibles à l'université. Le livret porte la mention « Novembre 2026 » ; le PDF a été créé le 2 décembre 2026 et mis en ligne le même jour sur la page du thème, dont les mesures sont « mises à jour le 1 décembre 2026 » (programme annoncé dans la presse le 27 novembre).",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "edu-05",
+          "value": -2,
+          "quote": "Nous porterons les droits d’inscription à environ 1 000 euros par an en licence et 2 500 euros en master pour les résidents français, assortis d’une exonération totale ou partielle pour ceux qui ne peuvent pas payer et pour ceux qui le méritent.",
+          "page": "34",
+          "note": "Remplace le −1 du livret immigration du 12/11/2026, qui ne relevait que les droits des étudiants extra-européens : le livret relève désormais les droits d'inscription de tous les résidents français et annonce « la fin d'une gratuité injuste » (p. 5), avec des exonérations pour les plus modestes et les plus méritants."
+        },
+        {
+          "questionId": "lib-02",
+          "value": 2,
+          "quote": "Les signes religieux ostensibles seront interdits à l’université selon les mêmes modalités que dans les établissements scolaires, par extension de la loi de 2004. Ce qui vaut au lycée vaudra dans le supérieur.",
+          "page": "41",
+          "note": "Même valeur que l'entretien au JDD du 12/09/2026. Le livret précise le moyen : une extension de la loi de 2004 à l'université, avec une charte de la laïcité contraignante dans chaque établissement."
+        },
+        {
+          "questionId": "edu-12",
+          "value": -1,
+          "quote": "Et cet effort ne coûtera pas un euro de dépense nouvelle, ni impôt ni dette. Il sera financé en réorientant l’argent aujourd’hui mal employé. D’abord les micro-bourses inférieures à cent cinquante euros par mois",
+          "page": "18",
+          "note": "Mesure partielle : le livret relève le montant des bourses des plus modestes au niveau du RSA et annonce un « barème plus juste » pour les classes moyennes, mais à dépense constante. Il supprime les micro-bourses et précise que « certains toucheront moins, d’autres ne toucheront plus ». Il ne propose donc pas d'étendre les bourses à davantage de familles au prix d'une hausse de leur coût."
+        }
+      ]
+    },
+    {
       "id": "retailleau-2026-11-legitime-defense",
       "date": "2026-11-20",
       "title": "Sénat – Scrutin public n° 145 du 20 novembre 2026 sur l'ensemble de la PPL visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions",

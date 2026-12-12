@@ -2,6 +2,170 @@
   "candidateId": "dupont-aignan",
   "declarations": [
     {
+      "id": "dupont-aignan-2026-12-projet-culture",
+      "date": "2026-12-04",
+      "title": "Culture et patrimoine : Sauver notre patrimoine en péril !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/culture-patrimoine/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Culture et patrimoine du projet de Debout la France, publiée le 2022-09-15 et mise à jour le 2026-12-04 (dateModified 2026-12-04T11:12:02Z). Elle présente 18 mesures, dont le doublement des crédits d'entretien du patrimoine, la restructuration de l'audiovisuel public autour de 2 chaînes de télévision et 2 de radio avec un budget divisé par deux, et le remplacement du pass Culture par un « ticket découverte culturelle ». Par rapport à la copie archivée du 2026-11-27, les changements sont des corrections de typographie et de rédaction. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "num-02",
+          "value": -1,
+          "quote": "Sauver l’audiovisuel public : Recentrer sur ses missions originelles d’intérêt général : impartialité, culture, langue française, mise en valeur de notre diversité régionale en métropole comme outre-mer, rayonnement de la France à l’étranger.",
+          "inferred": true,
+          "note": "Position déduite : la page veut « sauver » l'audiovisuel public, recentré sur ses missions et restructuré autour de 2 chaînes de télévision et 2 de radio, avec un budget divisé par deux. Aucune privatisation n'est prévue, mais le sort des autres chaînes n'est pas précisé. Même valeur que la version du 13/11/2026 (« mis en valeur » corrigé en « mise en valeur »)."
+        }
+      ]
+    },
+    {
+      "id": "dupont-aignan-2026-12-projet-immigration",
+      "date": "2026-12-04",
+      "title": "Immigration et assimilation : Maîtriser l'immigration et garantir la sécurité !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Immigration et assimilation du projet de Debout la France, publiée le 2022-09-15 et mise à jour le 2026-12-04 (dateModified 2026-12-04T11:28:34Z). Elle présente 27 mesures, dont le rétablissement du contrôle aux frontières par la sortie de Schengen, la suppression des aides sociales non contributives pour les étrangers et des quotas d'étudiants étrangers par filière et par pays avec obligation de retour. Par rapport à la copie archivée du 2026-11-30, les changements sont des corrections de typographie et de rédaction. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-09",
+          "value": -2,
+          "quote": "pour stopper le pillage des « cerveaux » des pays en développement et s’assurer que les filières choisies soient utiles aux pays d’origine, en exigeant que les étudiants retournent dans leur pays à la fin de leurs études, sauf exception justifiée par la France.",
+          "note": "Mesure « Créer des quotas d’étudiants étrangers par filière et par pays » : les étudiants doivent rentrer dans leur pays à la fin de leurs études, sauf exception justifiée par la France. Même valeur que la version du 03/03/2026, dont le texte portait « exception justifiée » sans « sauf »."
+        }
+      ]
+    },
+    {
+      "id": "dupont-aignan-2026-12-projet-justice",
+      "date": "2026-12-04",
+      "title": "Justice : Rendre la justice au nom du peuple français !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/justice/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Justice du projet de Debout la France, publiée le 2022-09-15 et mise à jour le 2026-12-04 (dateModified 2026-12-04T11:17:10Z). Elle présente 18 mesures, dont le rétablissement et l'élargissement des peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants et soignants, l'extension de la récidive à toute nouvelle infraction, l'expulsion des délinquants étrangers en fin de peine et un plan d'urgence portant le budget de la justice de 10,1 à 15 milliards d'euros. Par rapport à la copie archivée du 2026-11-27, les changements sont des corrections de typographie et de rédaction. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-08",
+          "value": 1,
+          "quote": "Pour atteindre le même niveau, la France devra faire passer le budget de la justice de 10,1 milliards à 15 milliards.",
+          "note": "Hausse d'environ 50 % du budget de la justice, sans échéance précise : ce n'est pas un doublement en cinq ans. Même valeur que la version du 10/06/2026, citation mise à jour (virgules ajoutées au texte)."
+        }
+      ]
+    },
+    {
+      "id": "dupont-aignan-2026-11-salon-des-maires",
+      "date": "2026-11-27",
+      "title": "Au Salon des Maires, j’ai présenté mes 25 mesures pour redonner vie à nos communes",
+      "sourceType": "communique",
+      "sourceUrl": "https://www.dupontaignan.fr/actualite/au-salon-des-maires-jai-presente-mes-25-mesures-pour-redonner-vie-a-nos-communes/",
+      "publisher": "Nicolas Dupont-Aignan (site de campagne dupontaignan.fr)",
+      "summary": "Billet à la première personne publié le 27 novembre 2026 sur le site de campagne de Nicolas Dupont-Aignan, repris le même jour dans les communiqués de Debout la France : au Salon des maires, il a présenté « les 25 mesures de mon projet présidentiel en faveur de l’équilibre des territoires et de la revitalisation de nos campagnes ». Le billet renvoie, par le lien « LISEZ LE PROGRAMME ! », à la page Équilibre du territoire du projet de Debout la France (dernière mise à jour le 2026-02-16), d’où proviennent les citations : suppression des conseils régionaux, fin de la création de collectivités à statut particulier, moratoire sur le ZAN, arrêt des fermetures de maternités, fin du regroupement pédagogique excessif qui entraîne des fermetures de classes, maintien du réseau ferroviaire, arrêt des projets éoliens.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-03",
+          "value": 2,
+          "quote": "Stopper les projets éoliens qui produisent une énergie intermittente pour un coût faramineux (9 milliards d’euros en 2025) et défigurent nos campagnes et nos littoraux.",
+          "sourceUrl": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+          "note": "Arrêt des projets éoliens, présenté par le candidat le 27/11/2026 parmi les 25 mesures de son projet ; même valeur que la page Tourisme de 2024, source actuelle."
+        }
+      ]
+    },
+    {
+      "id": "dupont-aignan-2026-11-projet-defense",
+      "date": "2026-11-26",
+      "title": "Défense nationale : Des armées au service d'une France indépendante, forte et respectée dans le monde !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/defense/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Défense nationale du projet de Debout la France, publiée le 2022-09-15 et mise à jour le 2026-11-26 (dateModified 2026-11-26T16:55:07Z). Elle annonce un budget de défense porté à 2,5 % du PIB et présente 15 mesures, dont la sortie du commandement intégré de l’OTAN, deux porte-avions, 20 frégates de premier rang, 250 Rafale en 2030, une garde nationale de 100 000 réservistes, un service national civique obligatoire de trois mois avec option militaire d’un an et la fin du SCAF. Les mesures relevées dans la version du 2026-02-16 y figurent toujours, avec des corrections typographiques. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eur-03",
+          "value": -2,
+          "quote": "Préparer dès à présent l’avion, le char, les missiles et l’artillerie du futur sans programme européen automatique qui, souvent, vise à piller notre industrie sans nous apporter aucun bienfait. Mettons fin au SCAF et préparons dès à présent la nouvelle version du Rafale.",
+          "inferred": true,
+          "note": "Refus des programmes européens d’armement « automatiques » et fin du SCAF, dans une page qui prône une défense nationale autonome : l’opposition à une défense européenne plus intégrée s’en déduit. Même valeur que la version du 16/02/2026, citation corrigée typographiquement."
+        }
+      ]
+    },
+    {
+      "id": "dupont-aignan-2026-11-projet-intelligence-artificielle",
+      "date": "2026-11-25",
+      "title": "Intelligence Artificielle : Une intelligence artificielle française, souveraine et éthique !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/intelligence-artificielle/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Intelligence artificielle du projet de Debout la France, publiée le 2025-06-13 et mise à jour le 2026-11-25 (dateModified 2026-11-25T15:59:02Z). Elle présente 25 mesures, dont un fonds souverain IA, un cloud souverain, une préférence nationale dans les marchés publics, la création de centres de calcul, la domiciliation fiscale en France des géants du numérique et une Agence nationale de l’éthique et de la sécurité des IA. La mesure relevée dans la version du 2026-02-16 y figure toujours, avec des corrections typographiques. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "num-04",
+          "value": 2,
+          "quote": "Création de centres de calcul à la hauteur des besoins de nos chercheurs et offreurs de services, d'infrastructures cloud souveraines et d’industries de puces quantiques, sujet sur lequel la France aurait toute sa place face aux GAMAM.",
+          "note": "Même valeur que la version du 16/02/2026, dont la citation diffère par la typographie."
+        }
+      ]
+    },
+    {
+      "id": "dupont-aignan-2026-11-projet-securite-25-novembre",
+      "date": "2026-11-25",
+      "title": "Sécurité : Rétablir l’ordre et la paix publique !",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.debout-la-france.fr/projet/securite/",
+      "publisher": "Debout la France (site officiel du parti)",
+      "summary": "Page thématique Sécurité du projet de Debout la France, publiée le 2025-11-01 et mise à jour le 2026-11-25 (dateModified 2026-11-25T15:51:41Z). Elle présente 30 mesures, dont 10 000 policiers et gendarmes supplémentaires en cinq ans, l’élargissement du champ d’action des polices municipales, une présomption de légitime défense pour les policiers, 40 000 places de prison nouvelles et un établissement ultra-sécurisé en Guyane pour terroristes et narcotrafiquants. Les mesures relevées dans la version du 2026-02-16 y figurent toujours, avec des corrections typographiques. Nicolas Dupont-Aignan préside le parti et en est le candidat déclaré.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-04",
+          "value": 1,
+          "quote": "Élargir le champ d'action des polices municipales de façon à accroître leur efficacité et à être parfaitement interopérables avec les forces de la police nationale.",
+          "note": "Élargissement du champ d’action des polices municipales, sans mention de pouvoirs de police judiciaire ni d’armement systématique : mesure partielle. Même valeur que la version du 16/02/2026, dont la citation diffère par la typographie."
+        }
+      ]
+    },
+    {
       "id": "dupont-aignan-2026-11-communique-agriculture",
       "date": "2026-11-19",
       "title": "Communiqué : plan de sauvetage pour notre agriculture",

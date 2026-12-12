@@ -1,4 +1,63 @@
 {
   "candidateId": "durif",
-  "declarations": []
+  "declarations": [
+    {
+      "id": "durif-2026-11-programme",
+      "date": "2026-11-19",
+      "title": "Programme « Zéro Défaut » présenté sur le site de campagne elvita2027.com",
+      "sourceType": "programme",
+      "sourceUrl": "https://web.archive.org/web/20261119225639/https://elvita2027.com/",
+      "publisher": "Sylvain-Pierre Durif (elvita2027.com)",
+      "summary": "Page d'accueil du site de campagne elvita2027.com, dont l'éditeur et directeur de la publication est Sylvain-Pierre Durif selon les mentions légales. Elle présente le programme « Zéro Défaut » « dans les termes du candidat » en cinq axes : paix (désarmement total, médiation), souveraineté (transition de la République vers la monarchie), écologie (dont « Dénucléarisation »), simplification (« Fiscalité supprimée », « Dettes effacées ») et société ; le programme complet y est annoncé « en cours de rédaction ». La page n'est pas datée : elle est citée dans sa copie web.archive.org du 19 novembre 2026, car le site affiche une page de maintenance au 7 décembre 2026. Le site indique que le programme a été mis en ligne le 15 septembre 2026.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-02",
+          "value": 1,
+          "quote": "Écologie Une protection intégrale de l'environnement et de tous les règnes du vivant. Eau purifiée Air purifié OGM prohibés Déforestation prohibée Emballages polluants prohibés Dénucléarisation",
+          "note": "« Dénucléarisation » figure parmi les mesures de l'axe Écologie, sans calendrier ni modalités : la sortie du nucléaire est proposée, mais rien n'en précise le rythme (progressif ou non), d'où +1."
+        },
+        {
+          "questionId": "env-01",
+          "value": -1,
+          "quote": "Écologie Une protection intégrale de l'environnement et de tous les règnes du vivant. Eau purifiée Air purifié OGM prohibés Déforestation prohibée Emballages polluants prohibés Dénucléarisation",
+          "inferred": true,
+          "note": "Déduit de la « Dénucléarisation » inscrite à l'axe Écologie : une sortie du nucléaire exclut la construction de nouveaux réacteurs. Les réacteurs ne sont pas mentionnés explicitement."
+        },
+        {
+          "questionId": "def-01",
+          "value": -1,
+          "quote": "Paix Un désarmement total et la médiation comme méthode, en France et dans le monde. Désarmement total Médiation universelle",
+          "inferred": true,
+          "note": "Déduit du « désarmement total » proposé « en France » : il est incompatible avec une hausse du budget de la défense à 3 % du PIB. −1 car le document ne contient aucune mesure budgétaire explicite."
+        },
+        {
+          "questionId": "def-02",
+          "value": -1,
+          "quote": "Paix Un désarmement total et la médiation comme méthode, en France et dans le monde. Désarmement total Médiation universelle",
+          "inferred": true,
+          "note": "Déduit du « désarmement total » proposé en France (l'axe Écologie mentionne aussi la « Dénucléarisation ») : il exclut d'étendre la dissuasion nucléaire à des partenaires. La dissuasion n'est pas mentionnée explicitement."
+        },
+        {
+          "questionId": "def-03",
+          "value": -1,
+          "quote": "Paix Un désarmement total et la médiation comme méthode, en France et dans le monde. Désarmement total Médiation universelle",
+          "inferred": true,
+          "note": "Déduit du « désarmement total » proposé « en France » : il est incompatible avec le rétablissement d'un service militaire obligatoire, que le document ne mentionne pas."
+        },
+        {
+          "questionId": "eur-04",
+          "value": -1,
+          "quote": "Paix Un désarmement total et la médiation comme méthode, en France et dans le monde. Désarmement total Médiation universelle",
+          "inferred": true,
+          "note": "Déduit du « désarmement total » et de « la médiation comme méthode, en France et dans le monde » : ils sont incompatibles avec un soutien militaire par livraison d'armes. L'Ukraine n'est pas mentionnée."
+        }
+      ]
+    }
+  ]
 }

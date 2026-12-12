@@ -2,6 +2,59 @@
   "candidateId": "polony",
   "declarations": [
     {
+      "id": "polony-2026-11-train",
+      "date": "2026-11-17",
+      "title": "Le train doit de nouveau relier nos territoires",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.npolony.fr/projet/train",
+      "publisher": "Natacha Polony 2027 (npolony.fr)",
+      "summary": "Proposition « Train » publiée dans la rubrique « Le projet » du site de campagne, d'après sa vidéo du 17 novembre 2026 (selon la page, les phrases entre guillemets sont les siennes). Elle propose de régénérer le réseau, de faire passer la part du rail dans le transport de marchandises de 9 à 25 % en investissant au moins 2 milliards d'euros supplémentaires, et de garantir un niveau minimal de transport collectif dans chaque bassin de vie.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-11",
+          "value": 1,
+          "quote": "investir au moins 2 milliards d’euros supplémentaires dans les infrastructures et les terminaux",
+          "note": "Elle propose au moins 2 milliards d'euros d'investissement supplémentaire dans les infrastructures ferroviaires et les terminaux, au sein d'« un grand plan d'infrastructure ». L'effet sur la dette publique n'est pas évoqué."
+        },
+        {
+          "questionId": "log-07",
+          "value": 1,
+          "quote": "« Je veux également garantir » Dans chaque bassin de vie, un niveau minimal de transport collectif « avec des lignes et des gares pensées à partir des besoins des habitants »",
+          "inferred": true,
+          "note": "Position déduite et partielle : elle veut garantir un niveau minimal de transport collectif, lignes et gares comprises, dans chaque bassin de vie. La page déplore aussi les trains qui traversent un village sans s'y arrêter. Les écoles, les bureaux de poste et le cas des services déficitaires ne sont pas évoqués."
+        }
+      ]
+    },
+    {
+      "id": "polony-2026-11-outre-mer",
+      "date": "2026-11-29",
+      "title": "« Outre-mer, aux avant-postes de la France » : programme Outre-mer (livre 01 du projet « Nous sommes la France »)",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.npolony.fr/projet/outre-mer",
+      "publisher": "Natacha Polony 2027 (npolony.fr)",
+      "summary": "Programme Outre-mer publié sur le site de campagne comme premier livre du projet. Il propose une loi de programmation pour la puissance maritime 2027-2037, un fonds souverain de développement productif, une loi de rattrapage des infrastructures (eau en priorité) et une réforme de l'octroi de mer, ainsi que des mesures sur la vie chère, l'emploi, le logement, la sécurité, les frontières et les revendications autonomistes. La page porte la mention « Version 9 · 29 novembre 2026 » (texte du programme en version 4) et le PDF a été généré le 29 novembre 2026 : c'est la date retenue. Selon la presse locale, une première version avait été présentée vers le 14 novembre 2026, au lancement du comité de La Réunion.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "ins-12",
+          "value": -2,
+          "quote": "L’autonomie, c’est une forme sournoise de retour à la colonisation, elle donne aux pouvoirs locaux les moyens d’exercer un pouvoir arbitraire sur les populations, sans que celles-ci puissent avoir recours à l’État central.",
+          "note": "Même valeur que le −2 de juin 2026 sur la Corse. Le programme rejette l'autonomie institutionnelle des territoires ultramarins et écrit aussi : « pas question d'instaurer on ne sait quel « État associé » dans la République et d'inscrire cela dans la Constitution »."
+        }
+      ]
+    },
+    {
       "id": "polony-2026-10-projet",
       "date": "2026-10-26",
       "title": "« Notre projet, douze chantiers pour la France » (page du site de campagne)",

@@ -2,6 +2,69 @@
   "candidateId": "kazib",
   "declarations": [
     {
+      "id": "kazib-2026-11-meeting-paris",
+      "date": "2026-11-24",
+      "title": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
+      "sourceType": "discours",
+      "sourceUrl": "https://www.revolutionpermanente.fr/Vaincre-le-grand-patronat-ou-capituler-Anasse-Kazib-presente-sa-candidature-au-meeting-de-RP",
+      "publisher": "Révolution Permanente",
+      "summary": "Texte du discours qu'Anasse Kazib a prononcé le 21 novembre 2026 au meeting de Révolution Permanente à Paris, qu'il présente comme le lancement officiel de sa campagne. Le texte est publié sous sa signature le 24 novembre 2026. Il y revendique une hausse de 500 € des salaires et des minima sociaux, la réindexation des salaires sur l'inflation, la semaine de 28 heures, la retraite à 60 ans, l'expropriation des secteurs stratégiques sous contrôle des travailleurs et la suppression des aides publiques au grand patronat.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-02",
+          "value": 2,
+          "quote": "C’est dans la même lignée, qu’on revendique la retraite à 60 ans pour tous et à 55 ans pour les métiers pénibles, parce que y’en a marre de voir la jeunesse ne pas trouver de travail et des anciens finir totalement cassés après plus de 40 ans de boulot.",
+          "note": "Revendique explicitement la retraite à 60 ans pour tous (55 ans pour les métiers pénibles), avec autant de précision que la tribune du 6 novembre 2026. Valeur inchangée."
+        },
+        {
+          "questionId": "tra-01",
+          "value": 2,
+          "quote": "C’est dans la même lignée, qu’on revendique la retraite à 60 ans pour tous et à 55 ans pour les métiers pénibles, parce que y’en a marre de voir la jeunesse ne pas trouver de travail et des anciens finir totalement cassés après plus de 40 ans de boulot.",
+          "inferred": true,
+          "note": "Déduite : revenir à la retraite à 60 ans suppose d'abroger la réforme de 2023, qui fixe l'âge légal à 64 ans. Même déduction que pour les déclarations précédentes, valeur inchangée."
+        },
+        {
+          "questionId": "tra-03",
+          "value": -2,
+          "quote": "C’est dans la même lignée, qu’on revendique la retraite à 60 ans pour tous et à 55 ans pour les métiers pénibles, parce que y’en a marre de voir la jeunesse ne pas trouver de travail et des anciens finir totalement cassés après plus de 40 ans de boulot.",
+          "inferred": true,
+          "note": "Déduite : demander la retraite à 60 ans exclut de relever l'âge légal au-delà de 64 ans. Valeur inchangée."
+        },
+        {
+          "questionId": "tra-09",
+          "value": 2,
+          "quote": "Mais qu’on veut aussi la réindexation de nos salaires sur l’inflation, pour arrêter de se serrer la ceinture à chaque fois que les prix augmentent.",
+          "note": "Revendique explicitement la réindexation des salaires sur l'inflation. Valeur inchangée."
+        },
+        {
+          "questionId": "tra-10",
+          "value": 2,
+          "quote": "C’est pour ça que dans cette présidentielle, on revendique haut et fort de réduire immédiatement le temps de travail à 28h par semaine, sans perte de salaires ni augmentation des cadences.",
+          "note": "Propose de passer tout de suite à 28 heures par semaine sans perte de salaire, une réduction plus forte que les 32 heures de l'affirmation, avec autant de précision que le dépliant de septembre 2026. Valeur inchangée."
+        },
+        {
+          "questionId": "tra-06",
+          "value": -2,
+          "quote": "C’est pour ça que dans cette présidentielle, on revendique haut et fort de réduire immédiatement le temps de travail à 28h par semaine, sans perte de salaires ni augmentation des cadences.",
+          "inferred": true,
+          "note": "Déduite : demander la semaine de 28 heures s'oppose à tout assouplissement ou relèvement des 35 heures. Valeur inchangée."
+        },
+        {
+          "questionId": "eco-09",
+          "value": -1,
+          "quote": "Nous on veut supprimer toutes les aides publiques au grand patronat et arrêter de subventionner Bernard Arnault, Patrick Pouyanné, Rodolphe Saadé ou Vincent Bolloré.",
+          "inferred": true,
+          "note": "Déduite : il rejette toutes les aides publiques au grand patronat mais ne dit rien de la protection commerciale ni des aides aux petites entreprises, d'où −1. Même position que le dépliant de septembre 2026, valeur inchangée."
+        }
+      ]
+    },
+    {
       "id": "kazib-2026-11-conference-sociale",
       "date": "2026-11-06",
       "title": "Billet « La conférence sociale ne distribuera que des miettes ! »",

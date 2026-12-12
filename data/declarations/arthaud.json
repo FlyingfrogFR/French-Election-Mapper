@@ -2,6 +2,119 @@
   "candidateId": "arthaud",
   "declarations": [
     {
+      "id": "arthaud-2026-12-edito-preference-patronale",
+      "date": "2026-12-07",
+      "title": "Éditorial « Le Pen : une préférence… patronale »",
+      "sourceType": "tribune",
+      "sourceUrl": "https://www.lutte-ouvriere.org/portail/editoriaux/pen-preference-patronale-210457.html",
+      "publisher": "Lutte ouvrière",
+      "summary": "Éditorial hebdomadaire signé Nathalie Arthaud, publié le 07/12/2026 sur le portail de Lutte ouvrière. Il présente la politique du Rassemblement national comme « pro-patronale » (économies aux dépens des classes populaires, nouvelle baisse des impôts des entreprises, hausses de salaires financées par des baisses de cotisations, retraite par capitalisation), rejette la « préférence nationale » et critique aussi les candidats de gauche.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-12",
+          "value": -2,
+          "quote": "Cerise sur le gâteau, elle introduit la retraite par capitalisation, qui intéresse surtout les spéculateurs rêvant depuis toujours de jouer nos pensions au casino de la finance.",
+          "note": "L'éditorial signé par la candidate dénonce l'introduction de la retraite par capitalisation dans le projet de Marine Le Pen, qu'il dit servir surtout les spéculateurs. Même valeur que la brève du parti du 18/11/2026, ici sous la signature de la candidate."
+        },
+        {
+          "questionId": "eco-06",
+          "value": -2,
+          "quote": "Les 210 milliards versés au grand patronat ? Elle n’y touchera pas. Elle promet même de baisser encore les impôts des entreprises.",
+          "note": "Remplace le −1 déduit de la brève du 29/10/2026 : les textes précédents ne parlaient que de la surtaxe sur les bénéfices, alors que l'éditorial signé par la candidate vise directement la promesse de « baisser encore les impôts des entreprises ». Il la range parmi les preuves d'une « politique pro-patronale ». La position devient plus précise, sans changement d'orientation."
+        },
+        {
+          "questionId": "tra-13",
+          "value": -1,
+          "quote": "Les augmentations de salaires ? Elles seraient financées non par les patrons, mais par des baisses de cotisations maladie, accidents du travail, retraite… Autrement dit : par les travailleurs eux-mêmes !",
+          "inferred": true,
+          "note": "L'éditorial critique le projet de Marine Le Pen de financer les hausses de salaires par des baisses de cotisations, payées selon lui « par les travailleurs eux-mêmes ». Il ne parle ni des cotisations patronales sur les bas salaires en particulier ni de l'embauche, d'où une position déduite à −1. Même valeur que l'éditorial du 09/11/2026."
+        },
+        {
+          "questionId": "imm-10",
+          "value": -2,
+          "quote": "Elle se distingue par une démagogie encore plus crasse contre les immigrés et les musulmans, en promettant une « préférence nationale », qui rendrait la vie plus dure à des millions de travailleuses et travailleurs.",
+          "note": "Rejet de la « préférence nationale » promise par Marine Le Pen, présentée comme une démagogie contre les immigrés qui rendrait la vie plus dure à des millions de travailleurs. Même valeur que l'éditorial du 30/11/2026."
+        }
+      ]
+    },
+    {
+      "id": "arthaud-2026-12-breve-migrants-drames",
+      "date": "2026-12-03",
+      "title": "Brève « Migrants : des drames sans fin »",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.lutte-ouvriere.org/portail/breves/migrants-drames-sans-fin-210426.html",
+      "publisher": "Lutte ouvrière",
+      "summary": "Brève non signée publiée le 03/12/2026 sur le portail de Lutte ouvrière, après le sauvetage au large de la Mauritanie de 176 migrants dont l'embarcation aurait aussi compté une centaine de morts. Elle qualifie de « criminelles » les politiques qui « entourent l’Europe de barbelés » et affirme que chacun doit pouvoir circuler et s'installer où il veut.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-06",
+          "value": 2,
+          "quote": "Ces politiques sont criminelles ! Au contraire, chacun doit pouvoir circuler et s’installer où il veut.",
+          "inferred": true,
+          "note": "Texte de parti non signé (Nathalie Arthaud est la candidate désignée de LO). Il défend la liberté de circulation et d'installation pour tous, à propos de personnes qui « fuient les guerres et la misère » par des routes dangereuses. L'asile et les voies d'accès légales ne sont pas nommés, d'où une position déduite. Même valeur que la brochure de juin 2026."
+        }
+      ]
+    },
+    {
+      "id": "arthaud-2026-11-edito-extreme-droite",
+      "date": "2026-11-30",
+      "title": "Éditorial « L’extrême droite : un danger pour tous les travailleurs »",
+      "sourceType": "tribune",
+      "sourceUrl": "https://www.lutte-ouvriere.org/portail/editoriaux/lextreme-droite-danger-travailleurs-210297.html",
+      "publisher": "Lutte ouvrière",
+      "summary": "Éditorial hebdomadaire signé Nathalie Arthaud, publié le 30/11/2026 sur le portail de Lutte ouvrière, après l'arrivée en tête de la droite, alliée à Vox, aux législatives espagnoles. Il qualifie la « préférence nationale » de piège pour les travailleurs, critique le projet de retraite de Marine Le Pen et appelle à l'unité des travailleurs, immigrés ou nés en France.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-10",
+          "value": -2,
+          "quote": "La préférence nationale et l’appel « aux patriotes » sont les pires pièges dans lesquels les travailleurs peuvent tomber. S’en prendre à des femmes et des hommes qui occupent souvent les emplois les plus durs est insupportable.",
+          "note": "Rejet explicite de la « préférence nationale » dans un éditorial signé par la candidate. Le texte évoque à la fois les emplois occupés par les travailleurs étrangers et leur accès au logement (« construire des logements sans avoir le droit de s’y loger »). Même valeur que l'éditorial du 14/09/2026."
+        }
+      ]
+    },
+    {
+      "id": "arthaud-2026-11-breve-apprentissage",
+      "date": "2026-11-30",
+      "title": "Brève « Apprentissage : la poule aux œufs d’or »",
+      "sourceType": "autre",
+      "sourceUrl": "https://www.lutte-ouvriere.org/portail/breves/apprentissage-poule-ufs-dor-210292.html",
+      "publisher": "Lutte ouvrière",
+      "summary": "Brève non signée publiée le 30/11/2026 sur le portail de Lutte ouvrière. Elle part d'une estimation de la Cour des comptes selon laquelle fraudes et abus pourraient atteindre chaque année jusqu'à trois milliards d'euros des aides publiques à l'apprentissage. Elle estime que l'État a fait de la formation des apprentis « un nouveau business pour les patrons » financé par l'argent public.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "edu-07",
+          "value": -1,
+          "quote": "L’État a fait de la formation des apprentis un nouveau business pour les patrons, financé à coups de milliards d’euros d’argent public.",
+          "inferred": true,
+          "note": "Texte de parti non signé (Nathalie Arthaud est la candidate désignée de LO). Il présente les aides publiques à l'apprentissage comme un « business pour les patrons » financé par l'argent public, ce qui marque une orientation opposée à leur maintien ou à leur hausse. Il ne demande pas explicitement leur réduction ni leur suppression, d'où −1 déduit."
+        }
+      ]
+    },
+    {
       "id": "arthaud-2026-11-breve-senat-permis-tuer",
       "date": "2026-11-21",
       "title": "Brève « Sénat : permis de tuer »",

@@ -2,6 +2,146 @@
   "candidateId": "roussel",
   "declarations": [
     {
+      "id": "roussel-2026-11-communique-legitime-defense",
+      "date": "2026-11-21",
+      "title": "« Présomption de légitime défense : une dangereuse régression pour l’État de droit » (communiqué du PCF)",
+      "sourceType": "communique",
+      "sourceUrl": "https://www.pcf74.fr/2026/11/presomption-de-legitime-defense-une-dangereuse-regression-pour-l-etat-de-droit.html",
+      "publisher": "Parti communiste français (communiqué national daté « Paris, le 21 novembre 2026 »), republié par la fédération de Haute-Savoie (pcf74.fr)",
+      "summary": "Communiqué national du PCF publié après l'adoption définitive, le 20 novembre 2026, de la loi qui instaure une présomption d'usage légal des armes pour les forces de l'ordre. Le PCF condamne ce texte et appelle à saisir le Conseil constitutionnel. Il défend une politique de sécurité fondée sur la prévention, la proximité, la justice et le respect des droits. L'original publié sur pcf.fr le 21 novembre 2026 (selon le flux RSS du site) est inaccessible : la source retenue est la republication de la fédération de Haute-Savoie, datée du 23 novembre 2026.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-10",
+          "value": -2,
+          "quote": "Le Parti Communiste Français condamne fermement l'adoption définitive, ce vendredi 20 novembre, de la loi instaurant une présomption d'usage légal des armes pour les forces de l'ordre.",
+          "note": "Communiqué national du PCF, dont Fabien Roussel est le candidat désigné ; le texte ne le nomme pas et il ne s'en est pas démarqué. Il condamne la loi qui instaure une présomption d'usage légal des armes pour les forces de l'ordre, intitulée « présomption de légitime défense » dans le titre du communiqué. Il la rejette comme le tract du 4 octobre 2026 : la valeur (−2) ne change pas."
+        }
+      ]
+    },
+    {
+      "id": "roussel-2026-11-nos-propositions",
+      "date": "2026-11-30",
+      "title": "« Nos propositions » : les 20 mesures du site de campagne",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "publisher": "Campagne de Fabien Roussel (fabienroussel2027.fr), Parti communiste français",
+      "summary": "Page « Nos propositions » du site de campagne, qui présente vingt mesures de Fabien Roussel : indexation des salaires et des pensions, nationalisation de TotalEnergies, plafonnement du litre de carburant à 1,60 €, SMIC à 2 200 € brut, retraite à 60 ans, abrogation de Parcoursup et MonMaster, places dans l'enseignement supérieur, baisse des prix du gaz et de l'électricité, production d'électricité décarbonée et nucléaire, production industrielle, audiovisuel public, gel des budgets militaires, véhicules électriques produits en France, recrutements à l'hôpital et dans l'Éducation nationale, remboursement des soins à 100 %, logement, police de proximité, sortie de l'OTAN et égalité professionnelle entre les femmes et les hommes. La page n'est pas datée : la date retenue est celle de la consultation (30 novembre 2026) ; le plan du site (sitemap) indique une dernière modification de cette page le 30 novembre 2026, et le 20 novembre 2026 pour les pages de chaque mesure.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-09",
+          "value": 2,
+          "quote": "Fabien Roussel propose de rétablir l'échelle mobile des salaires, abandonnée au début des années 1980 : les salaires augmenteraient automatiquement au rythme de la hausse des prix.",
+          "note": "Mesure « Indexation des salaires et des retraites sur l'inflation » : rétablir l'échelle mobile des salaires. Même valeur que les sources précédentes."
+        },
+        {
+          "questionId": "tra-04",
+          "value": 2,
+          "quote": "Porter le SMIC à 2 200€ brut, contre 1 867€ depuis le 1 er juin 2026, représenterait une hausse d'environ 333€ par mois.",
+          "note": "Mesure « SMIC à 2 200 € brut par mois ». Même valeur que le tract du 21 octobre 2026."
+        },
+        {
+          "questionId": "tra-01",
+          "value": 2,
+          "quote": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
+          "note": "Mesure « Retraite à 60 ans » : abroger entièrement la réforme de 2023. Même valeur que le Pacte 2025."
+        },
+        {
+          "questionId": "tra-02",
+          "value": 2,
+          "quote": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
+          "note": "Mesure « Retraite à 60 ans » : retour de l'âge légal à 60 ans à taux plein. Même valeur que le communiqué du 19 novembre 2026."
+        },
+        {
+          "questionId": "tra-03",
+          "value": -2,
+          "quote": "Fabien Roussel demande l'abrogation totale de la réforme de 2023, qui a reporté l'âge légal à 64 ans, et le retour de la retraite à 60 ans à taux plein.",
+          "note": "Le texte fixe l'âge légal à 60 ans, ce qui exclut tout relèvement au-delà de 64 ans. Même valeur et même lecture que pour la formule équivalente du Pacte 2025."
+        },
+        {
+          "questionId": "tra-13",
+          "value": -2,
+          "quote": "Pour la financer, il compte sur plus d'emplois et de meilleurs salaires pour toutes et tous, donc plus de cotisations, sur une contribution des revenus financiers des entreprises égale à celle des salaires et sur la fin des exonérations de cotisations",
+          "inferred": true,
+          "note": "Déduction : pour financer la retraite à 60 ans, le texte prévoit « la fin des exonérations de cotisations », soit le contraire d'une nouvelle baisse des cotisations patronales sur les bas salaires. Même valeur que le programme de 2023, lui aussi déduit."
+        },
+        {
+          "questionId": "eco-12",
+          "value": 2,
+          "quote": "Aux côtés d'EDF et d'Engie, elle aussi nationalisée, TotalEnergies formerait un grand pôle public de l'énergie, qui produirait et fournirait l'énergie selon les besoins des Français et du pays, et non pour faire des profits.",
+          "note": "Mesure « Nationalisation de TotalEnergies » : nationaliser TotalEnergies et Engie pour former avec EDF un pôle public de l'énergie. Même valeur que le communiqué du 9 novembre 2026."
+        },
+        {
+          "questionId": "env-06",
+          "value": 2,
+          "quote": "Pour baisser les prix de 30%, il propose de sortir de ce marché, qu'il juge spéculatif, afin que la France fixe ses prix selon ses propres coûts de production",
+          "note": "Mesure « Diminution de 30 % des prix du gaz et de l'électricité » : « ce marché » désigne le marché européen de l'électricité, nommé dans la phrase précédente. Même valeur que le discours du 40e congrès."
+        },
+        {
+          "questionId": "env-01",
+          "value": 2,
+          "quote": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+          "note": "Mesure « Doublement de la production d'électricité décarbonée d'ici 2050 » : 20 EPR2 et 12 petits réacteurs, donc au-delà des six EPR2 décidés. Même valeur que le Pacte 2025."
+        },
+        {
+          "questionId": "env-02",
+          "value": -2,
+          "quote": "Le nucléaire public en serait un pilier, avec la construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050.",
+          "inferred": true,
+          "note": "Déduction : faire du nucléaire public « un pilier » de la production d'électricité jusqu'en 2050, avec 32 nouveaux réacteurs, exclut une sortie du nucléaire. Même valeur que le programme de 2023."
+        },
+        {
+          "questionId": "def-01",
+          "value": -2,
+          "quote": "Alors que la loi qui fixe le budget des armées pour plusieurs années prévoit une forte hausse des dépenses de défense et que l'OTAN a fixé à ses membres un objectif de 5% du PIB, Fabien Roussel propose de geler les budgets militaires.",
+          "inferred": true,
+          "note": "Déduction : proposer de geler les budgets militaires, face à la hausse prévue et à l'objectif de l'OTAN, exclut de porter le budget de la défense à 3 % du PIB. Même valeur que le communiqué du 14 octobre 2026, lui aussi déduit."
+        },
+        {
+          "questionId": "eur-05",
+          "value": -2,
+          "quote": "Il propose donc que la France sorte de l'OTAN, dont elle avait de nouveau rejoint le commandement militaire en 2009.",
+          "note": "Mesure « Sortie de l'OTAN » : sortir de l'Alliance implique de quitter le commandement militaire intégré, rejoint en 2009, que le texte mentionne. Même valeur que le communiqué du 18 septembre 2026."
+        },
+        {
+          "questionId": "san-03",
+          "value": 2,
+          "quote": "Fabien Roussel propose de réformer la Sécurité sociale pour qu'elle prenne en charge 100% des soins prescrits.",
+          "note": "Mesure « Remboursement des soins à 100 % », présentée face aux franchises, aux participations forfaitaires et aux dépassements d'honoraires. Même valeur que le programme de 2023."
+        },
+        {
+          "questionId": "san-02",
+          "value": 2,
+          "quote": "Fabien Roussel propose un vaste plan de développement de l'hôpital public, avec l'ouverture de 100 000 emplois.",
+          "note": "Mesure « Recrutement de 100 000 personnels de santé » : même chiffre de 100 000 emplois et même valeur que dans le programme de 2023."
+        },
+        {
+          "questionId": "sec-12",
+          "value": 2,
+          "quote": "Fabien Roussel propose de la rétablir avec des recrutements de policiers, gendarmes et douaniers de proximité, une direction dédiée et des effectifs équilibrés entre jeunes recrues et agents expérimentés.",
+          "note": "Mesure « Rétablissement de la police de proximité » (« la » renvoie à la police de proximité, supprimée en 2003 selon le texte). Même valeur que le programme de 2023."
+        },
+        {
+          "questionId": "num-02",
+          "value": -2,
+          "quote": "Il réclame pour France Télévisions et Radio France un financement plus important et garanti dans la durée, qui ne dépende plus des choix budgétaires de chaque année, et veut garantir la liberté des journalistes face au pouvoir politique comme aux intérêts privés.",
+          "inferred": true,
+          "note": "Déduction : la mesure « Défendre l'audiovisuel public » demande pour France Télévisions et Radio France un financement public accru et garanti, ce qui exclut leur privatisation. Même valeur que le Pacte 2025."
+        }
+      ]
+    },
+    {
       "id": "roussel-2026-11-communique-retraites-rn",
       "date": "2026-11-19",
       "title": "« Le RN veut s’attaquer à nos retraites ! » (communiqué du PCF)",

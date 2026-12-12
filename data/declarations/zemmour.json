@@ -2,6 +2,216 @@
   "candidateId": "zemmour",
   "declarations": [
     {
+      "id": "zemmour-2026-12-telegram-droits-succession",
+      "date": "2026-12-02",
+      "title": "Message du 2 décembre 2026 : suppression totale des droits de succession en ligne directe",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8182?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 2 décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec des photos ; seul le texte est encodé. Il annonce la suppression totale des droits de succession en ligne directe, des parents aux enfants. Il prend l'exemple des domaines viticoles, des tonnelleries et des pépinières bâtis sur plusieurs générations, et qualifie ces droits d'« impôt le plus injuste qui soit ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-04",
+          "value": 2,
+          "quote": "Je supprimerai totalement les droits de succession en ligne directe, des parents aux enfants.",
+          "note": "Même valeur que le message du 26 novembre 2026 : la suppression totale des droits de succession en ligne directe va au-delà de la réduction énoncée."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-12-telegram-narcotrafic",
+      "date": "2026-12-02",
+      "title": "Message du 2 décembre 2026 : cinq mesures contre le narcotrafic et l'insécurité",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8175?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 2 décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, accompagné de visuels ; seul le texte est encodé. En réponse à une question posée la veille à Bordeaux, où il donnait la parole au public, il présente cinq mesures contre le narcotrafic et l'insécurité : peines planchers dès la première condamnation pour violence, effraction ou trafic de stupéfiants ; suppression du juge d'application des peines ; 100 000 places de prison en 24 mois ; amende de 5 000 euros pour usage de drogue et dépistages multipliés ; amende d'au moins 100 000 euros pour toute participation au trafic.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-01",
+          "value": 2,
+          "quote": "Je rétablirai les peines planchers dès la première condamnation pour violence, effraction ou trafic de stupéfiants.",
+          "note": "Même valeur que le message du 24 novembre 2026 : les peines planchers sont prévues dès la première condamnation pour violence, effraction ou trafic de stupéfiants, donc a fortiori pour les récidivistes de ces infractions, ce qui va au-delà de l'énoncé."
+        },
+        {
+          "questionId": "sec-02",
+          "value": 2,
+          "quote": "Je construirai 100 000 places de prison en 24 mois.",
+          "note": "Même valeur et même mesure que la page « Nos priorités » (100 000 places en 24 mois), au-delà des 20 000 places de l'énoncé."
+        },
+        {
+          "questionId": "sec-13",
+          "value": 2,
+          "quote": "Je porterai l’amende pour usage de drogue à 5 000 euros et je multiplierai les dépistages.",
+          "note": "Aucune position n'était enregistrée selon data:brief (le message du 1er décembre 2026 propose la même amende) : l'amende pour usage de drogue est portée à 5 000 euros, avec davantage de dépistages ; le message ne dit rien du casier judiciaire."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-12-telegram-amende-consommateurs",
+      "date": "2026-12-01",
+      "title": "Message du 1er décembre 2026 : amende de 5 000 euros pour les consommateurs de drogue et 100 000 places de prison",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8166?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 1er décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec une vidéo ; seul le texte du message est encodé. Évoquant une jeune femme tuée à Marseille en 2020 dans une guerre entre trafiquants de drogue, il annonce une amende de 5 000 euros pour chaque consommateur pris en flagrant délit, l'arrestation de tous les trafiquants « jusqu'aux petits guetteurs » et la construction de 100 000 places de prison.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-07 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-13",
+          "value": 2,
+          "quote": "J’infligerai 5 000 euros d’amende à chaque consommateur pris en flagrant délit.",
+          "note": "Aucune position n'était enregistrée : le message propose une amende de 5 000 euros pour chaque consommateur pris en flagrant délit, soit une amende systématique ; il ne dit rien du casier judiciaire."
+        },
+        {
+          "questionId": "sec-02",
+          "value": 2,
+          "quote": "J’arrêterai tous les trafiquants, jusqu’aux petits guetteurs, et je construirai 100 000 places de prison pour les y mettre.",
+          "note": "Même valeur que la page « Nos priorités » (100 000 places en 24 mois) ; le message ne précise pas de délai ; 100 000 places, c'est au-delà des 20 000 de l'énoncé."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-11-telegram-deficit-public",
+      "date": "2026-11-29",
+      "title": "Message du 29 novembre 2026 : un programme de baisse des dépenses pour combler le déficit public",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8159?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 29 novembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec une courte vidéo (18 secondes) ; seul le texte du message est encodé. Il présente son programme comme « le seul programme de baisses des dépenses qui permette de combler le déficit public » et écrit que Mme Le Pen et M. Retailleau prévoient encore 2 % de déficit en 2032, et M. Lisnard 4 %.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-01",
+          "value": 2,
+          "quote": "Nous avons le seul programme de baisses des dépenses qui permette de combler le déficit public. Mme Le Pen et M. Retailleau prévoient encore 2 % de déficit en 2032, soit 500 milliards de dette en plus.",
+          "note": "Même valeur que le programme de 2022, qu'il remplace : le message fait de la baisse des dépenses le moyen de combler entièrement le déficit, ce qui va au-delà du seuil de 3 % de l'énoncé (il reproche à d'autres candidats de prévoir encore 2 % ou 4 % de déficit en 2032), sans chiffrer ici les économies ni la trajectoire."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-11-telegram-inflation",
+      "date": "2026-11-29",
+      "title": "Message du 29 novembre 2026 : suppression de la CSG d'activité, baisse de l'accise sur les carburants, suppression de celle sur l'électricité et réduction des dépenses publiques",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8158?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 29 novembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec une vidéo ; seul le texte du message est encodé. En réponse aux 4 % d'inflation alimentaire annoncés par le ministre Serge Papin, il propose de supprimer la CSG d'activité, de baisser d'un tiers l'accise sur les carburants et de supprimer celle sur l'électricité, et de compenser ces baisses d'impôts par une réduction de 280 milliards d'euros des dépenses publiques.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-05",
+          "value": 1,
+          "quote": "De baisser d'un tiers l'accise sur les carburants et de supprimer celle sur l'électricité.",
+          "inferred": true,
+          "note": "Déduite, même valeur que le message du 18 novembre 2026, qu'elle remplace : le message propose de baisser d'un tiers l'accise sur les carburants et de supprimer celle sur l'électricité, mais il ne nomme ni la TVA ni le taux de 5,5 % et ne dit rien du gaz."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-11-telegram-succession",
+      "date": "2026-11-26",
+      "title": "Message du 26 novembre 2026 : suppression de la CSG sur les revenus d'activité, des impôts de production, de l'IFI et des droits de succession en ligne directe",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8143?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 26 novembre 2026 sur le canal Telegram officiel d'Éric Zemmour. Il annonce la suppression de la CSG sur les revenus d'activité (« 10 % de salaire en plus pour tout le monde »), une baisse d'un tiers de l'accise sur l'essence, ainsi que la suppression des impôts de production, de l'IFI et des droits de succession en ligne directe, qu'il appelle « l'impôt sur la mort ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-04",
+          "value": 2,
+          "quote": "Je supprimerai les impôts de production, l'IFI et les droits de succession en ligne directe. Les droits de succession, c'est l'impôt sur la mort.",
+          "note": "Même valeur que le message du 10 novembre 2026 : la suppression des droits de succession en ligne directe va au-delà de la réduction énoncée."
+        },
+        {
+          "questionId": "eco-02",
+          "value": -2,
+          "quote": "Je supprimerai les impôts de production, l'IFI et les droits de succession en ligne directe.",
+          "inferred": true,
+          "note": "Déduite, même valeur que le message du 10 novembre 2026 et la page « Nos priorités » : supprimer l'IFI, l'actuel impôt sur la fortune immobilière, est le contraire du rétablissement d'un ISF étendu au patrimoine financier."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-11-telegram-peines-planchers",
+      "date": "2026-11-24",
+      "title": "Message du 24 novembre 2026 : peines planchers, cumul des peines et suppression du juge d'application des peines",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8102?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 24 novembre 2026 sur le canal Telegram officiel d'Éric Zemmour (« Condamné à 15 ans ? Avec moi, on fera 15 ans. »). Il annonce le rétablissement des peines planchers et du cumul des peines, ainsi que la suppression du juge d'application des peines et des réductions de peine pour bonne conduite.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-01",
+          "value": 2,
+          "quote": "Je rétablirai les peines planchers et le cumul des peines, je supprimerai le juge d'application des peines et les réductions de peine pour bonne conduite.",
+          "note": "Même valeur que le message du 26 octobre 2026 et le programme de 2022 ; le message ne dit pas si les peines planchers visent seulement les récidivistes."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-11-telegram-referendum",
+      "date": "2026-11-24",
+      "title": "Message du 24 novembre 2026 : référendum sur les mesures relatives à l'immigration",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8101?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 24 novembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec un extrait vidéo. Il écrit : « Quand on vous dit que c'est contraire à la Constitution, c'est faux : c'est contraire à la jurisprudence du Conseil constitutionnel », et annonce qu'il soumettra ses mesures sur l'immigration au peuple par référendum, « comme le général de Gaulle ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-11-30 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-02",
+          "value": 2,
+          "quote": "Je ne céderai pas au diktat des juristes. Je soumettrai mes mesures sur l'immigration au peuple, par référendum, comme le général de Gaulle.",
+          "note": "Même valeur que le programme de 2022 (référendum sur l'immigration, la sécurité et la justice) ; le message ne précise ni le calendrier du référendum ni une éventuelle révision de la Constitution."
+        }
+      ]
+    },
+    {
       "id": "zemmour-2026-11-telegram-essence",
       "date": "2026-11-18",
       "title": "Message du 18 novembre 2026 : suppression de la CSG d'activité et baisse de 40 centimes des taxes sur l'essence",
