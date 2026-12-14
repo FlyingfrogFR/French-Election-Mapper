@@ -2,6 +2,30 @@
   "candidateId": "asselineau",
   "declarations": [
     {
+      "id": "asselineau-2026-12-black-elephant",
+      "date": "2026-12-13",
+      "title": "François Asselineau invité de F. Marquardt sur The Black Elephant Experience – 04/12/2026",
+      "sourceType": "communique",
+      "sourceUrl": "https://upr.fr/actualites/francois-asselineau-invite-de-f-marquardt-sur-the-black-elephant-experience-04-12-2026",
+      "publisher": "Union Populaire Républicaine (rubriques Actualités et Médias du site officiel)",
+      "summary": "Compte rendu, publié le 13 décembre 2026 par l'UPR sur son site, d'un entretien de François Asselineau avec Félix Marquardt sur la chaîne The Black Elephant Experience, daté du 4 décembre 2026 dans le titre. Il y oppose « parti national » et « parti de l'étranger », critique la concentration des médias et la libre circulation des capitaux, défend la sortie de l'UE, de l'euro et de l'OTAN, et réaffirme sa proposition de renationaliser TF1 pour en faire une chaîne d'éducation populaire.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "num-02",
+          "value": -1,
+          "quote": "François Asselineau réaffirme sa proposition de renationaliser TF1 afin d’en faire une chaîne dédiée à l’éducation populaire.",
+          "inferred": true,
+          "note": "Position déduite : renationaliser TF1 pour en faire une chaîne d'éducation populaire étend l'audiovisuel public, ce qui va à l'encontre de sa privatisation. Même valeur (−1, déduite) que l'encodage du programme de 2022, mais tirée d'une mesure plus directement liée à l'affirmation. Il s'agit d'un compte rendu publié par le parti dont il est le candidat déclaré."
+        }
+      ]
+    },
+    {
       "id": "asselineau-2026-11-vol-election-oligarques",
       "date": "2026-11-22",
       "title": "Le vol de l'élection présidentielle 2027 par les oligarques",

@@ -2,6 +2,50 @@
   "candidateId": "kazib",
   "declarations": [
     {
+      "id": "kazib-2026-12-budget-2027",
+      "date": "2026-12-09",
+      "title": "« Un budget 2027 contre les retraites, la Sécu et les services publics » : billet d'Anasse Kazib",
+      "sourceType": "tribune",
+      "sourceUrl": "https://www.revolutionpermanente.fr/Un-budget-2027-contre-les-retraites-la-Secu-et-les-services-publics-billet-d-Anasse-Kazib",
+      "publisher": "Révolution Permanente (billet signé Anasse Kazib)",
+      "summary": "Billet signé par Anasse Kazib, candidat à la présidentielle 2027, publié le 9 décembre au lendemain du premier 49.3 sur le budget 2027. Il critique les économies prévues, notamment sur la Sécurité sociale (dont la hausse des franchises médicales), les prélèvements supplémentaires sur les retraités, l'amendement prévoyant un délai de carence d'un an pour l'accès des étrangers en situation régulière à certaines prestations sociales, ainsi que la hausse du budget militaire et les cadeaux fiscaux aux grandes entreprises.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "san-04",
+          "value": -2,
+          "quote": "des coupes dans les crédits des hôpitaux et des EHPAD et une hausse des franchises médicales. Alors qu’on galère déjà pour se soigner, c’est encore aux patients et aux personnels de santé qu’on demande de payer la facture.",
+          "note": "Il dénonce directement la hausse des franchises médicales prévue par le budget. Cette position remplace la déduction tirée de la gratuité des soins dans la profession de foi de 2024, et la valeur ne change pas."
+        },
+        {
+          "questionId": "soc-06",
+          "value": -2,
+          "quote": "Lecornu maintient un amendement, qui prévoit un délai de carence d’un an pour l’accès des étrangers en situation régulière à certaines prestations sociales. En plus d’être austéritaire et pro-patronal, ce budget introduit une nouvelle offensive raciste dans l’accès aux droits sociaux",
+          "inferred": true,
+          "note": "Il qualifie d'offensive raciste un délai de carence d'un an imposé aux étrangers en situation régulière pour certaines prestations, mesure moins restrictive qu'une condition de cinq ans de résidence (déduction), et la valeur ne change pas."
+        },
+        {
+          "questionId": "imm-10",
+          "value": -2,
+          "quote": "En plus d’être austéritaire et pro-patronal, ce budget introduit une nouvelle offensive raciste dans l’accès aux droits sociaux, dans la logique de la « préférence nationale » défendue par le RN.",
+          "inferred": true,
+          "note": "Il présente comme raciste une mesure qu'il rattache à la « préférence nationale » défendue par le RN, ce qui exclut de l'inscrire dans la loi. Le texte vise les prestations sociales et ne nomme ni l'emploi ni le logement social, d'où une position déduite. La valeur ne change pas."
+        },
+        {
+          "questionId": "eco-01",
+          "value": -2,
+          "quote": "Pire, de nouvelles coupes vont s’ajouter alors que Lecornu entend maintenir son objectif de 5 % de déficit et faire payer le ralentissement économique aux travailleurs et à la jeunesse.",
+          "inferred": true,
+          "note": "Il s'oppose à de nouvelles coupes budgétaires destinées à tenir l'objectif de déficit, ce qui exclut de faire de la baisse des dépenses la priorité pour revenir sous 3 % du PIB (déduction). La valeur ne change pas."
+        }
+      ]
+    },
+    {
       "id": "kazib-2026-11-meeting-paris",
       "date": "2026-11-24",
       "title": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",

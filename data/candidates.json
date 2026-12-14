@@ -125,10 +125,20 @@
       "partyShort": "RN",
       "status": "potential",
       "declaredOn": null,
-      "statusNote": "Candidat de substitution possible du RN si Marine Le Pen devenait définitivement inéligible (pourvoi en cassation en cours). Réélu président du RN le 24 octobre 2026 avec 98,98 % des voix, il a été confirmé le 25 octobre par Marine Le Pen comme son futur Premier ministre en cas de victoire. Aucune candidature propre annoncée.",
+      "statusNote": "Candidat de substitution possible du RN si Marine Le Pen devenait inéligible. Son pourvoi en cassation est en cours : selon un communiqué de la Cour de cassation du 10 décembre 2026, il devrait être examiné le 4 mars 2027, si les questions prioritaires de constitutionnalité examinées le 16 décembre ne sont pas transmises au Conseil constitutionnel, et la décision serait rendue environ quatre semaines plus tard. Réélu président du RN le 24 octobre 2026 avec 98,98 % des voix, il a été présenté le 25 octobre par Marine Le Pen comme son futur Premier ministre en cas de victoire. Aucune candidature propre annoncée.",
       "primary": null,
       "website": "https://rassemblementnational.fr/",
       "sources": [
+        {
+          "title": "LCP — Procès du RN : Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
+          "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Public Sénat — Présidentielle 2027 : le calendrier judiciaire de Marine Le Pen laisse au Conseil constitutionnel le soin de trancher la question de son inéligibilité",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite",
+          "date": "2026-12-11"
+        },
         {
           "title": "Rassemblement national — XIXe Congrès du Rassemblement National, Orléans, 24 et 25 octobre 2026 (réélection de Jordan Bardella « avec 98,98 % des voix ») (page non datée, consultée le 2026-11-02)",
           "url": "https://rassemblementnational.fr/congres2026",
@@ -203,12 +213,37 @@
       "displayName": "Xavier Bertrand",
       "party": "Nous France",
       "partyShort": "NF",
-      "status": "declared",
-      "declaredOn": "2026-08-26",
-      "statusNote": "Candidature déclarée ; refuse de participer à une primaire de la droite.",
+      "status": "potential",
+      "declaredOn": null,
+      "statusNote": "Président de la région Hauts-de-France, il a dit le 27 août 2026, lors de l'université de rentrée du Medef, qu'il serait candidat à l'élection présidentielle, avant de préciser à la presse : « J'ai dit que je le serai mais le moment n'est pas venu. On ne déclare pas sa candidature comme ça. » Il avait indiqué début août qu'il se déclarerait « à la fin de l'année, pas avant », en candidat indépendant, et refuse une primaire de la droite et du centre. Au 14 décembre 2026, il n'avait pas officialisé sa candidature.",
       "primary": null,
       "website": "https://www.nousfrance.fr/",
       "sources": [
+        {
+          "title": "Ouest-France — Présidentielle 2027 : pas encore officiellement candidat, le Nordiste Xavier Bertrand ronge son frein et continue de se préparer",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-pas-encore-officiellement-candidat-le-nordiste-xavier-bertrand-ronge-son-frein-et-continue-de-se-preparer-b2d9585c-f6f7-11f1-b219-3f5f3696a494",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels (mise à jour le 3 décembre 2026 ; rubrique « Ils n'ont pas encore officialisé leurs choix » : « Xavier Bertrand, qui devrait finalement dire ce qu'il en est d'ici la fin de l'année »)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "franceinfo — PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ? (« 37 candidats au 03/12/2026 », sans Xavier Bertrand)",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Ouest-France — « Je le serai mais le moment n'est pas venu » : Xavier Bertrand temporise concernant sa candidature à la présidentielle",
+          "url": "https://www.ouest-france.fr/politique/xavier-bertrand/xavier-bertrand-officialise-sa-candidature-a-lelection-presidentielle-de-2027-261f1b88-a1ff-11f1-bba4-fb5ac80a227f",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "LCP — 2027 : figure de la droite, Xavier Bertrand confirme qu'il sera candidat à l'élection présidentielle",
+          "url": "https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election",
+          "date": "2026-08-27"
+        },
         {
           "title": "Wikipédia — Élection présidentielle française de 2027 (liste des candidats)",
           "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
