@@ -2,6 +2,30 @@
   "candidateId": "platret",
   "declarations": [
     {
+      "id": "platret-2026-12-scrutin-uninominal",
+      "date": "2026-12-08",
+      "title": "Message publié sur X le 8 décembre 2026 sur les partis politiques et le mode de scrutin aux législatives",
+      "sourceType": "autre",
+      "sourceUrl": "https://x.com/gillesplatret/status/2130268002025128428",
+      "publisher": "Gilles Platret (compte X officiel @gillesplatret)",
+      "summary": "Message publié sur son compte X, accompagné d'une vidéo, dans lequel il reproche aux partis politiques de servir d'abord leurs intérêts et rappelle avoir quitté le sien il y a deux ans. Il juge « urgent de reformer le mode de scrutin aux législatives » pour instaurer un scrutin uninominal à un seul tour, sur le modèle anglo-saxon, afin de dégager une majorité à l'Assemblée nationale.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "ins-03",
+          "value": -2,
+          "quote": "Voilà pourquoi il est urgent de reformer le mode de scrutin aux législatives pour permettre qu'une majorité émerge enfin, comme sur le modèle anglo-saxon (qui fut d'ailleurs le système français au XIXe siècle), à savoir un scrutin uninominal à un seul tour",
+          "inferred": true,
+          "note": "Déduite : il propose un scrutin uninominal à un seul tour aux législatives, qui ne laisse aucune part de proportionnelle ; le message ne mentionne pas la proportionnelle. Confirme le −2 déduit du communiqué du 9 octobre."
+        }
+      ]
+    },
+    {
       "id": "platret-2026-12-voile-partout",
       "date": "2026-12-06",
       "title": "Message publié sur X le 6 décembre 2026 sur une avocate venue voilée prêter serment à Lyon",
