@@ -20,7 +20,7 @@
    **Déduction signalée.** Si le document traite d'une mesure voisine et que la position sur l'affirmation s'en déduit sans ambiguïté, la position est marquée `inferred: true` et affichée comme « déduite » ; dans le doute, on n'encode pas.
 5. **Quatre yeux.** Une déclaration passe à `verified` uniquement après relecture de la source par une seconde personne, qui n'est pas l'auteur·rice de l'encodage. La validation automatique refuse un `verified` avec moins de deux relecteur·rices.
 6. **Contestations.** Un désaccord d'encodage se traite par une issue ; en attendant, la déclaration passe en `disputed` et reste visible avec ce statut.
-7. **Égalité de traitement.** Le même effort de documentation est dû à chaque candidat·e classable ; la checklist hebdomadaire les liste tous et toutes.
+7. **Égalité de traitement.** Le même effort de documentation est dû à chaque candidat·e classable ; la veille hebdomadaire les passe tous et toutes en revue, et son rapport nomme celles et ceux pour qui rien n'a été retenu.
 
 ## Ce que nous ne faisons pas
 

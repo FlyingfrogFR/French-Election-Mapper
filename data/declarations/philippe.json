@@ -2,6 +2,70 @@
   "candidateId": "philippe",
   "declarations": [
     {
+      "id": "philippe-2026-12-questions-reponses-sante",
+      "date": "2026-12-14",
+      "title": "La santé : vos questions, les réponses d'Édouard Philippe",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.edouardphilippe.fr/questions-reponses/sante",
+      "publisher": "Avec Édouard 2027 (site officiel de campagne d'Édouard Philippe)",
+      "summary": "Page du site de campagne qui regroupe les réponses écrites d'Édouard Philippe, à la première personne, aux questions posées lors de la réunion d'appartement du 26 novembre 2026 sur la santé : plafonnement des dépassements d'honoraires, obligation de solidarité des médecins, 14 000 médecins formés par an, nouvelles vaccinations obligatoires, prévention. La page n'est pas datée : elle porte ici la date de consultation (14 décembre 2026), et le plan du site indique une dernière modification le 10 décembre 2026.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "san-08",
+          "value": 2,
+          "quote": "L'accès aux soins ne doit jamais dépendre de ce que l'on peut payer en plus. Je mettrai fin aux dérives des dépassements d'honoraires. Ils seront plafonnés. Les médecins qui en pratiquent devront assurer une partie de leur activité sans dépassement.",
+          "note": "Le plafonnement des dépassements d'honoraires est explicitement proposé. La même réponse précise que ces règles seront construites dans la négociation avec les médecins libéraux."
+        },
+        {
+          "questionId": "san-01",
+          "value": 1,
+          "quote": "Si cette négociation échoue, un médecin ne pourra plus s'installer dans une zone déjà bien dotée qu'en remplaçant un confrère qui part, comme c'est déjà le cas pour d'autres professions de santé.",
+          "note": "Même valeur que la page Santé du programme. La mesure est conditionnelle : la limitation de l'installation dans les zones bien dotées ne s'applique qu'en cas d'échec d'une négociation d'un an ; d'ici là, chaque médecin doit une semaine par an dans les zones sous-dotées (obligation de solidarité)."
+        },
+        {
+          "questionId": "san-07",
+          "value": 1,
+          "quote": "Pendant tout le quinquennat, 14 000 médecins seront formés chaque année, avec en priorité plus de généralistes, de psychiatres et de pédiatres.",
+          "note": "Même valeur que la page Santé du programme. La mesure est partielle : la page prévoit davantage de médecins formés, mais ne dit rien d'une baisse de sélectivité."
+        },
+        {
+          "questionId": "san-10",
+          "value": 2,
+          "quote": "Oui, je rendrai certains vaccins obligatoires, là où ils protègent les plus fragiles. La vaccination contre la grippe deviendra obligatoire pour les soignants et pour les résidents d'Ehpad. La vaccination contre les papillomavirus deviendra obligatoire pour les filles comme pour les garçons",
+          "note": "Même valeur que la page Santé du programme : de nouvelles obligations vaccinales pour les soignants (grippe) et pour les filles et les garçons (papillomavirus)."
+        }
+      ]
+    },
+    {
+      "id": "philippe-2026-12-taxe-zucman-x",
+      "date": "2026-12-14",
+      "title": "Message sur la taxe Zucman (compte X officiel)",
+      "sourceType": "autre",
+      "sourceUrl": "https://x.com/EPhilippe_LH/status/2132433536921550997",
+      "publisher": "Édouard Philippe (compte X officiel @EPhilippe_LH)",
+      "summary": "Message publié le 14 décembre 2026 sur le compte X officiel d'Édouard Philippe (@EPhilippe_LH), en réponse à une intervention de Gabriel Zucman sur franceinfo. Il y qualifie la taxe Zucman de « catastrophe » pour l'outil productif et la souveraineté économique, et de « taxe absurde ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-03",
+          "value": -2,
+          "quote": "La taxe Zucman serait une catastrophe pour notre outil productif et notre souveraineté économique. Elle confond flux et stock, revenu et patrimoine, et forcerait nos entrepreneurs à céder leurs parts pour payer l’impôt. Arthur Mensch ne peut pas payer cette taxe absurde",
+          "note": "Même valeur que la déclaration aux entrepreneurs : la taxe Zucman est explicitement rejetée, qualifiée de « catastrophe » et de « taxe absurde »."
+        }
+      ]
+    },
+    {
       "id": "philippe-2026-12-audiovisuel-public-x",
       "date": "2026-12-07",
       "title": "Message sur le service public de l'audiovisuel (compte X officiel)",

@@ -2,6 +2,35 @@
   "candidateId": "lisnard",
   "declarations": [
     {
+      "id": "lisnard-2026-12-heure-de-verite",
+      "date": "2026-12-11",
+      "title": "Compte rendu de « L'Heure de vérité » de David Lisnard sur France 2 (10 décembre 2026), publié par Nouvelle Énergie",
+      "sourceType": "communique",
+      "sourceUrl": "https://www.unenouvelleenergie.fr/lheure-de-verite-sortir-des-impasses-retrouver-la-maitrise-de-notre-destin/",
+      "publisher": "Nouvelle Énergie",
+      "summary": "Compte rendu publié le 11 décembre 2026 par Nouvelle Énergie de l'émission « L'Heure de vérité » diffusée le 10 décembre sur France 2. La page ne donne pas de transcription intégrale. Sujets : droit du travail et contrat de travail unique, immigration (moins de 100 000 entrées par an, révision constitutionnelle suivie d'un référendum, retrait de la nationalité de binationaux l'ayant récemment acquise et ayant commis des actes de délinquance graves ou répétés), retraites, santé, réorganisation de l'État, 20 000 places de prison, violences conjugales, fin de vie, école, Ukraine et primaire.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-08",
+          "value": 1,
+          "quote": "Il a également défendu la possibilité de retirer la nationalité française à des personnes binationales l’ayant récemment acquise et ayant commis des actes de délinquance graves ou répétés, dont les critères devront être juridiquement précisés.",
+          "note": "Même valeur que lisnard-2026-11-figaro-magazine, où la position était déduite : le compte rendu rapporte qu'il défend le retrait de la nationalité, mais seulement pour les binationaux qui l'ont « récemment acquise » et ont commis des actes de délinquance graves ou répétés, d'où +1 (mesure partielle)."
+        },
+        {
+          "questionId": "lib-09",
+          "value": 1,
+          "quote": "le dispositif de protection des femmes victimes de violences conjugales développé à Cannes, permettant leur accueil dans un établissement dédié sous trois jours, avec une mise en sécurité préalable. Une politique concrète qu’il souhaite développer à l’échelle nationale.",
+          "note": "Mesure ciblée rapportée par son parti : étendre à tout le pays l'accueil sous trois jours des victimes de violences conjugales mis en place à Cannes, sans budget dédié ni juridictions spécialisées, d'où +1."
+        }
+      ]
+    },
+    {
       "id": "lisnard-2026-12-grand-oral-tourisme",
       "date": "2026-12-04",
       "title": "Compte rendu du Grand Oral du tourisme de David Lisnard (1er décembre 2026)",

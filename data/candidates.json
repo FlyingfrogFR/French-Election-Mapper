@@ -125,10 +125,20 @@
       "partyShort": "RN",
       "status": "potential",
       "declaredOn": null,
-      "statusNote": "Candidat de substitution possible du RN si Marine Le Pen devenait définitivement inéligible (pourvoi en cassation en cours). Réélu président du RN le 24 octobre 2026 avec 98,98 % des voix, il a été confirmé le 25 octobre par Marine Le Pen comme son futur Premier ministre en cas de victoire. Aucune candidature propre annoncée.",
+      "statusNote": "Candidat de substitution possible du RN si Marine Le Pen devenait inéligible. Son pourvoi en cassation est en cours : selon un communiqué de la Cour de cassation du 10 décembre 2026, il devrait être examiné le 4 mars 2027, si les questions prioritaires de constitutionnalité examinées le 16 décembre ne sont pas transmises au Conseil constitutionnel, et la décision serait rendue environ quatre semaines plus tard. Réélu président du RN le 24 octobre 2026 avec 98,98 % des voix, il a été présenté le 25 octobre par Marine Le Pen comme son futur Premier ministre en cas de victoire. Aucune candidature propre annoncée.",
       "primary": null,
       "website": "https://rassemblementnational.fr/",
       "sources": [
+        {
+          "title": "LCP — Procès du RN : Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
+          "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Public Sénat — Présidentielle 2027 : le calendrier judiciaire de Marine Le Pen laisse au Conseil constitutionnel le soin de trancher la question de son inéligibilité",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite",
+          "date": "2026-12-11"
+        },
         {
           "title": "Rassemblement national — XIXe Congrès du Rassemblement National, Orléans, 24 et 25 octobre 2026 (réélection de Jordan Bardella « avec 98,98 % des voix ») (page non datée, consultée le 2026-11-02)",
           "url": "https://rassemblementnational.fr/congres2026",
@@ -175,10 +185,25 @@
       "partyShort": "GÉ",
       "status": "declared",
       "declaredOn": "2025-11-25",
-      "statusNote": "Candidate ; ne participe pas à la primaire de la gauche unitaire.",
+      "statusNote": "Candidate de Génération écologie, elle a annoncé le 13 décembre 2026 sur son site, après l'approbation par les adhérents des Écologistes de leur accord de coalition avec La France insoumise, que sa candidature « change de nature » et « sera la seule candidature écologiste ».",
       "primary": null,
       "website": "https://www.delphinebatho.fr/",
       "sources": [
+        {
+          "title": "Delphine Batho — « Nous allons relever le drapeau de l'écologie en France » (actualité du site de campagne)",
+          "url": "https://www.delphinebatho.fr/nous-allons-relever-le-drapeau-de-lecologie-en-france/",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Delphine Batho — « Un accord révoltant ! » (réponses à BFMTV ; « désormais seule candidate de l'écologie à l'élection présidentielle »)",
+          "url": "https://www.delphinebatho.fr/un-accord-revoltant/",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "LCP — Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+          "date": "2026-12-13"
+        },
         {
           "title": "Wikipédia — Élection présidentielle française de 2027 (liste des candidats)",
           "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
@@ -203,12 +228,37 @@
       "displayName": "Xavier Bertrand",
       "party": "Nous France",
       "partyShort": "NF",
-      "status": "declared",
-      "declaredOn": "2026-08-26",
-      "statusNote": "Candidature déclarée ; refuse de participer à une primaire de la droite.",
+      "status": "potential",
+      "declaredOn": null,
+      "statusNote": "Président de la région Hauts-de-France, il a dit le 27 août 2026, lors de l'université de rentrée du Medef, qu'il serait candidat à l'élection présidentielle, avant de préciser à la presse : « J'ai dit que je le serai mais le moment n'est pas venu. On ne déclare pas sa candidature comme ça. » Il avait indiqué début août qu'il se déclarerait « à la fin de l'année, pas avant », en candidat indépendant, et refuse une primaire de la droite et du centre. Au 14 décembre 2026, il n'avait pas officialisé sa candidature.",
       "primary": null,
       "website": "https://www.nousfrance.fr/",
       "sources": [
+        {
+          "title": "Ouest-France — Présidentielle 2027 : pas encore officiellement candidat, le Nordiste Xavier Bertrand ronge son frein et continue de se préparer",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-pas-encore-officiellement-candidat-le-nordiste-xavier-bertrand-ronge-son-frein-et-continue-de-se-preparer-b2d9585c-f6f7-11f1-b219-3f5f3696a494",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "LCP — Présidentielle 2027 : la liste des candidats déclarés et potentiels (mise à jour le 3 décembre 2026 ; rubrique « Ils n'ont pas encore officialisé leurs choix » : « Xavier Bertrand, qui devrait finalement dire ce qu'il en est d'ici la fin de l'année »)",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "franceinfo — PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ? (« 37 candidats au 03/12/2026 », sans Xavier Bertrand)",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Ouest-France — « Je le serai mais le moment n'est pas venu » : Xavier Bertrand temporise concernant sa candidature à la présidentielle",
+          "url": "https://www.ouest-france.fr/politique/xavier-bertrand/xavier-bertrand-officialise-sa-candidature-a-lelection-presidentielle-de-2027-261f1b88-a1ff-11f1-bba4-fb5ac80a227f",
+          "date": "2026-08-27"
+        },
+        {
+          "title": "LCP — 2027 : figure de la droite, Xavier Bertrand confirme qu'il sera candidat à l'élection présidentielle",
+          "url": "https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election",
+          "date": "2026-08-27"
+        },
         {
           "title": "Wikipédia — Élection présidentielle française de 2027 (liste des candidats)",
           "url": "https://fr.wikipedia.org/wiki/%C3%89lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
@@ -745,10 +795,20 @@
       "partyShort": "RN",
       "status": "declared",
       "declaredOn": "2026-07-07",
-      "statusNote": "Candidature confirmée après l'arrêt de la cour d'appel de Paris du 7 juillet 2026 (peine d'inéligibilité ferme réduite à 15 mois, déjà purgée) ; campagne lancée le 25 octobre 2026 à Orléans, lors du congrès du RN. Pourvoi en cassation en cours : la Cour de cassation examinera le 16 décembre 2026 les questions prioritaires de constitutionnalité déposées à l'appui des pourvois.",
+      "statusNote": "Candidature confirmée après l'arrêt de la cour d'appel de Paris du 7 juillet 2026 (peine d'inéligibilité ferme réduite à 15 mois, déjà purgée) ; campagne lancée le 25 octobre 2026 à Orléans, lors du congrès du RN. Pourvoi en cassation en cours : la Cour de cassation examinera le 16 décembre 2026 les questions prioritaires de constitutionnalité déposées à l'appui des pourvois ; selon son communiqué du 10 décembre 2026, si elles ne sont pas transmises au Conseil constitutionnel, l'examen des pourvois devrait se tenir le 4 mars 2027, la décision étant attendue environ quatre semaines plus tard ; en cas de transmission, l'audience pourrait être fixée au début du mois de juin 2027.",
       "primary": null,
       "website": "https://marinelepen.com/",
       "sources": [
+        {
+          "title": "LCP — Procès du RN : Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation (communiqué de la Cour du jeudi 10 décembre : examen « le 4 mars 2027 » si les QPC ne sont pas transmises, « au début du mois de juin 2027 » sinon)",
+          "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Public Sénat — Présidentielle 2027 : le calendrier judiciaire de Marine Le Pen laisse au Conseil constitutionnel le soin de trancher la question de son inéligibilité (examen des pourvois qui « devrait se tenir » le 4 mars 2027, a annoncé jeudi la Cour de cassation ; QPC examinées le 16 décembre)",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite",
+          "date": "2026-12-11"
+        },
         {
           "title": "Le Figaro — Présidentielle 2027 : Marine Le Pen réorganise son parti et lance sa campagne à Orléans",
           "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-marine-le-pen-reorganise-son-parti-et-lance-sa-campagne-a-orleans-20261025",
@@ -1278,12 +1338,52 @@
       "displayName": "Marine Tondelier",
       "party": "Les Écologistes",
       "partyShort": "ÉCO",
-      "status": "designated",
+      "status": "withdrawn",
       "declaredOn": "2025-12-08",
-      "statusNote": "Désignée le 8 décembre 2025 (86 %) candidate des Écologistes pour la primaire de la gauche unitaire. Cette primaire ayant été abandonnée, une motion du conseil fédéral adoptée à 69,44 % (résultat annoncé le 21 septembre 2026) maintient sa candidature jusqu'à un vote des adhérents prévu du 10 au 13 décembre 2026. Le 30 novembre 2026, elle a annoncé un projet d'accord de coalition entre Les Écologistes et La France insoumise, qui prévoit « le soutien commun à la candidature de Jean-Luc Mélenchon » et sur lequel les adhérents des Écologistes se prononceront lors de ce vote ; le 1er décembre, le journal de campagne de son site indique : « C'est l'option que je soutiendrai lors du vote des militant·es de notre mouvement en décembre. »",
+      "statusNote": "Désignée le 8 décembre 2025 (86 %) candidate des Écologistes, elle a annoncé le 13 décembre 2026, lors d'une conférence de presse, le retrait de sa candidature (« Je quitte la course à l'Élysée, mais sûrement pas le débat présidentiel »), après que les adhérents des Écologistes ont approuvé, à 67 % des suffrages exprimés et avec une participation de 75 %, l'accord de coalition avec La France insoumise qui porte la candidature de Jean-Luc Mélenchon.",
       "primary": null,
       "website": "https://marinetondelier.fr/",
       "sources": [
+        {
+          "title": "Les Écologistes — communiqué « Les Écologistes approuvent l'accord de coalition avec La France insoumise » (« approuvé ce dimanche, à 67 % des suffrages exprimés » ; « Cet accord porte la candidature de Jean-Luc Mélenchon à l'élection présidentielle »)",
+          "url": "https://lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "marinetondelier.fr — Journal de campagne, épisode 59 « Pour l'écologie, pour l'union ! » (« les Écologistes ont décidé de rejoindre la coalition soutenant la candidature de Jean-Luc Mélenchon »)",
+          "url": "https://marinetondelier.fr/journal-de-campagne/pour-l-ecologie-pour-l-union",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "La France insoumise — « La France insoumise salue le choix historique des Écologistes pour 2027 »",
+          "url": "https://lafranceinsoumise.fr/2026/12/13/la-france-insoumise-salue-le-choix-historique-des-ecologistes-pour-2027/",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Le Parisien — Présidentielle 2027 : les militants écologistes approuvent l'accord avec LFI à 67 %, Marine Tondelier se retire de la course à l'Élysée",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-les-militants-ecologistes-approuvent-laccord-avec-lfi-a-67-marine-tondelier-se-retire-de-la-course-a-lelysee-13-12-2026-M6GVFKSR4JBVDE2PICZEM5MGRE.php",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "RFI — Présidentielle en France : les militants écologistes valident le ralliement à Jean-Luc Mélenchon, Marine Tondelier retire sa candidature",
+          "url": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-les-militants-des-%C3%A9cologistes-choissent-de-se-rallier-%C3%A0-jean-luc-m%C3%A9lenchon",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Le Monde (vidéo) — Présidentielle 2027 : l'annonce par Marine Tondelier du retrait de sa candidature",
+          "url": "https://www.lemonde.fr/politique/video/2026/12/13/presidentielle-2027-marine-tondelier-annonce-le-retrait-de-sa-candidature_6821372_823448.html",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Public Sénat — Présidentielle : 67 % des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon (l'accord « prévoit que la secrétaire nationale des Écologistes renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon »)",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "LCP — Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+          "date": "2026-12-13"
+        },
         {
           "title": "Les Écologistes — communiqué « Projet de protocole d'accord entre La France Insoumise et Les Écologistes » (publié le 30 nov. 2026)",
           "url": "https://lesecologistes.fr/posts/3TMq2Hqg0yfzLLevIi8LIJ/projet-de-protocole-d-accord-entre-la-france-insoumise-et-les-ecologistes",

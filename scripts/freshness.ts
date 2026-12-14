@@ -1,7 +1,7 @@
 /**
  * `npm run data:freshness [-- --json | --markdown]`
  * Reports, per candidate, when their positions were last updated and how many are pending review.
- * The weekly GitHub Action turns the markdown output into a checklist issue.
+ * CI prints the markdown output in each run's summary; the weekly research report covers every candidate.
  */
 import { loadRawData } from './lib/load.ts';
 import { deriveDataset } from './lib/derive.ts';

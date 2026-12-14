@@ -21,7 +21,7 @@ src/
   pages/                  Accueil, Questionnaire, Résultats, Candidats, Mises à jour, Méthode, Confidentialité, Mentions, Transparence
 tests/                    vitest : moteur, dérivation, invariants du jeu de données, charge utile
 server/                   Serveur de retours anonymes de référence (sans dépendance) + tests node:test
-.github/workflows/        CI, checklist hebdomadaire, déploiement Pages
+.github/workflows/        CI, déploiement Pages
 docs/                     Méthode, charte, RGPD, transparence, mises à jour, déploiement
 ```
 

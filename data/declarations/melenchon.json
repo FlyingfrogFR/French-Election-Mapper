@@ -2,6 +2,162 @@
   "candidateId": "melenchon",
   "declarations": [
     {
+      "id": "melenchon-2026-12-plan-sport",
+      "date": "2026-12-11",
+      "title": "Comment nous allons défendre un sport populaire (plan thématique)",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/plans-thematiques/sport/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Plan thématique sur le sport publié sur le site de campagne en complément de L'Avenir en commun. Il prévoit de porter le pass Sport à 200 euros, de supprimer l'Agence nationale du sport, un plan de rénovation des équipements sportifs, quatre heures d'EPS par semaine, la fin des règlements interdisant les tenues ou signes religieux dans les compétitions sportives et l'interdiction de la multipropriété dans le sport professionnel. La page n'affiche pas de date : le 11 décembre 2026 est la date de mise en ligne donnée par les métadonnées du site, jour du dépôt du PDF du plan.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "lib-10",
+          "value": -1,
+          "quote": "Réaffirmer les principes de la laïcité tels qu’établis par la loi de 1905 et mettre fin aux règlements interdisant le port de tenues ou signes religieux dans les compétitions sportives et les établissements sportifs",
+          "note": "Position partielle, d'où −1 : le plan veut mettre fin aux règlements interdisant les tenues ou signes religieux dans les compétitions sportives, mais ne traite pas des accompagnatrices de sorties scolaires. Première position sur cette affirmation."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-12-plan-outre-mer",
+      "date": "2026-12-10",
+      "title": "Comment nous allons faire des dits Outre-mer les avant-postes du progrès humain (plan thématique)",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/plans-thematiques/outre-mer/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Plan thématique sur les territoires dits d'Outre-mer publié sur le site de campagne en complément de L'Avenir en commun. Il prévoit un état d'urgence sociale (blocage et encadrement des prix, SMIC à 1 700 euros net), un plan d'investissement de 2 milliards d'euros par an, l'autonomie énergétique, l'accompagnement des territoires vers le degré d'autonomie qu'ils demandent, l'accession de la Kanaky-Nouvelle-Calédonie à l'indépendance et le rétablissement du droit du sol à Mayotte. La page n'affiche pas de date : le 10 décembre 2026 est la date de mise en ligne donnée par les métadonnées du site, jour du dépôt du PDF. Une autre version du PDF a été déposée le 11 décembre.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-04",
+          "value": 2,
+          "quote": "Augmentant immédiatement le SMIC à 1 700 € net par mois et en revalorisant les minima sociaux",
+          "note": "SMIC porté immédiatement à 1 700 euros net par mois, mesure de l'état d'urgence sociale présentée dans ce plan ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "imm-05",
+          "value": -2,
+          "quote": "Rétablirons le droit du sol et refuserons toute mesure relative au droit des étranger·es dérogatoire par rapport au droit national",
+          "note": "Sens inverse de l'affirmation : le droit du sol serait rétabli à Mayotte, où il est aujourd'hui restreint, et toute mesure dérogatoire sur le droit des étrangers refusée ; même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-12-nouveau-nucleaire",
+      "date": "2026-12-09",
+      "title": "« Le nouveau nucléaire français ? Un montage délirant » – note de blog de Jean-Luc Mélenchon",
+      "sourceType": "tribune",
+      "sourceUrl": "https://melenchon.fr/2026/12/09/le-nouveau-nucleaire-francais-un-montage-delirant/",
+      "publisher": "Jean-Luc Mélenchon (melenchon.fr)",
+      "summary": "Note publiée à la première personne sur le blog de Jean-Luc Mélenchon le 9 décembre 2026, le lendemain de l'annonce par Emmanuel Macron de huit EPR2 supplémentaires (quatorze au total). Elle critique les coûts, les délais, les risques et la gestion des déchets de ce programme, et annonce que son camp y mettra fin.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-01",
+          "value": -2,
+          "quote": "Engager notre avenir énergétique sur un nouveau programme nucléaire, en toute connaissance du danger et dans un agenda aussi hasardeux est irresponsable et inacceptable.",
+          "note": "La note rejette le programme de nouveaux réacteurs, dont les huit EPR2 annoncés le 8 décembre 2026 en plus des six déjà décidés, et conclut : « nous mettrons fin à cette folie ». Même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-12-plan-condition-animale",
+      "date": "2026-12-08",
+      "title": "Comment nous allons en finir avec la maltraitance animale (plan thématique)",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/plans-thematiques/condition-animale/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Plan thématique sur la condition animale publié sur le site de campagne en complément de L'Avenir en commun. Il prévoit la fermeture des fermes-usines et la sortie de l'élevage intensif, des limites au transport des animaux, l'abolition de la corrida, des jours sans chasse et l'interdiction de plusieurs pratiques de chasse, ainsi qu'un objectif de réduction de 50 % de la consommation de produits d'origine animale. La page n'affiche pas de date : le 8 décembre 2026 est la date de mise en ligne donnée par les métadonnées du site, jour du dépôt du PDF du plan.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "agr-05",
+          "value": 2,
+          "quote": "Sortirons de l’élevage intensif le plus rapidement possible, et interdirons immédiatement les mutilations et pratiques les plus cruelles qui lui sont attachées",
+          "note": "Sortie de l'élevage intensif « le plus rapidement possible » et fermeture des fermes-usines, dans un plan consacré à la fin de la maltraitance animale ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "agr-06",
+          "value": 2,
+          "quote": "Nous œuvrerons ensuite à mieux encadrer les périodes où la chasse est autorisée en instaurant des jours sans chasse les week-ends, les jours fériés et durant les vacances scolaires, en interdisant la chasse de nuit sans exception",
+          "note": "Jours sans chasse les week-ends, les jours fériés et pendant les vacances scolaires, chasse de nuit interdite, et interdiction de plusieurs pratiques de chasse. Même valeur que la source actuelle, mais les jours sans chasse sont ici explicites."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-12-plan-laicite",
+      "date": "2026-12-08",
+      "title": "Comment nous allons remettre la laïcité au service de l'émancipation (plan thématique)",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/plans-thematiques/laicite/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Plan thématique sur la laïcité publié sur le site de campagne en complément de L'Avenir en commun. Il prévoit d'interdire aux ministres, préfet·es et élu·es locaux·ales d'assister à des cérémonies religieuses dans l'exercice de leurs fonctions, d'abroger des mesures de la loi « séparatisme » et le contrat d'engagement républicain, d'abroger le concordat d'Alsace-Moselle dans ses dispositions concernant les cultes et le statut scolaire, d'interdire les subventions facultatives des collectivités à l'investissement de l'enseignement privé et d'abroger la loi Carle, et de créer un service public laïc et gratuit des obsèques. La page n'affiche pas de date : le 8 décembre 2026 est la date de mise en ligne donnée par les métadonnées du site, jour du dépôt du PDF du plan.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "edu-04",
+          "value": 2,
+          "quote": "Abolir les privilèges de l’enseignement privé en interdisant les subventions facultatives à l’investissement des collectivités et en abrogeant la loi Carle",
+          "note": "Fin des subventions facultatives des collectivités à l'investissement de l'enseignement privé et abrogation de la loi Carle, pour « mettre fin à l'utilisation illégitime de fonds publics par l'enseignement privé » ; même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
+      "id": "melenchon-2026-12-plan-restauration-nature",
+      "date": "2026-12-08",
+      "title": "Plan d’investissement productif : Restauration de la nature",
+      "sourceType": "programme",
+      "sourceUrl": "https://melenchon2027.fr/programme/plans-investissement/restauration-nature/",
+      "publisher": "Mélenchon 2027 (site de campagne de Jean-Luc Mélenchon)",
+      "summary": "Plan d'investissement productif « Restauration de la nature » publié sur le site de campagne. Il prévoit une réduction planifiée des engrais et pesticides avec l'interdiction immédiate du glyphosate et des néonicotinoïdes, un fonds national de dépollution financé par les pollueurs, un objectif de zéro cadmium dans les engrais phosphatés en 2032, la restauration de zones humides, de rivières et de forêts et un moratoire sur les mégabassines, pour 7,28 milliards d'euros par an, dont 1,5 milliard à la charge de l'État. La page n'affiche pas de date : le 8 décembre 2026 est la date de mise en ligne donnée par les métadonnées du site, jour du dépôt du PDF du plan.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-07",
+          "value": -2,
+          "quote": "Nous planifierons la réduction progressive des doses d’engrais et de pesticides : elle débutera par l’interdiction immédiate des plus dangereux, à commencer par le glyphosate et les néonicotinoïdes, et des importations qui en contiennent.",
+          "note": "Sens inverse de l'affirmation : les néonicotinoïdes seraient interdits immédiatement, pas réautorisés ; même valeur que la source actuelle."
+        },
+        {
+          "questionId": "env-13",
+          "value": -2,
+          "quote": "Les débits biologiques et les zones humides seront sanctuarisés et un moratoire sur les mégabassines sera décrété.",
+          "note": "Sens inverse de l'affirmation : un moratoire sur les mégabassines serait décrété ; même valeur que la source actuelle."
+        }
+      ]
+    },
+    {
       "id": "melenchon-2026-12-accords-coalition",
       "date": "2026-12-01",
       "title": "Les accords de coalition (La France insoumise – Les Écologistes ; La France insoumise – Génération·s)",

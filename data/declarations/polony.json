@@ -2,6 +2,135 @@
   "candidateId": "polony",
   "declarations": [
     {
+      "id": "polony-2026-12-meeting",
+      "date": "2026-12-12",
+      "title": "Discours du premier meeting (Paris, 12 décembre 2026)",
+      "sourceType": "discours",
+      "sourceUrl": "https://www.npolony.fr/discours/premier-meeting",
+      "publisher": "Natacha Polony 2027 (npolony.fr)",
+      "summary": "Texte du discours prononcé le 12 décembre 2026 à l'Espace Charenton (Paris) lors de son premier meeting, publié sur le site de campagne (« texte de la version presse », « seul le prononcé fait foi »). Elle y présente ses propositions sur le pouvoir d'achat, la fiscalité, la santé, le logement, le travail, l'école, l'industrie, l'énergie, les transports, le commerce, le budget, l'agriculture et la démocratie.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-10",
+          "value": 2,
+          "quote": "Je propose d’amplifier la progressivité de l’impôt sur le revenu en ajoutant de nouvelles tranches.",
+          "note": "Même valeur que le projet d'octobre 2026 : nouvelles tranches de l'impôt sur le revenu, sans seuils chiffrés."
+        },
+        {
+          "questionId": "eco-01",
+          "value": -1,
+          "quote": "Ces politiques délétères consistent à faire de la réduction du périmètre de l’État le principal instrument du redressement économique. Tronçonner, broyer, réduire, casser, fermer écoles et hôpitaux pour prétendument réduire une dette qui ne fait que croître.",
+          "inferred": true,
+          "note": "Position déduite : elle rejette la réduction du périmètre de l'État comme principal instrument de redressement, tout en fixant l'objectif d'un déficit sous 3 % du PIB d'ici 2032 et en admettant la suppression des gaspillages, d'où −1."
+        }
+      ]
+    },
+    {
+      "id": "polony-2026-12-mesures",
+      "date": "2026-12-11",
+      "title": "15 mesures pour changer la France",
+      "sourceType": "programme",
+      "sourceUrl": "https://www.npolony.fr/projet/mesures",
+      "publisher": "Natacha Polony 2027 (npolony.fr)",
+      "summary": "Page « 15 mesures pour changer la France » du site de campagne, présentée comme les premiers engagements de son projet (salaires, fonds souverain, commande publique, loyers, IA, école, RIC, justice, immigration, médecins, garde d'enfants, eau, protection de l'enfance), avec de premières mesures de financement. La page indique « décembre 2026 » et le PDF associé (version 1.0) a été généré le 11 décembre 2026 : c'est la date retenue.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-03",
+          "value": 2,
+          "quote": "Inspiré de la méthode danoise, ce grand plan reposera sur le conditionnement du regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts",
+          "note": "Remplace le +1 déduit du projet d'octobre 2026 : le regroupement familial est désormais nommé et explicitement conditionné à cinq ans de résidence et à des revenus équivalents à deux SMIC bruts."
+        },
+        {
+          "questionId": "imm-07",
+          "value": 1,
+          "quote": "ce grand plan reposera sur le conditionnement du regroupement familial à cinq années de résidence et à des revenus professionnels équivalents à 2 SMIC bruts , l’externalisation des demandes d’asile",
+          "note": "« Externalisation des demandes d'asile » inscrite dans un plan « inspiré de la méthode danoise » ; le texte ne précise pas où les demandes seraient examinées (pays tiers, hors de l'Union européenne ou autre), d'où +1. Force ramenée de +2 à +1 en relecture, comme pour les cas comparables (Olivier Becht, Bruno Retailleau, Jordan Bardella)."
+        },
+        {
+          "questionId": "sec-01",
+          "value": 1,
+          "quote": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive .",
+          "inferred": true,
+          "note": "Position déduite et partielle : elle propose des peines planchers dès la première condamnation, « sans attendre la récidive », ce qui couvre aussi les récidivistes, mais seulement pour les violences volontaires, les infractions avec arme et le narcotrafic."
+        },
+        {
+          "questionId": "sec-03",
+          "value": 1,
+          "quote": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation pour violence physique volontaire, infraction commise avec une arme ou narcotrafic, sans attendre la récidive .",
+          "inferred": true,
+          "note": "Même valeur que le +1 déduit du projet d'octobre 2026 : pour ces infractions, les courtes peines de prison seraient « immédiates et incompressibles », ce qui exclut leur aménagement ; le seuil d'un an et les autres infractions ne sont pas évoqués."
+        },
+        {
+          "questionId": "eco-08",
+          "value": 2,
+          "quote": "30 milliards d’euros d’économies sur les niches fiscales , en supprimant les dispositifs inefficaces et en recentrant les autres sur leur utilité économique et sociale.",
+          "note": "Suppression des niches fiscales jugées inefficaces, avec un objectif chiffré de 30 milliards d'euros, présenté comme levier de financement."
+        },
+        {
+          "questionId": "eco-04",
+          "value": -1,
+          "quote": "5 milliards d’euros de recettes supplémentaires grâce à une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros, en préservant les actifs industriels et productifs.",
+          "inferred": true,
+          "note": "Position déduite : elle attend des recettes supplémentaires d'une réforme de la fiscalité des héritages de plusieurs millions d'euros, ce qui s'oppose à une baisse des droits sur ces successions ; les autres successions ne sont pas évoquées."
+        },
+        {
+          "questionId": "soc-04",
+          "value": -1,
+          "quote": "Une désindexation des pensions de retraite supérieures à 2 500 euros par mois , afin de préserver le pouvoir d’achat des retraités les plus modestes.",
+          "note": "Même valeur que le projet d'octobre 2026 (désindexation « progressive » des pensions les plus élevées) : le seuil est désormais fixé à 2 500 euros par mois ; les minima sociaux ne sont pas évoqués."
+        },
+        {
+          "questionId": "log-01",
+          "value": 1,
+          "quote": "Inspiré du modèle néerlandais, un système national de points permettra de déterminer le loyer maximal des logements soumis à la réglementation en fonction de leurs caractéristiques et de leur qualité réelle.",
+          "note": "Même valeur que le +1 déduit du projet d'octobre 2026 : l'encadrement est désormais explicite (système national de points, gel de cinq ans des loyers plafonnés), mais le champ des « logements soumis à la réglementation » et le cas des zones tendues ne sont pas précisés."
+        },
+        {
+          "questionId": "san-01",
+          "value": 1,
+          "quote": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension permettra de déployer 10 000 généralistes et 10 000 spécialistes supplémentaires dans les territoires sous-dotés.",
+          "note": "Mesure partielle : obligation de trois ans dans les territoires sous-dotés limitée aux nouveaux médecins des spécialités en tension ; une régulation générale de l'installation n'est pas évoquée."
+        },
+        {
+          "questionId": "san-07",
+          "value": 1,
+          "quote": "Cette politique s’accompagnera de l’ouverture de 4 000 places supplémentaires par an en médecine",
+          "note": "Même valeur que le projet d'octobre 2026 : la hausse est désormais chiffrée (4 000 places par an) ; la sélectivité et les formations paramédicales ne sont pas évoquées."
+        },
+        {
+          "questionId": "edu-02",
+          "value": 1,
+          "quote": "Cet effort de formation demandé à chaque professeur doit s’accompagner d’une augmentation de leur rémunération de 20 % au moins , avec un effort particulier sur les milieux de carrière.",
+          "note": "Même valeur que le projet d'octobre 2026 : hausse désormais chiffrée (au moins 20 %), liée à un effort de formation, sans priorité affirmée sur les autres dépenses éducatives."
+        },
+        {
+          "questionId": "eco-11",
+          "value": 1,
+          "quote": "Une contribution sociale sur les gains issus de l’automatisation lorsqu’ils alimentent les dividendes permettra de faire bénéficier l’ensemble de la société de ces transformations.",
+          "inferred": true,
+          "note": "Position déduite et partielle : la contribution vise les gains de l'automatisation lorsqu'ils sont versés en dividendes ; une taxation générale des dividendes ou des rachats d'actions n'est pas évoquée."
+        },
+        {
+          "questionId": "ins-02",
+          "value": 2,
+          "quote": "Inspiré du modèle suisse, le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois , de proposer une loi avec 500 000 signatures en un an",
+          "note": "Même valeur que le projet d'octobre 2026, désormais détaillé : seuils de signatures pour les initiatives constitutionnelles, législatives et abrogatives, lois budgétaires exclues."
+        }
+      ]
+    },
+    {
       "id": "polony-2026-11-train",
       "date": "2026-11-17",
       "title": "Le train doit de nouveau relier nos territoires",

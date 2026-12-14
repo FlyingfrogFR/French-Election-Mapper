@@ -2,6 +2,120 @@
   "candidateId": "retailleau",
   "declarations": [
     {
+      "id": "retailleau-2026-12-argu-comptes-publics",
+      "date": "2026-12-14",
+      "title": "Argumentaire « Argu flash – Rétablir l'ordre dans les comptes publics »",
+      "sourceType": "programme",
+      "sourceUrl": "https://kit.avecretailleau.fr/docs/argu-comptes-publics.pdf",
+      "publisher": "Les Républicains / campagne de Bruno Retailleau (kit de l'engagé, kit.avecretailleau.fr)",
+      "summary": "Argumentaire « Argu flash » de quatre pages, portant en pied de page la mention « Le projet de Bruno Retailleau pour la France », diffusé dans le kit de l'engagé du site de campagne. Il présente le plan de 197 Md€ d'économies à l'horizon 2032 (État, sphère sociale, collectivités) et les 51 Md€ rendus aux ménages et aux entreprises. Le document n'est pas daté : la date retenue est celle de la consultation.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-01",
+          "value": 2,
+          "quote": "le redressement de nos finances se fera uniquement par de vraies économies, et pas par un euro dʼimpôt de plus. Le déficit doit repasser sous la barre des 3 % sans aucune hausse dʼimpôts.",
+          "page": "2",
+          "note": "Même valeur que les fiches « Comptes publics » du 12/10/2026."
+        },
+        {
+          "questionId": "num-06",
+          "value": -1,
+          "quote": "regroupant en un seul pôle lʼensemble de lʼaudiovisuel public et mettant fin au Pass Culture individuel, à MaPrimeRénov",
+          "page": "2",
+          "note": "La fin du pass Culture individuel figure parmi les économies proposées ; la part collective n'est pas évoquée, d'où une position partielle."
+        }
+      ]
+    },
+    {
+      "id": "retailleau-2026-12-tract-travail",
+      "date": "2026-12-14",
+      "title": "Tract « Travail gagnant – 300 euros par mois de salaire net en plus pour les salariés ! »",
+      "sourceType": "programme",
+      "sourceUrl": "https://kit.avecretailleau.fr/docs/tract-travail.pdf",
+      "publisher": "Les Républicains / campagne de Bruno Retailleau (kit de l'engagé, kit.avecretailleau.fr)",
+      "summary": "Tract de deux pages « Nos propositions pour la France » diffusé dans le kit de l'engagé du site de campagne. Il présente cinq décisions : fin des 35 heures avec un seuil « zéro cotisation », revenu d'incitation à l'activité, travail des seniors, compte social unique plafonnant les aides à 70 % du SMIC, réforme de l'assurance chômage. Le document n'est pas daté : la date retenue est celle de la consultation (selon ses métadonnées, le fichier PDF a été créé le 2 décembre 2026).",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-06",
+          "value": 2,
+          "quote": "SUPPRIMER LES 35 HEURES ET RÉCOMPENSER CEUX QUI EN FONT VRAIMENT PLUS",
+          "page": "2",
+          "note": "Même valeur que la tribune du 2 mai 2026 : suppression des 35 heures."
+        },
+        {
+          "questionId": "tra-08",
+          "value": 2,
+          "quote": "toute les heures supplémentaires seront exonérées de cotisations sociales, salariales comme patronales, et d’impôt sur le revenu ; la CSG et la CRDS resteront dues.",
+          "page": "2",
+          "note": "Même valeur que le livret « Travail gagnant » (janvier 2026) ; la CSG et la CRDS restent dues."
+        },
+        {
+          "questionId": "soc-09",
+          "value": 2,
+          "quote": "permettant d’en plafonner le total à 70% du SMIC net par adulte, hors situations de dépendance ou de handicap.",
+          "page": "2",
+          "note": "Même valeur que les fiches « Comptes publics » du 12/10/2026."
+        }
+      ]
+    },
+    {
+      "id": "retailleau-2026-10-produire-ou-subir",
+      "date": "2026-10-14",
+      "title": "« Produire ou subir. Le choix de la prospérité » – La vision économique de Bruno Retailleau (livret)",
+      "sourceType": "programme",
+      "sourceUrl": "https://kit.avecretailleau.fr/docs/programme-economique.pdf",
+      "publisher": "Les Républicains / campagne de Bruno Retailleau (kit de l'engagé, kit.avecretailleau.fr)",
+      "summary": "Livret de 25 pages « Nos propositions pour la France » adressé aux chefs d'entreprise, ouvert par une lettre signée de Bruno Retailleau et daté du 14 octobre 2026 en dernière page. Il est diffusé dans le kit de l'engagé lié au site de campagne et présente six leviers (déréglementation, choc fiscal de 40 Md€, abandon des 35 heures et seuil « zéro cotisation », électricité, concurrence, investissement) ainsi qu'un plan de 197 Md€ d'économies à l'horizon 2032.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-01",
+          "value": 2,
+          "quote": "▶ Uniquement des économies 96 milliards d’euros pour l’Etat, 91 milliards d’euros pour la sphère sociale, 10 milliards d’euros pour les collectivités territoriales ▶ 146 milliards d’euros utilisés pour réduire le déficit : sous 3 % en 2031",
+          "page": "19",
+          "note": "Même valeur que les fiches « Comptes publics » du 12/10/2026 : le plan repose uniquement sur des économies, dont 146 Md€ servent à ramener le déficit sous 3 % en 2031, et le même livret précise « Pas un euro de hausse d’impôts »."
+        },
+        {
+          "questionId": "tra-06",
+          "value": 2,
+          "quote": "Les 35 heures sont abandonnées : l’État ne fixera plus un horaire de référence uniforme, et l’organisation du temps de travail sera intégralement renvoyée à la négociation collective",
+          "page": "9",
+          "note": "Même valeur que la tribune du 2 mai 2026, avec une formulation plus explicite : abandon des 35 heures et renvoi de l'organisation du temps de travail à la négociation collective."
+        },
+        {
+          "questionId": "tra-08",
+          "value": 2,
+          "quote": "toutes les cotisations sociales, salariales comme patronales, seront supprimées ; seules subsisteront la CSG et la CRDS, et l’exonération d’impôt sur le revenu des heures supplémentaires sera maintenue.",
+          "page": "9",
+          "note": "Même valeur que le livret « Travail gagnant » (janvier 2026) : au-delà de 1 623 heures par an, plus aucune cotisation sauf la CSG et la CRDS, avec maintien de l'exonération d'impôt sur le revenu existante."
+        },
+        {
+          "questionId": "soc-09",
+          "value": 2,
+          "quote": "Le Compte social unique (CSU) plafonnera le cumul des aides non contributives à 70 % du SMIC net par adulte du foyer.",
+          "page": "10",
+          "note": "Même valeur que les fiches « Comptes publics » du 12/10/2026."
+        }
+      ]
+    },
+    {
       "id": "retailleau-2026-12-livret-enseignement-superieur",
       "date": "2026-12-02",
       "title": "Livret « Rendre à l'université sa grandeur » (thème n° 19 « L'enseignement supérieur » du projet de Bruno Retailleau)",

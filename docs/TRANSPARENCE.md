@@ -23,7 +23,7 @@ Chaque modification de données passe par une pull request publique, validée au
 
 ## 5. Le processus de mise à jour est le même pour tout le monde
 
-La checklist hebdomadaire liste tous les candidat·es et mesure leur couverture. Une couverture inégale est visible (page `/candidats`) et n'est jamais compensée par des positions devinées.
+La veille hebdomadaire passe en revue tous les candidat·es, et le tableau de fraîcheur (`npm run data:freshness`, repris dans le résumé de chaque exécution de la CI) mesure leur couverture. Une couverture inégale est visible (page `/candidats`) et n'est jamais compensée par des positions devinées.
 
 ## 6. Comment contester
 

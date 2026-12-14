@@ -2,13 +2,13 @@
 
 ## Rythme
 
-- **Chaque lundi 07:00 UTC**, l'action `weekly-update.yml` ouvre une issue « Mise à jour hebdomadaire — semaine AAAA-Sxx » avec, pour chaque candidat·e, la date de sa dernière déclaration, sa couverture et le nombre de positions en attente. Les candidat·es sans mise à jour depuis 7 jours sont marqué·es ⚠️.
-- **À tout moment**, une déclaration importante (annonce, vote, retournement) peut être ajoutée par pull request ; l'action est aussi déclenchable à la main (`workflow_dispatch`).
+- **Chaque lundi**, la veille automatisée (ci-dessous) passe en revue toutes les candidatures suivies. Le tableau de fraîcheur (pour chaque candidat·e, la date de sa dernière déclaration, sa couverture et le nombre de positions en attente ; ⚠️ au-delà de 7 jours sans mise à jour) s'obtient avec `npm run data:freshness -- --markdown` et figure dans le résumé de chaque exécution de la CI. L'issue hebdomadaire qu'ouvrait une action GitHub n'est plus créée depuis décembre 2026.
+- **À tout moment**, une déclaration importante (annonce, vote, retournement) peut être ajoutée par pull request.
 - **Chaque fusion sur `main`** regénère le jeu de données (nouvelle empreinte) et redéploie le site. Le journal public (`/mises-a-jour`) et le flux RSS (`data/updates.xml`) reflètent immédiatement le changement.
 
 ## Veille automatisée
 
-Chaque semaine, après l'ouverture de la checklist, une session Claude (Claude Code, d'Anthropic) exécute la veille décrite dans [`.claude/workflows/veille-hebdo.js`](../.claude/workflows/veille-hebdo.js). Ce fichier contient **les instructions exactes données aux agents** ; il est public pour que chacun puisse vérifier qu'elles ne favorisent personne.
+Chaque semaine, une session Claude (Claude Code, d'Anthropic) exécute la veille décrite dans [`.claude/workflows/veille-hebdo.js`](../.claude/workflows/veille-hebdo.js). Ce fichier contient **les instructions exactes données aux agents** ; il est public pour que chacun puisse vérifier qu'elles ne favorisent personne.
 
 1. **Recherche**, un agent par candidat·e : publications officielles de la période (site de campagne, site du parti, discours et communiqués publiés, tribunes signées, propositions de loi, votes). La presse sert seulement à repérer un document ; elle ne fonde jamais une position. Chaque citation est copiée depuis `npm run data:source`, le lecteur qu'utilise le contrôle des citations, et vérifiée avant d'être proposée.
 2. **Deux relectures adverses et indépendantes** de chaque proposition : *fidélité* (la citation exprime-t-elle cette position, avec cette force, sur cette affirmation ?) et *provenance* (document officiel, date, citation présente mot pour mot). Une position n'est retenue que si les deux l'acceptent. Une relecture peut seulement affaiblir une valeur (de ±2 à ±1), jamais la renforcer ni en changer le signe.
