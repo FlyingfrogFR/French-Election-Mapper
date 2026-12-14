@@ -3,7 +3,7 @@
 ## Mise en ligne, étape par étape
 
 1. **Fusionner la branche de travail dans `main`.** Le déploiement ne se déclenche que sur `main`
-   (`.github/workflows/deploy-pages.yml`), tout comme la checklist hebdomadaire.
+   (`.github/workflows/deploy-pages.yml`).
 2. **Activer GitHub Pages** : dépôt → *Settings* → *Pages* → *Source* : **GitHub Actions**.
    Aucune branche `gh-pages` n'est nécessaire.
 3. **Renseigner l'éditeur du site** : *Settings* → *Secrets and variables* → *Actions* → onglet
