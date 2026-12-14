@@ -2,6 +2,29 @@
   "candidateId": "roussel",
   "declarations": [
     {
+      "id": "roussel-2026-12-communique-israel",
+      "date": "2026-12-13",
+      "title": "Communiqué du PCF après l'investiture du gouvernement Eisenkot en Israël",
+      "sourceType": "communique",
+      "sourceUrl": "https://www.pcf.fr/posts/7dObsL6stAhPW3JgFFC7bq/investiture-du-gouvernement-eisenkot-en-israel-l-espoir-de-tourner-la-page-de-l-extreme-droite-doit-se-traduire-par-une-paix-juste-et-durable-pour-le-peuple-palestinien",
+      "publisher": "Parti communiste français (communiqué national signé « PCF, le 13 décembre 2026 », publié sur pcf.fr le 14 décembre 2026)",
+      "summary": "Communiqué national du PCF daté du 13 décembre 2026, publié sur pcf.fr le 14 décembre, après l'investiture du gouvernement de Gadi Eisenkot en Israël. Il appelle la France et l'Union européenne à exiger notamment un cessez-le-feu permanent à Gaza, l'arrêt de la colonisation, le maintien de l'embargo sur les armes et la suspension de l'accord d'association UE-Israël.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eur-06",
+          "value": 2,
+          "quote": "Le respect du droit international, incluant l’application des décisions de la Cour internationale de justice (CIJ) et de la Cour pénale internationale (CPI), le maintien de l’embargo sur les livraisons d’armes et la suspension de l’accord d’association UE-Israël.",
+          "note": "Communiqué national du PCF, dont Fabien Roussel est le candidat désigné ; le texte ne le nomme pas et il ne s'en est pas démarqué. Malgré le changement de gouvernement en Israël, il demande toujours la suspension de l'accord d'association UE-Israël et le maintien de l'embargo sur les armes. C'est aussi précis que le tract du 19 novembre 2026 : la valeur (+2) ne change pas."
+        }
+      ]
+    },
+    {
       "id": "roussel-2026-11-communique-legitime-defense",
       "date": "2026-11-21",
       "title": "« Présomption de légitime défense : une dangereuse régression pour l’État de droit » (communiqué du PCF)",

@@ -2,6 +2,75 @@
   "candidateId": "zemmour",
   "declarations": [
     {
+      "id": "zemmour-2026-12-telegram-agriculteurs-normes",
+      "date": "2026-12-13",
+      "title": "Message du 13 décembre 2026 : suppression des surtranspositions, des impôts de production et de la CSG sur les revenus d'activité",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8225?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 13 décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec une vidéo ; seul le texte du message est encodé. Évoquant la concurrence subie par les agriculteurs, il annonce la suppression, par une seule loi, de toutes les surtranspositions françaises des normes européennes, la suppression des impôts de production et de la CSG sur les revenus d'activité, et une règle selon laquelle le silence de l'administration au bout de deux ou trois mois vaudra approbation.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "agr-02",
+          "value": 2,
+          "quote": "Nos agriculteurs sont soumis à la concurrence déloyale, parce que la France applique les normes européennes avant tous les autres. En une seule loi, je supprimerai toutes les surtranspositions françaises.",
+          "note": "Même valeur que le programme de 2022 (« en interdisant la surtransposition dans notre droit des normes européennes ») ; ce message porte explicitement sur les agriculteurs, à la différence du message général sur les entreprises du 26 novembre 2026, écarté sur ce point."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-12-telegram-lycees-colmar",
+      "date": "2026-12-12",
+      "title": "Message du 12 décembre 2026 : plan en quatre mesures contre les blocus et les violences dans les lycées",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8222?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 12 décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, après sa réunion publique « Éric Zemmour avec vous » à Colmar. Il y présente quatre mesures contre les blocus et les violences dans les lycées : levée des blocus par la police, rétablissement de la loi anticasseurs, remboursement du double des dégâts par les casseurs et perte des prestations familiales pendant deux ans pour les parents d'un mineur condamné, suppression de l'excuse de minorité avec comparution immédiate et peines planchers applicables aux mineurs.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-06",
+          "value": 2,
+          "quote": "Je supprimerai l’excuse de minorité : un lycéen violent sera jugé en comparution immédiate, et les peines planchers s’appliqueront aussi aux mineurs.",
+          "note": "Même valeur que le programme de 2022 (majorité pénale abaissée à 16 ans) : le message annonce la suppression de l'excuse de minorité sans fixer de tranche d'âge, pour les lycéens violents, ce qui couvre les 16-18 ans, avec comparution immédiate et peines planchers pour les mineurs."
+        }
+      ]
+    },
+    {
+      "id": "zemmour-2026-12-telegram-audiovisuel-public",
+      "date": "2026-12-08",
+      "title": "Message du 8 décembre 2026 : privatisation de l'audiovisuel public",
+      "sourceType": "autre",
+      "sourceUrl": "https://t.me/EricZemmourOfficiel/8209?embed=1",
+      "publisher": "Éric Zemmour (canal Telegram officiel @EricZemmourOfficiel)",
+      "summary": "Message publié le 8 décembre 2026 sur le canal Telegram officiel d'Éric Zemmour, avec une vidéo ; seul le texte du message est encodé. Il estime que les chartes déontologiques du service public reflètent une orientation idéologique dont Sciences Po serait la matrice, et annonce qu'il privatisera l'audiovisuel public.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "num-02",
+          "value": 2,
+          "quote": "C'est pourquoi je privatiserai l'audiovisuel public.",
+          "note": "Même valeur que le tract du 12 octobre 2026 ; le candidat s'engage à la première personne, sans préciser le périmètre de la privatisation, contrairement au programme de 2022 qui conservait un pôle culturel public."
+        }
+      ]
+    },
+    {
       "id": "zemmour-2026-12-telegram-droits-succession",
       "date": "2026-12-02",
       "title": "Message du 2 décembre 2026 : suppression totale des droits de succession en ligne directe",

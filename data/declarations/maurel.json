@@ -2,6 +2,30 @@
   "candidateId": "maurel",
   "declarations": [
     {
+      "id": "maurel-2026-12-ppl-crypto-actifs",
+      "date": "2026-12-08",
+      "title": "Proposition de loi n°3590 visant à réguler le secteur des crypto-actifs (cosignataire)",
+      "sourceType": "vote",
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3590_proposition-loi.pdf",
+      "publisher": "Assemblée nationale",
+      "summary": "Proposition de loi déposée le 8 décembre 2026 par Nicolas Sansu et d'autres député·es, dont Emmanuel Maurel (cosignataire). Le texte oblige à déclarer les portefeuilles de crypto-actifs auto-hébergés de plus de 50 000 euros et crée un recensement des comptes de crypto-actifs par l'administration fiscale. Il réprime l'usage de crypto-actifs anonymisés et étend la présomption de blanchiment aux opérations réalisées sur des plateformes sans vérification d'identité. Enfin, il soumet à l'imposition des plus-values les échanges de crypto-actifs contre des jetons de monnaie électronique (stablecoins).",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-08",
+          "value": 1,
+          "quote": "il n’y a aucune raison qu’elles bénéficient d’une niche fiscale en France et échappent à toute taxation. Ce sont près de 2 milliards d’euros qui seraient perdus chaque année ! Notre proposition permettra de combler ce trou dans la raquette fiscale.",
+          "page": "5",
+          "note": "Il est cosignataire d'un texte dont l'article 3 supprime le sursis d'imposition des plus-values (article 150 VH bis du CGI) pour les échanges de crypto-actifs contre des stablecoins. L'exposé des motifs qualifie ce sursis de « niche fiscale » et le texte l'abroge, ce qui alourdit l'impôt des détenteurs concernés. C'est la suppression d'une niche ciblée, pas une position sur l'ensemble des niches, d'où +1, la même valeur que l'amendement cosigné et les votes du 30 octobre 2026 sur le pacte Dutreil."
+        }
+      ]
+    },
+    {
       "id": "maurel-2026-11-vote-passoires-thermiques",
       "date": "2026-11-17",
       "title": "Scrutin public n°9918 — amendement n°578 de Mme Rey-Rinchet supprimant l'interdiction de louer un logement fondée sur son classement au diagnostic de performance énergétique (DPE), à l'article 6 du projet de loi visant la relance et la décentralisation du logement (première lecture)",
