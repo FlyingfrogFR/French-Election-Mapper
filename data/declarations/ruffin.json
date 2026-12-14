@@ -2,6 +2,56 @@
   "candidateId": "ruffin",
   "declarations": [
     {
+      "id": "ruffin-2026-07-vote-aide-a-mourir",
+      "date": "2026-07-15",
+      "title": "Scrutin public n°8280 — ensemble de la proposition de loi relative au droit à l'aide à mourir (lecture définitive)",
+      "sourceType": "vote",
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/scrutins/8280",
+      "publisher": "Assemblée nationale",
+      "summary": "François Ruffin figure parmi les députés du groupe Écologiste et Social qui ont voté « Pour » l'ensemble de la proposition de loi relative au droit à l'aide à mourir en lecture définitive (scrutin public solennel n°8280 du 15 juillet 2026 ; texte adopté par 291 voix contre 241, T.A. n°332). Il avait aussi voté « Pour » l'ensemble du texte en première lecture (scrutin n°2107, 27 mai 2025) et en deuxième lecture (scrutin n°5729, 25 février 2026) ; il n'a pas pris part au scrutin de nouvelle lecture (n°7894, 30 juin 2026). Selon les données ouvertes de l'Assemblée nationale, ces trois votes ont été exprimés par délégation.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "san-05",
+          "value": 2,
+          "quote": "Le droit à l’aide à mourir est le droit pour une personne qui en a exprimé la demande d’être autorisée à recourir à une substance létale et accompagnée, dans les conditions prévues aux articles L. 1111-12-2 à L. 1111-12-7, afin qu’elle se l’administre",
+          "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0332_texte-adopte-seance.pdf",
+          "page": "2",
+          "note": "Vote « Pour » l'ensemble d'un texte dont l'objet principal est de créer un droit à l'aide à mourir : la personne s'administre la substance létale, ou un médecin ou un infirmier la lui administre. L'accès est soumis à des conditions cumulatives : majorité, affection grave et incurable en phase avancée ou terminale, souffrance réfractaire ou insupportable, volonté libre et éclairée. Ses votes en première et deuxième lectures vont dans le même sens."
+        }
+      ]
+    },
+    {
+      "id": "ruffin-2026-07-vote-legitime-defense",
+      "date": "2026-07-07",
+      "title": "Scrutin public n°7987 — ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre (première lecture)",
+      "sourceType": "vote",
+      "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/scrutins/7987",
+      "publisher": "Assemblée nationale",
+      "summary": "François Ruffin figure parmi les députés du groupe Écologiste et Social qui ont voté « Contre » l'ensemble de la proposition de loi visant à reconnaître une présomption de légitime défense pour les forces de l'ordre dans l'exercice de leurs fonctions, en première lecture (scrutin public solennel n°7987 du 7 juillet 2026 ; texte adopté par 313 voix contre 199, T.A. n°328). Selon les données ouvertes de l'Assemblée nationale, ce vote a été exprimé par délégation.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "sec-10",
+          "value": -2,
+          "quote": "Lorsqu’ils font usage de leurs armes, les agents de la police nationale et les militaires de la gendarmerie nationale sont présumés avoir agi dans l’un des cas autorisés par le présent article conformément aux conditions d’absolue nécessité et de stricte proportionnalité.",
+          "sourceUrl": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0328_texte-adopte-seance.pdf",
+          "page": "2",
+          "note": "Vote « Contre » l'ensemble d'un texte à article unique, dont l'objet est d'instaurer une présomption : les policiers et gendarmes qui font usage de leur arme sont présumés avoir agi dans les cas autorisés. C'est son seul vote enregistré sur ce texte : il n'a pris part à aucun scrutin sur les amendements."
+        }
+      ]
+    },
+    {
       "id": "ruffin-2026-11-cahier-numerique",
       "date": "2026-11-17",
       "title": "Cahier de campagne n°10 : « De la colonie numérique aux souverainetés numériques »",
