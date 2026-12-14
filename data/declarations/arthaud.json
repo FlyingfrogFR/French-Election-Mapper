@@ -2,6 +2,30 @@
   "candidateId": "arthaud",
   "declarations": [
     {
+      "id": "arthaud-2026-12-edito-ventriloques-patronat",
+      "date": "2026-12-14",
+      "title": "Éditorial « Contre les ventriloques du patronat que sont Lisnard, Philippe, Le Pen... le camp des travailleurs ! »",
+      "sourceType": "tribune",
+      "sourceUrl": "https://www.lutte-ouvriere.org/portail/editoriaux/contre-ventriloques-patronat-lisnard-philippe-pen-210674.html",
+      "publisher": "Lutte ouvrière",
+      "summary": "Éditorial signé par Nathalie Arthaud, publié le 14/12/2026 sur le site de Lutte ouvrière. Il critique le programme de David Lisnard (code du travail, 35 heures, 200 milliards d'euros de baisse des dépenses publiques, retraites par capitalisation) et le budget du gouvernement Lecornu, et présente sa candidature comme celle d'un « programme de luttes ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-06",
+          "value": -1,
+          "quote": "Un extrémisme patronal Lisnard a tout pour plaire au patronat. En avril dernier, il est monté sur scène avec une broyeuse pour déchiqueter le code du travail. Tout doit y passer : CDI, 35 heures, arrêts de travail, congés…",
+          "inferred": true,
+          "note": "L'éditorial signé par la candidate range la remise en cause des 35 heures voulue par David Lisnard parmi les marques d'un « extrémisme patronal » ; l'opposition à un assouplissement ou à un relèvement de la durée légale s'en déduit. Même valeur (−1, déduite) que l'éditorial du 7 septembre 2026 ; ce texte nomme les 35 heures. Force ramenée de −2 à −1 en relecture : les 35 heures n'y figurent que dans une liste qui décrit le programme d'un adversaire, c'est une orientation et non un rejet explicite."
+        }
+      ]
+    },
+    {
       "id": "arthaud-2026-12-edito-preference-patronale",
       "date": "2026-12-07",
       "title": "Éditorial « Le Pen : une préférence… patronale »",

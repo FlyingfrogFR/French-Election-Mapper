@@ -2,6 +2,98 @@
   "candidateId": "attal",
   "declarations": [
     {
+      "id": "attal-2026-12-manche-made-in-france",
+      "date": "2026-12-12",
+      "title": "Dans la Manche, Gabriel Attal défend le made in France",
+      "sourceType": "communique",
+      "sourceUrl": "https://attalpresident.fr/actualites/gabriel-attal-manche-made-in-france-souverainete",
+      "publisher": "attalpresident.fr (site officiel de campagne)",
+      "summary": "Bilan publié le 12 décembre 2026 sur le site de campagne du déplacement de Gabriel Attal dans la Manche les 10 et 11 décembre (Tricots Saint James, Mont-Saint-Michel, réunion publique à Granville). Il y défend la production en France, le droit au brut et la construction en série de réacteurs nucléaires (quatorze EPR, un réacteur par an, petits réacteurs modulaires).",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "env-01",
+          "value": 2,
+          "quote": "Lui veut aller plus vite: « Un réacteur par an, les construire en série, ce qui permettra de limiter les coûts, et développer de petits réacteurs modulaires en plus. » C'est le cœur de son plan pour réduire notre dépendance énergétique , qui prévoit quatorze EPR.",
+          "note": "Même valeur que le programme du 2 décembre 2026 : quatorze EPR, un réacteur par an et des petits réacteurs modulaires, soit au-delà des six EPR2 déjà décidés."
+        }
+      ]
+    },
+    {
+      "id": "attal-2026-12-aktionnaire",
+      "date": "2026-12-11",
+      "title": "« Arrêter de sacrifier l'avenir au présent » : Gabriel Attal détaille son programme économique sur Aktionnaire",
+      "sourceType": "communique",
+      "sourceUrl": "https://attalpresident.fr/actualites/gabriel-attal-aktionnaire-programme-economique",
+      "publisher": "attalpresident.fr (site officiel de campagne)",
+      "summary": "Compte rendu publié le 11 décembre 2026 par le site de campagne de l'entretien de Gabriel Attal au média Aktionnaire (épisode du 2 décembre). Il y traite des 150 milliards d'économies, du droit au brut, de la capitalisation, du logement, de la taxe Zucman et des États-Unis d'Europe.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "eco-03",
+          "value": -1,
+          "quote": "Mais il s'oppose à une taxe qui traite la valeur d'une entreprise comme un patrimoine personnel. « Si vous lui mettez une taxe à 2 %, il va devoir vendre des parts de son entreprise pour payer la taxe. Qui va venir racheter les parts de son entreprise ? Des fonds étrangers. »",
+          "note": "Première position sur cette affirmation. Interrogé sur la taxe Zucman, il s'oppose à une taxe de 2 % incluant la valeur des entreprises. Il se dit toutefois prêt à chercher le bon mécanisme pour les très grandes fortunes et vise une taxation minimale au niveau international. Opposition nuancée, d'où −1."
+        }
+      ]
+    },
+    {
+      "id": "attal-2026-12-manche-droit-au-brut",
+      "date": "2026-12-10",
+      "title": "Dans la Manche, Gabriel Attal défend le droit au brut au contact de ceux qui travaillent",
+      "sourceType": "communique",
+      "sourceUrl": "https://attalpresident.fr/actualites/gabriel-attal-manche-droit-au-brut",
+      "publisher": "attalpresident.fr (site officiel de campagne)",
+      "summary": "Article publié le 10 décembre 2026 sur le site de campagne pour présenter le déplacement de Gabriel Attal dans la Manche les 10 et 11 décembre. Il y reprend le « droit au brut » (suppression de la CSG sur les revenus d'activité, financée notamment par un an de gel des prestations sociales), la semaine en quatre jours à nombre d'heures mensuelles constant, la suppression du plafond légal d'heures supplémentaires et le remplacement du Code du travail par une « Constitution du travail ».",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-06",
+          "value": 1,
+          "quote": "Pour ceux qui veulent travailler davantage, il veut supprimer le plafond légal d'heures supplémentaires",
+          "note": "Même valeur et même mesure que la page programme « Travail & salaires » : la suppression du plafond légal d'heures supplémentaires assouplit le régime du temps de travail sans relever la durée légale de 35 heures, d'où +1 pour une mesure partielle."
+        }
+      ]
+    },
+    {
+      "id": "attal-2026-12-manche-libre",
+      "date": "2026-12-10",
+      "title": "Agriculture, nucléaire : ce qu'a dit Gabriel Attal à La Manche Libre",
+      "sourceType": "communique",
+      "sourceUrl": "https://attalpresident.fr/actualites/gabriel-attal-manche-libre-agriculture-nucleaire",
+      "publisher": "attalpresident.fr (site officiel de campagne)",
+      "summary": "Compte rendu publié le 10 décembre 2026 par le site de campagne de l'entretien de Gabriel Attal à La Manche Libre. Il y aborde les prix planchers agricoles, les contrats pluriannuels avec la grande distribution, la transmission des exploitations, la construction d'un réacteur nucléaire par an et le droit au brut.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "agr-07",
+          "value": 1,
+          "quote": "Il fixe ensuite un objectif simple : chaque agriculteur qui part doit être remplacé par un jeune. Cela suppose de faciliter la transmission des exploitations, notamment sur le plan fiscal.",
+          "note": "Remplace le +1 déduit de Metz-Magny (11 septembre 2026) par une position directe : faciliter la transmission des exploitations « notamment sur le plan fiscal », sans préciser qu'il s'agit d'exonérations, d'où +1. Compte rendu à la troisième personne de l'entretien."
+        }
+      ]
+    },
+    {
       "id": "attal-2026-11-unicancer",
       "date": "2026-11-24",
       "title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu'il soigne",

@@ -2,6 +2,127 @@
   "candidateId": "labib",
   "declarations": [
     {
+      "id": "labib-2026-12-edito-austerite",
+      "date": "2026-12-14",
+      "title": "Éditorial du NPA-Révolutionnaires du 14 décembre 2026 — « Contre l’austérité, la censure c’est dans la rue ! »",
+      "sourceType": "communique",
+      "sourceUrl": "https://npa-revolutionnaires.org/articles/contre-lausterite-la-censure-cest-dans-la-rue",
+      "publisher": "NPA-Révolutionnaires",
+      "summary": "Éditorial non signé publié le 14 décembre 2026 sur le site du NPA-Révolutionnaires. Il critique le budget 2027 du gouvernement Lecornu (58 milliards d'économies, hausse du budget de l'armée), que le gouvernement peut selon lui faire passer par 49.3 grâce à l'engagement du RN de ne voter aucune motion de censure, ainsi que les programmes de Jordan Bardella (rigueur budgétaire, baisses de « charges sociales », part de capitalisation des retraites) et de David Lisnard. Il présente la candidature de Selma Labib comme destinée à porter l'interdiction des licenciements et un plancher de 2 200 euros pour les salaires et les pensions, et appelle à la journée d'action du 19 décembre.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "tra-11",
+          "value": 2,
+          "quote": "C’est pour faire entendre dans cette campagne la voix du monde du travail, mettre en avant nos revendications, l’interdiction des licenciements, aucun salaire ni pension en dessous de 2 200 euros, en finir avec les inégalités et le racisme, avec une société dominée par la loi du profit.",
+          "inferred": true,
+          "note": "Éditorial non signé du parti dont elle est la candidate désignée : il range « l'interdiction des licenciements » parmi les revendications que sa candidature met en avant. Cela inclut les licenciements dans les entreprises qui versent des dividendes, d'où « déduite ». Même valeur que l'intervention du 28 novembre 2026."
+        },
+        {
+          "questionId": "soc-07",
+          "value": 2,
+          "quote": "C’est pour faire entendre dans cette campagne la voix du monde du travail, mettre en avant nos revendications, l’interdiction des licenciements, aucun salaire ni pension en dessous de 2 200 euros, en finir avec les inégalités et le racisme, avec une société dominée par la loi du profit.",
+          "inferred": true,
+          "note": "Éditorial non signé du parti dont elle est la candidate désignée : il réclame qu'aucune pension ne soit inférieure à 2 200 euros, plancher supérieur au SMIC et sans condition de carrière complète. Une pension de carrière complète inférieure au SMIC est donc exclue, d'où « déduite ». Même valeur que la profession de foi d'Ivry de mars 2026, qui fixait un plancher de 2 000 euros."
+        },
+        {
+          "questionId": "tra-04",
+          "value": 2,
+          "quote": "C’est pour faire entendre dans cette campagne la voix du monde du travail, mettre en avant nos revendications, l’interdiction des licenciements, aucun salaire ni pension en dessous de 2 200 euros, en finir avec les inégalités et le racisme, avec une société dominée par la loi du profit.",
+          "inferred": true,
+          "note": "Éditorial non signé du parti dont elle est la candidate désignée : il réclame qu'aucun salaire ne soit inférieur à 2 200 euros, juste après avoir jugé insuffisants les Smic à 1 700 et 1 600 euros promis par Jean-Luc Mélenchon et Raphaël Glucksmann. La hausse demandée va bien au-delà de l'indexation. Le texte présente ces revendications comme portées par « un programme de luttes » et ne dit pas si la hausse doit venir d'une décision de l'État, d'où « déduite ». Même valeur que la brève du 10 novembre 2026."
+        },
+        {
+          "questionId": "tra-12",
+          "value": -2,
+          "quote": "Il projette d’imposer une part de capitalisation pour les retraites qu’il prétend défendre, façon de mettre une partie des caisses à la disposition de banquiers et actionnaires.",
+          "note": "Éditorial non signé du parti dont elle est la candidate désignée : il critique la part de capitalisation des retraites que Jordan Bardella projette d'introduire, « façon de mettre une partie des caisses à la disposition de banquiers et actionnaires ». Même valeur que l'intervention du 15 septembre 2026."
+        }
+      ]
+    },
+    {
+      "id": "labib-2026-12-breve-budget-rn",
+      "date": "2026-12-10",
+      "title": "Brève du NPA-Révolutionnaires du 10 décembre 2026 — « Budget 2027 : le RN au secours de Lecornu »",
+      "sourceType": "autre",
+      "sourceUrl": "https://npa-revolutionnaires.org/articles/budget-2027-le-rn-au-secours-de-lecornu",
+      "publisher": "NPA-Révolutionnaires",
+      "summary": "Brève non signée publiée le 10 décembre 2026 dans la rubrique « Brèves » du site du NPA-Révolutionnaires. D'après elle, le RN a renoncé à voter la motion de censure déposée contre le budget 2027, pour lequel Lecornu a eu recours au 49.3, en échange du maintien de l'indexation des retraites et d'une condition d'un an de présence régulière en France pour percevoir des prestations comme les allocations familiales et l'aide au logement, condition qu'elle qualifie de « mesure raciste ». Elle critique aussi la part de capitalisation des retraites inscrite au programme du RN.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "soc-06",
+          "value": -2,
+          "quote": "Il a renoncé à voter cette motion de censure en échange du maintien de l’indexation des retraites et d’une mesure raciste qui consiste à exiger un an de présence régulière en France pour bénéficier de prestations sociales comme les allocations familiales et l’aide publique au logement.",
+          "inferred": true,
+          "note": "Brève non signée du parti dont elle est la candidate désignée : elle qualifie de « mesure raciste » l'exigence d'un an de présence régulière pour percevoir les allocations familiales et l'aide au logement. Une condition de cinq ans de résidence légale est donc rejetée a fortiori, d'où « déduite ». Même valeur que l'intervention du 28 novembre 2026, qui visait une carence d'un an pour les APL."
+        },
+        {
+          "questionId": "tra-12",
+          "value": -2,
+          "quote": "La prétention du RN de défendre les retraités est d’autant plus une arnaque que son programme comporte l’introduction d’une part de capitalisation, ce qui est très dangereux car cela revient à mettre cette partie des retraites à la merci des fluctuations de la Bourse.",
+          "note": "Brève non signée du parti dont elle est la candidate désignée : elle juge « très dangereuse » l'introduction d'une part de capitalisation prévue au programme du RN, qui mettrait cette partie des retraites « à la merci des fluctuations de la Bourse ». Même valeur que l'intervention du 15 septembre 2026."
+        }
+      ]
+    },
+    {
+      "id": "labib-2026-12-breve-sru",
+      "date": "2026-12-08",
+      "title": "Brève du NPA-Révolutionnaires du 8 décembre 2026 — « Loi SRU : deux tiers des communes hors des clous »",
+      "sourceType": "autre",
+      "sourceUrl": "https://npa-revolutionnaires.org/articles/loi-sru-deux-tiers-des-communes-hors-des-clous",
+      "publisher": "NPA-Révolutionnaires",
+      "summary": "Brève non signée publiée le 8 décembre 2026 dans la rubrique « Brèves » du site du NPA-Révolutionnaires. Elle rapporte que 68 % des communes soumises à la loi SRU n'ont pas atteint leurs objectifs de production de logements sociaux sur 2023-2025, certaines préférant payer une pénalité, et estime que la loi « n'a jamais vraiment été appliquée ». Elle relève que David Lisnard et Marine Le Pen proposent de la supprimer et que Bruno Retailleau veut assouplir les quotas, et conclut : « Les mal logés attendront encore un peu… »",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "log-02",
+          "value": 1,
+          "quote": "Depuis son instauration, en 2 000, la loi SRU n’a jamais vraiment été appliquée et les pouvoirs publics ne font pas grand-chose pour la rendre efficace. Mais c’est encore trop pour la droite et l’extrême droite.",
+          "inferred": true,
+          "note": "Brève non signée du parti dont elle est la candidate désignée : elle déplore que la loi SRU n'ait « jamais vraiment été appliquée » et que les pouvoirs publics ne fassent « pas grand-chose pour la rendre efficace ». Elle présente les projets de suppression ou d'assouplissement des quotas comme contraires aux intérêts des mal-logés. Le maintien de l'obligation s'en déduit, mais aucun renforcement précis n'est proposé, d'où +1 déduit."
+        }
+      ]
+    },
+    {
+      "id": "labib-2026-12-edito-toujours-la",
+      "date": "2026-12-07",
+      "title": "Éditorial du NPA-Révolutionnaires du 7 décembre 2026 — « Même si Macron ne le veut pas, on est toujours là ! »",
+      "sourceType": "communique",
+      "sourceUrl": "https://npa-revolutionnaires.org/articles/meme-si-macron-ne-le-veut-pas-on-est-toujours-la",
+      "publisher": "NPA-Révolutionnaires",
+      "summary": "Éditorial non signé publié le 7 décembre 2026 sur le site du NPA-Révolutionnaires. Il dénonce la répression policière de la mobilisation lycéenne et étudiante et l'invitation d'élus du RN à l'hommage aux victimes de l'attentat de Trappes. Il reproche aux ministres de reprendre la « rhétorique anti-immigrés » et le « programme raciste de préférence nationale », et appelle à la journée de mobilisation du 19 décembre.",
+      "review": {
+        "status": "pending",
+        "reviewers": [],
+        "reviewedOn": null,
+        "notes": "Ajoutée par la veille automatisée du 2026-12-14 : recherche, puis deux relectures adverses automatisées (fidélité de l'encodage, provenance et exactitude des citations). Relecture par une seconde personne requise avant passage en « verified »."
+      },
+      "positions": [
+        {
+          "questionId": "imm-10",
+          "value": -2,
+          "quote": "Il faut dire qu’il est d’autant plus difficile pour le gouvernement de rejeter le RN que ses ministres n’ont de cesse d’en reprendre la rhétorique anti-immigrés et le programme raciste de préférence nationale.",
+          "note": "Éditorial non signé du parti dont elle est la candidate désignée : il qualifie la préférence nationale de « programme raciste », programme que reprendraient selon lui les ministres. Même valeur que l'intervention du 15 septembre 2026, où elle qualifiait de « pur racisme » le référendum sur la préférence nationale."
+        }
+      ]
+    },
+    {
       "id": "labib-2026-12-breve-vote-16-ans",
       "date": "2026-12-05",
       "title": "Brève du NPA-Révolutionnaires du 5 décembre 2026 — « Droite de vote à 16 ans : chiche ? »",
